@@ -23,34 +23,35 @@ const NODES = [
 // monochrome. Each wears the built-in look that
 // suits its scene, light and time of day, and every look group is used: Cinematic, Nature, Streets,
 // Travel, Diary. The numbers translate each look's settings in SPUD into this page's simplified nodes.
+// Colour numbers (p0, p1, split amount, fade, sh, hi) are fitted to SPUD 0.2.71 renders of each plate.
 // p0: exposure (stops), contrast, temperature, tint | p1: curve S, black lift, vibrance, saturation
 // p2: detail, clarity, split-tone amount, fade | p3: vignette, glow, halation, grain | sh/hi: split-tone colours
 // skin: how much the Skin node holds faces back from the look (0 when there are no people)
 const FRAMES = [
   { id: 'red-panels', caption: 'Sydney, red panels · X-T5', look: 'Print Film', group: 'Cinematic',
-    p0: [0.0, 1.16, 0.18, -0.05], p1: [0.35, 0.025, 0.0, 1.15], p2: [0.55, 0.3, 0.8, 0.0], p3: [0.25, 0.05, 0.45, 0.08],
-    sh: [-0.03, 0.005, 0.03], hi: [0.03, 0.015, -0.02], skin: 0 },
+    p0: [0.2, 1.231, -0.027, -0.076], p1: [0.332, 0.007, -0.159, 0.911], p2: [0.55, 0.3, 0.879, 0], p3: [0.25, 0.05, 0.45, 0.08],
+    sh: [-0.013, 0.015, 0.022], hi: [0.043, 0.025, -0.001], skin: 0 },
   { id: 'portrait-coast', caption: 'Sydney coast, portrait · X-T5', look: 'Portrait Film', group: 'Cinematic',
-    p0: [-0.2, 1.12, -0.15, 0.02], p1: [0.25, 0.03, 0.35, 1.0], p2: [2.0, 0.5, 0.9, 0.02], p3: [0.18, 0.04, 0.25, 0.06],
-    sh: [-0.02, 0.005, 0.02], hi: [0.03, 0.012, -0.02], skin: 1 },
+    p0: [0, 1.02, -0.218, -0.007], p1: [0.15, 0.03, 0.23, 0.736], p2: [2, 0.5, 1.52, 0.017], p3: [0.18, 0.04, 0.25, 0.06],
+    sh: [-0.009, 0.005, 0.008], hi: [0.089, 0.024, -0.022], skin: 1 },
   { id: 'fushimi-inari', caption: 'Fushimi Inari, Kyoto · X-M5', look: 'Golden Diary', group: 'Diary',
-    p0: [-0.1, 1.12, 0.22, 0.05], p1: [0.22, 0.035, 0.0, 0.86], p2: [0.5, 0.3, 0.85, 0.03], p3: [0.12, 0.1, 0.35, 0.08],
-    sh: [0.02, 0.01, -0.015], hi: [0.03, 0.015, -0.025], skin: 0 },
+    p0: [-0.222, 1.297, 0.051, 0.059], p1: [0.442, 0, 0.115, 0.789], p2: [0.5, 0.3, 1.15, 0.009], p3: [0.12, 0.1, 0.35, 0.08],
+    sh: [0.017, 0.011, 0.029], hi: [0.054, 0.026, -0.016], skin: 0 },
   { id: 'ferry-slats', caption: 'Sydney ferry, yellow slats · X-T5', look: 'Clean Wanderer', group: 'Travel',
-    p0: [-0.05, 1.14, -0.1, -0.08], p1: [0.2, 0.0, 0.0, 0.86], p2: [0.7, 0.35, 1.0, 0.0], p3: [0.14, 0.04, 0.3, 0.08],
-    sh: [-0.02, 0.005, 0.02], hi: [0.025, 0.012, -0.02], skin: 0 },
+    p0: [0.454, 1.169, 0.014, -0.086], p1: [0.264, 0.024, -0.055, 0.86], p2: [0.7, 0.35, 1.112, 0.01], p3: [0.14, 0.04, 0.3, 0.08],
+    sh: [-0.015, 0.003, 0.002], hi: [0.013, 0.009, 0.028], skin: 0 },
   { id: 'blue-mountains-stairs', caption: 'Blue Mountains rainforest · X-T5', look: 'Mist Forest', group: 'Nature',
-    p0: [0.1, 1.22, -0.25, 0.036], p1: [0.28, 0.02, 0.2, 1.25], p2: [0.5, 0.15, 1.0, 0.02], p3: [0.22, 0.04, 0.35, 0.08],
-    sh: [-0.045, 0.015, 0.035], hi: [-0.01, 0.0, 0.015], skin: 0 },
+    p0: [0.142, 1.125, -0.034, 0.034], p1: [0.292, 0.049, 0.038, 1.061], p2: [0.5, 0.15, 0.932, 0.025], p3: [0.22, 0.04, 0.35, 0.08],
+    sh: [-0.021, 0.001, 0.011], hi: [-0.006, -0.001, 0.03], skin: 0 },
   { id: 'sydney-beach', caption: 'Sydney beach · X-T5', look: 'Teal Coast', group: 'Travel',
-    p0: [-0.1, 1.18, -0.22, 0.0], p1: [0.4, 0.015, 0.1, 1.15], p2: [0.8, 0.4, 1.0, 0.0], p3: [0.18, 0.05, 0.35, 0.08],
-    sh: [-0.04, 0.008, 0.035], hi: [0.045, 0.02, -0.035], skin: 0 },
+    p0: [-0.371, 1.263, -0.052, -0.039], p1: [0.566, 0, -0.054, 0.954], p2: [0.8, 0.4, 1.254, 0], p3: [0.18, 0.05, 0.35, 0.08],
+    sh: [-0.071, 0.01, 0.017], hi: [0.045, 0.028, -0.001], skin: 0 },
   { id: 'darling-harbour', caption: 'Darling Harbour, blue hour · X-T5', look: 'Metro Night', group: 'Streets',
-    p0: [0.15, 1.25, -0.28, 0.03], p1: [0.22, 0.0, 0.0, 1.3], p2: [0.7, 0.35, 1.0, 0.02], p3: [0.3, 0.3, 0.8, 0.08],
-    sh: [-0.02, 0.01, 0.01], hi: [0.04, 0.02, -0.03], skin: 0 },
+    p0: [-0.261, 1.2, -0.016, 0.019], p1: [0.172, 0, -0.297, 0.963], p2: [0.7, 0.35, 1.054, 0.025], p3: [0.3, 0.3, 0.8, 0.08],
+    sh: [0.011, 0.01, -0.006], hi: [0.039, 0.02, -0.03], skin: 0 },
   { id: 'misty-gums', caption: 'Blue Mountains mist · X-T5', look: 'Mono Contrast', group: 'Cinematic',
-    p0: [0.0, 1.28, 0.25, 0.0], p1: [0.3, 0.0, 0.0, 0.0], p2: [0.5, 0.3, 0.8, 0.04], p3: [0.3, 0.0, 0.0, 0.1],
-    sh: [-0.02, 0.0, 0.02], hi: [0.025, 0.012, -0.02], skin: 0 },
+    p0: [0, 1.24, 0.202, 0], p1: [0.137, 0.029, 0, 0], p2: [0.5, 0.3, 0.969, 0.019], p3: [0.3, 0.0, 0.0, 0.1],
+    sh: [-0.013, -0.005, -0.006], hi: [0.025, 0.024, 0.014], skin: 0 },
 ];
 const size = () => (innerWidth < 700 ? 900 : 1800);
 const src = (f, w = size()) => `assets/plates/${f.id}-${w}.jpg`;
