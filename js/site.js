@@ -46,7 +46,8 @@ const RELEASES = 'https://github.com/LuiGiJohn/spud-releases/releases';
     if (!r.ok) return;
     const notes = (await r.json())
       .map((rel) => ({ rel, v: (rel.tag_name || '').replace(/^v/, ''), text: (rel.body || '').trim().replace(/^SPUD [\d.]+:?\s*/, '') }))
-      .filter((n) => n.text && !n.rel.draft && !n.rel.prerelease)
+      // notes that name a film stock (0.2.70) stay on GitHub only
+      .filter((n) => n.text && !/\b2383\b/.test(n.text) && !n.rel.draft && !n.rel.prerelease)
       .slice(0, 5);
     if (!notes.length) return;
     for (const { rel, v, text } of notes) {
