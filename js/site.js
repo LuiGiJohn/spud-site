@@ -37,6 +37,37 @@ const RELEASES = 'https://github.com/LuiGiJohn/spud-releases/releases';
   } catch (_) {}
 })();
 
+/* ---------- what's new (the release notes; a release with none, only "SPUD x.y.z", is skipped) ---------- */
+(async () => {
+  const list = $('[data-news]');
+  if (!list) return;
+  try {
+    const r = await fetch('https://api.github.com/repos/LuiGiJohn/spud-releases/releases?per_page=40', { headers: { Accept: 'application/vnd.github+json' } });
+    if (!r.ok) return;
+    const notes = (await r.json())
+      .map((rel) => ({ rel, v: (rel.tag_name || '').replace(/^v/, ''), text: (rel.body || '').trim().replace(/^SPUD [\d.]+:?\s*/, '') }))
+      // notes that name a film stock (0.2.70) stay on GitHub only
+      .filter((n) => n.text && !/\b2383\b/.test(n.text) && !n.rel.draft && !n.rel.prerelease)
+      .slice(0, 5);
+    if (!notes.length) return;
+    for (const { rel, v, text } of notes) {
+      const li = document.createElement('li');
+      const when = document.createElement('a');
+      when.className = 'mono';
+      when.href = rel.html_url;
+      when.textContent = v + ' · ' + new Date(rel.published_at).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
+      const p = document.createElement('p');
+      // The first paragraph, or the bullets under a one-line heading; plain text only.
+      p.textContent = text.split(/\n\s*\n/).slice(0, /^[^\n]{0,80}\n\s*\n\s*-/.test(text) ? 2 : 1).join('\n').replace(/[*`#]/g, '');
+      li.append(when, p);
+      list.append(li);
+    }
+    $('#new').hidden = false;
+    const n = $('[data-dl-num]');
+    if (n) n.textContent = '05 ::';
+  } catch (_) {}
+})();
+
 /* ---------- ⌘K command menu ---------- */
 const SHORTCUTS = [
   ['Space', 'Play / pause'], ['← / →', 'Step one frame (⇧ for 1 s)'], ['↑ / ↓', 'Previous / next clip'],
@@ -51,7 +82,7 @@ let items = [
   { group: 'Pages', label: 'Grade', hint: '#grade', run: go('#grade') },
   { group: 'Pages', label: 'Edit', hint: '#edit', run: go('#edit') },
   { group: 'Pages', label: 'Export', hint: '#export', run: go('#export') },
-  { group: 'Pages', label: 'Looks: all 51, before and after', hint: '/presets', run: () => (location.href = 'presets.html') },
+  { group: 'Pages', label: 'Looks: before and after', hint: '/presets', run: () => (location.href = 'presets.html') },
   { group: 'Get SPUD', label: 'Download for Mac', hint: 'DMG', run: () => (location.href = ($('[data-dl]') || {}).href || RELEASES + '/latest') },
   { group: 'Get SPUD', label: 'All releases and source', hint: 'GitHub', run: () => (location.href = RELEASES) },
   { group: 'Tools', label: 'App keyboard shortcuts', hint: '?', run: () => openShortcuts() },

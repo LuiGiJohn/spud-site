@@ -98,18 +98,20 @@
   <div class="wrap cols">
     <div class="eyebrow mono"><span class="n">01 ::</span><span class="label">Grade</span></div>
     <h2>Colour like a colourist, without the learning curve.</h2>
-    <p class="muted">Every clip gets a fixed set of nodes, each holding only its own tools, so you always know where a change lives. Presets land in the right node too, so a look stays easy to adjust after you apply it. <a href="presets.html">See all 51 built-in looks, before and after.</a></p>
+    <p class="muted">Every clip gets a fixed set of nodes, each holding only its own tools, so you always know where a change lives. Presets land in the right node too, so a look stays easy to adjust after you apply it. <a href="presets.html">See 51 of the built-in looks, before and after.</a></p>
     <ul class="ticks">
-      <li><strong>Film texture</strong> in Output Space: grain and halation as the last step</li>
-      <li><strong>Film looks</strong> with glow, mist and vignette</li>
+      <li><strong>Film emulation:</strong> grain, halation and a print model as the last step, plus nine negative-to-print film looks</li>
+      <li><strong>Lens filters:</strong> star filter, diffusion and polarizer, plus glow, mist and vignette</li>
       <li><strong>Skin protection</strong> keeps faces natural under a strong look</li>
       <li><strong>Shot match</strong> grades one clip to match another in a click</li>
       <li><strong>Scopes:</strong> histogram, waveform, RGB parade and vectorscope</li>
-      <li><strong>Log footage</strong> handled with input and output colour spaces, plus <code>.cube</code> LUTs</li>
+      <li><strong>Log footage</strong> handled with input and output colour spaces, Apple Log detected automatically, plus <code>.cube</code> LUTs</li>
+      <li><strong>16-bit grading</strong> for RAW and 10-bit files, with white balance in Kelvin</li>
+      <li><strong>Colour spread</strong> pulls hues apart while skin holds</li>
     </ul>
   </div>
-  <div class="wrap"><div class="shot wide"><img src="assets/shot-nodes.jpg" alt="The Color page's node strip: Input Space, then Base, Balance, Curves, Color, Skin, Detail, Look and Effects" width="1944" height="464" loading="lazy"></div></div>
-  <div class="wrap"><div class="shot wide"><img src="assets/shot-color.jpg" alt="SPUD's Color page: a night clip with its grade, the node tiles and the Basic sliders" width="2400" height="1500" loading="lazy"></div></div>
+  <div class="wrap"><div class="shot wide"><img src="assets/shot-nodes.jpg" alt="The Color page's node strip: Input Space, then Base, Balance, Curves, Color, Skin, Detail, Look and Effects, then Output Space" width="2204" height="456" loading="lazy"></div></div>
+  <div class="wrap"><div class="shot wide"><img src="assets/shot-color.jpg" alt="SPUD's Color page: a night clip with its grade, the node tiles and the Basic sliders" width="2400" height="1428" loading="lazy"></div></div>
 </section>
 
 <section class="block" id="edit">
@@ -123,10 +125,12 @@
       <li><strong>Speed ramps</strong> and constant speed with pitch kept</li>
       <li><strong>Keyframes</strong> on position, zoom, rotation and any slider</li>
       <li><strong>Stabilise</strong> handheld shots, with gyro data when your camera records it</li>
-      <li><strong>Titles</strong>, overlay tracks, sound effects and music ducking</li>
+      <li><strong>Titles</strong> with cinematic sets, sound effects and music ducking</li>
+      <li><strong>Collage:</strong> overlay tracks, grid and column crops, mattes and polygon masks</li>
+      <li><strong>Templates and versions</strong> to reuse a cut or try another</li>
     </ul>
   </div>
-  <div class="wrap"><div class="shot wide"><img src="assets/shot-timeline.jpg" alt="SPUD's timeline: titles on their own tracks, clips on Video 1 and beat markers on the ruler" width="2624" height="566" loading="lazy"></div></div>
+  <div class="wrap"><div class="shot wide"><img src="assets/shot-timeline.jpg" alt="SPUD's timeline: titles on their own tracks, clips on Video 1" width="1998" height="392" loading="lazy"></div></div>
 </section>
 
 <section class="block" id="export">
@@ -144,9 +148,18 @@
   </div>
 </section>
 
+<section class="block" id="new" hidden>
+  <div class="wrap">
+    <div class="eyebrow mono"><span class="n">04 ::</span><span class="label">New</span></div>
+    <h2>What&rsquo;s new.</h2>
+    <ul class="news" data-news></ul>
+    <p class="muted"><a href="https://github.com/LuiGiJohn/spud-releases/releases">All releases</a></p>
+  </div>
+</section>
+
 <section class="block download" id="download">
   <div class="wrap">
-    <div class="eyebrow mono" style="justify-content:center"><span class="n">04 ::</span><span class="label">Download</span></div>
+    <div class="eyebrow mono" style="justify-content:center"><span class="n" data-dl-num>04 ::</span><span class="label">Download</span></div>
     <h2>Get SPUD for Mac.</h2>
     <p class="intro">Free, signed and notarised by Apple. It updates itself when a new version is out.</p>
     <a class="btn" href="https://github.com/LuiGiJohn/spud-releases/releases/latest" data-dl>
