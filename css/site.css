@@ -1,6 +1,6 @@
-/* SPUD site v2: shared styles for every page. Dark by default (the app is dark); light via [data-theme="light"]. */
+/* SPUD site v2: shared styles for every page. Dark by default (the app is dark); light via [data-theme="light"]. The dark --ink, --raised, --raised-2, --paper, --fog, --dim, --line, --potato-light and --pine-light come from SPUD design-system/tokens.json: run spud scripts/ds-site.mjs, do not edit them here. */
 :root{
-  --ink:#1C1D1B; --raised:#242623; --raised-2:#2C2E2A; --paper:#F2F1EC; --fog:#A3A69F; --dim:#6F726B; --line:#353733;
+  --ink:#1C1D1B; --raised:#262825; --raised-2:#30322E; --paper:#F2F1EC; --fog:#A3A69F; --dim:#7D8079; --line:#3A3C38;
   --grid:rgba(242,241,236,.035);
   --potato:#D9667F; --potato-light:#E8899D; --pine-light:#8FB09D;
   --sans:"IBM Plex Sans",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
