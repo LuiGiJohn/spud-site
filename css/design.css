@@ -278,6 +278,7 @@ code{color:var(--fog)}
 .ds-comp td:first-child{width:38%;padding-right:10px}
 .ds-comp td span{display:block;color:var(--fog);font-size:12px}
 .ds-comp>.ds-use{margin-top:auto;font-size:12px}
+.ds-comp .ds-shot{display:block;width:100%;height:auto;aspect-ratio:2/1;border-radius:8px;border:1px solid var(--line);margin-bottom:4px}
 .ds-rules{list-style:none;counter-reset:r;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:14px}
 .ds-rules li{counter-increment:r;display:flex;flex-direction:column;gap:6px;background:var(--raised);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
 .ds-rules li::before{content:"0" counter(r);font:500 12px/1 var(--mono);color:var(--dim)}
