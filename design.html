@@ -272,7 +272,7 @@ h1{font-weight:600;line-height:1.04;letter-spacing:-.025em}
   <div class="wrap">
     <span class="mono label">Radius</span>
     <h2>Corners</h2>
-    <p class="ds-intro">Seven steps, from hairline marks to pills. Sizes are as rendered at the 13px root.</p>
+    <p class="ds-intro">Seven steps, from small marks to pills. Sizes are px at the 13px root.</p>
     <div class="ds-boxes">
       <figure class="ds-box-wrap">
         <div class="ds-box r-xs"></div>
@@ -635,14 +635,14 @@ h1{font-weight:600;line-height:1.04;letter-spacing:-.025em}
   <div class="wrap">
     <span class="mono label">Rules</span>
     <h2>What the checks enforce</h2>
-    <p class="ds-intro">These run before every build. A build that breaks one does not ship.</p>
+    <p class="ds-intro">These run in the gate before every build. A build that breaks one does not ship.</p>
     <ol class="ds-rules">
       <li><b>No raw colours</b><span>No hex or rgb() literals, arbitrary colour classes or Tailwind palette classes in src/. A new colour needs a token first.</span><code class="ds-use">ds-lint</code></li>
       <li><b>No one-off sizes</b><span>No text-[Npx], rounded-[..] or shadow-[..]. Type, radius and elevation come from the scale.</span><code class="ds-use">ds-lint</code></li>
       <li><b>Exceptions have a reason</b><span>The few values that must stay exact (saved title presets, export renderers) are listed with a reason. A stale entry fails.</span><code class="ds-use">ds-lint</code></li>
       <li><b>Generated, never hand-edited</b><span>The CSS theme and palette.ts are written from tokens.json. Hand edits fail the check.</span><code class="ds-use">ds-tokens --check</code></li>
-      <li><b>Every component has a contract</b><span>Each ui component has a contract for its exports and props. A missing file, export or prop fails.</span><code class="ds-use">check-components</code></li>
-      <li><b>Chrome and DATA stay apart</b><span>Chrome colours style the interface. DATA colours describe your media (clip kinds, scopes, labels) and keep their exact values.</span><code class="ds-use">tokens.json</code></li>
+      <li><b>Every component has a contract</b><span>Each <code>ui</code> component has a contract for its exports and props. A missing file, export or prop fails.</span><code class="ds-use">check-components</code></li>
+      <li><b>Chrome and data stay apart</b><span>Chrome colours style the interface. Data colours describe your media (clip kinds, scopes, labels) and keep their exact values.</span><code class="ds-use">tokens.json</code></li>
     </ol>
   </div>
 </section>
