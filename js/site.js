@@ -83,6 +83,7 @@ let items = [
   { group: 'Pages', label: 'Edit', hint: '#edit', run: go('#edit') },
   { group: 'Pages', label: 'Export', hint: '#export', run: go('#export') },
   { group: 'Pages', label: 'Looks: before and after', hint: '/presets', run: () => (location.href = 'presets.html') },
+  { group: 'Pages', label: 'Design system: tokens and components', hint: '/design', run: () => (location.href = 'design.html') },
   { group: 'Get SPUD', label: 'Download for Mac', hint: 'DMG', run: () => (location.href = ($('[data-dl]') || {}).href || RELEASES + '/latest') },
   { group: 'Get SPUD', label: 'All releases and source', hint: 'GitHub', run: () => (location.href = RELEASES) },
   { group: 'Tools', label: 'App keyboard shortcuts', hint: '?', run: () => openShortcuts() },
