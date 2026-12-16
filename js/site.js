@@ -64,7 +64,7 @@ const RELEASES = 'https://github.com/LuiGiJohn/spud-releases/releases';
     }
     $('#new').hidden = false;
     const n = $('[data-dl-num]');
-    if (n) n.textContent = '05 ::';
+    if (n) n.textContent = '06 ::';
   } catch (_) {}
 })();
 
