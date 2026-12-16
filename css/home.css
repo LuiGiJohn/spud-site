@@ -82,3 +82,12 @@
   .readout{min-height:140px}
   .readout .name{font-size:24px}
 }
+
+/* films made in SPUD: three cards, each a 16:9 cover over its credit, title and line */
+.films .film{display:flex;flex-direction:column;padding:0;overflow:hidden;color:inherit;text-decoration:none;transition:border-color .2s}
+.films .film img{display:block;width:100%;height:auto;aspect-ratio:16/9;border-bottom:1px solid var(--line)}
+.films .film .k{margin:20px 24px 10px}
+.films .film h3,.films .film p{margin-left:24px;margin-right:24px}
+.films .film p{margin-bottom:24px}
+.films .film:hover,.films .film:focus-visible{border-color:var(--potato-light)}
+.grid.films{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
