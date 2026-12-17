@@ -1,0 +1,178 @@
+{
+  "components": {
+    "components-navigation-rail": {
+      "id": "components-navigation-rail",
+      "path": "./design-system/stories/components/navigation/Rail.stories.tsx",
+      "name": "Rail",
+      "description": "The vertical tab rail beside a panel (Color page, Timeline inspector). A\npill with an accent bar slides to the active tab. `labeled` puts each tab's\nname under its icon (Luminar's rail); otherwise hovering shows it. `active`\nnull shows no selection (e.g. a title is being edited).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Rail",
+        "exportName": "Rail",
+        "filePath": "src/components/ui/Rail.tsx",
+        "props": {
+          "items": {
+            "name": "items",
+            "required": true,
+            "type": {
+              "name": "RailItem<T>[]",
+              "element": {
+                "name": "RailItem<T>"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/Rail.tsx"
+              }
+            ]
+          },
+          "active": {
+            "name": "active",
+            "required": true,
+            "type": {
+              "name": "string | null",
+              "declared": "T | null"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/Rail.tsx"
+              }
+            ]
+          },
+          "onSelect": {
+            "name": "onSelect",
+            "required": true,
+            "type": {
+              "name": "(id: T) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/Rail.tsx"
+              }
+            ]
+          },
+          "labeled": {
+            "name": "labeled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/Rail.tsx"
+              }
+            ]
+          },
+          "footer": {
+            "name": "footer",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Pinned to the bottom of the rail (an action rather than a tab, e.g. Discard Edits).",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/Rail.tsx"
+              }
+            ]
+          }
+        },
+        "typeParams": "T extends string"
+      },
+      "argTypes": {
+        "items": {
+          "name": "items",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "RailItem<T>[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "RailItem<T>"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "RailItem<T>[]"
+            }
+          }
+        },
+        "active": {
+          "name": "active",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "string | null"
+          },
+          "table": {
+            "type": {
+              "summary": "string | null"
+            }
+          }
+        },
+        "onSelect": {
+          "name": "onSelect",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(id: T) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(id: T) => void"
+            }
+          }
+        },
+        "labeled": {
+          "name": "labeled",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "footer": {
+          "name": "footer",
+          "description": "Pinned to the bottom of the rail (an action rather than a tab, e.g. Discard Edits).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

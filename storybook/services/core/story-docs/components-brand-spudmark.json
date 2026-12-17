@@ -1,0 +1,29 @@
+{
+  "components": {
+    "components-brand-spudmark": {
+      "id": "components-brand-spudmark",
+      "name": "SpudMark",
+      "path": "./design-system/stories/components/brand/SpudMark.stories.tsx",
+      "import": "import { Frame } from '../../Frame';\nimport { SpudMark } from '../../../../src/components/ui/SpudMark';",
+      "stories": {
+        "components-brand-spudmark--plain": {
+          "id": "components-brand-spudmark--plain",
+          "name": "Glow=false",
+          "snippet": "const Plain = () => <Frame name=\"SpudMark\" shot={() => <SpudMark size={24} />} />;",
+          "template": [
+            "const Plain = () => <Frame name=\"SpudMark\" shot={() => <SpudMark size={24} />} />;"
+          ]
+        },
+        "components-brand-spudmark--glow": {
+          "id": "components-brand-spudmark--glow",
+          "name": "Glow=true",
+          "snippet": "const Glow = () => <Frame name=\"SpudMark\" shot={() => <SpudMark size={24} glow />} />;",
+          "template": [
+            "const Glow = () => <Frame name=\"SpudMark\" shot={() => <SpudMark size={24} glow />} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

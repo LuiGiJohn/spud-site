@@ -1,6 +1,16 @@
 {
   "v": 1,
   "components": {
+    "start-here": {
+      "id": "start-here",
+      "name": "Starthere",
+      "docgen": {
+        "$ref": "../services/core/docgen/start-here.json#/components/start-here"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/start-here.json#/components/start-here"
+      }
+    },
     "foundations": {
       "id": "foundations",
       "name": "Foundations",
@@ -11,44 +21,227 @@
         "$ref": "../services/core/story-docs/foundations.json#/components/foundations"
       }
     },
-    "components-controls": {
-      "id": "components-controls",
-      "name": "Controls",
+    "components-icons": {
+      "id": "components-icons",
+      "name": "Icons",
       "docgen": {
-        "$ref": "../services/core/docgen/components-controls.json#/components/components-controls"
+        "$ref": "../services/core/docgen/components-icons.json#/components/components-icons"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/components-controls.json#/components/components-controls"
+        "$ref": "../services/core/story-docs/components-icons.json#/components/components-icons"
       }
     },
-    "components-navigation": {
-      "id": "components-navigation",
-      "name": "Navigation",
+    "components-control-iconbutton": {
+      "id": "components-control-iconbutton",
+      "name": "IconButton",
       "docgen": {
-        "$ref": "../services/core/docgen/components-navigation.json#/components/components-navigation"
+        "$ref": "../services/core/docgen/components-control-iconbutton.json#/components/components-control-iconbutton"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/components-navigation.json#/components/components-navigation"
+        "$ref": "../services/core/story-docs/components-control-iconbutton.json#/components/components-control-iconbutton"
       }
     },
-    "components-library": {
-      "id": "components-library",
-      "name": "Library",
+    "components-control-toggle": {
+      "id": "components-control-toggle",
+      "name": "Toggle",
+      "description": "An on / off switch; the knob slides across.",
       "docgen": {
-        "$ref": "../services/core/docgen/components-library.json#/components/components-library"
+        "$ref": "../services/core/docgen/components-control-toggle.json#/components/components-control-toggle"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/components-library.json#/components/components-library"
+        "$ref": "../services/core/story-docs/components-control-toggle.json#/components/components-control-toggle"
       }
     },
-    "components-brand-and-system": {
-      "id": "components-brand-and-system",
-      "name": "Brandandsystem",
+    "components-control-segmented": {
+      "id": "components-control-segmented",
+      "name": "Segmented",
+      "description": "Equal-width choices; a highlight slides to the picked one. Each option keeps its label's width (no\nwrapping or overlap inside a button): when they don't all fit the width it's given, it becomes a\ndropdown of the same height.",
       "docgen": {
-        "$ref": "../services/core/docgen/components-brand-and-system.json#/components/components-brand-and-system"
+        "$ref": "../services/core/docgen/components-control-segmented.json#/components/components-control-segmented"
       },
       "stories": {
-        "$ref": "../services/core/story-docs/components-brand-and-system.json#/components/components-brand-and-system"
+        "$ref": "../services/core/story-docs/components-control-segmented.json#/components/components-control-segmented"
+      }
+    },
+    "components-control-slider": {
+      "id": "components-control-slider",
+      "name": "Slider",
+      "description": "Label + value on top, thin track below. Double-click the label to reset; click the value to type.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-control-slider.json#/components/components-control-slider"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-control-slider.json#/components/components-control-slider"
+      }
+    },
+    "components-control-resetbutton": {
+      "id": "components-control-resetbutton",
+      "name": "ResetButton",
+      "description": "A panel header's reset: greyed out when there is nothing to reset, spins once and confirms with a toast.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-control-resetbutton.json#/components/components-control-resetbutton"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-control-resetbutton.json#/components/components-control-resetbutton"
+      }
+    },
+    "components-control-framepicker": {
+      "id": "components-control-framepicker",
+      "name": "FramePicker",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-control-framepicker.json#/components/components-control-framepicker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-control-framepicker.json#/components/components-control-framepicker"
+      }
+    },
+    "components-control-conformcontrol": {
+      "id": "components-control-conformcontrol",
+      "name": "ConformControl",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-control-conformcontrol.json#/components/components-control-conformcontrol"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-control-conformcontrol.json#/components/components-control-conformcontrol"
+      }
+    },
+    "components-control-showswitch": {
+      "id": "components-control-showswitch",
+      "name": "ShowSwitch",
+      "description": "Show: All / Videos / Photos, with how many of each, and a highlight that slides to the choice.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-control-showswitch.json#/components/components-control-showswitch"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-control-showswitch.json#/components/components-control-showswitch"
+      }
+    },
+    "components-control-tagbar": {
+      "id": "components-control-tagbar",
+      "name": "TagBar",
+      "description": "The culling bar (RapidRAW / Lightroom): stars, a flag and a reject, and six\ncolour labels. In `tag` mode it shows and sets the tags of the clip on the\nColor page or the selection; in `filter` mode it sets what the view shows,\nwith ≥ switching the stars between \"exactly\" and \"at least\".",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-control-tagbar.json#/components/components-control-tagbar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-control-tagbar.json#/components/components-control-tagbar"
+      }
+    },
+    "components-control-tagfilterbutton": {
+      "id": "components-control-tagfilterbutton",
+      "name": "TagFilterButton",
+      "description": "The filter menu: the tag bar in filter mode, in a popover. The button glows\nand names the filter while one is on, with × to clear it.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-control-tagfilterbutton.json#/components/components-control-tagfilterbutton"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-control-tagfilterbutton.json#/components/components-control-tagfilterbutton"
+      }
+    },
+    "components-control-tagmarks": {
+      "id": "components-control-tagmarks",
+      "name": "TagMarks",
+      "description": "A thumbnail's flag and colour label: a small flag or ⊘, and a dot.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-control-tagmarks.json#/components/components-control-tagmarks"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-control-tagmarks.json#/components/components-control-tagmarks"
+      }
+    },
+    "components-navigation-rail": {
+      "id": "components-navigation-rail",
+      "name": "Rail",
+      "description": "The vertical tab rail beside a panel (Color page, Timeline inspector). A\npill with an accent bar slides to the active tab. `labeled` puts each tab's\nname under its icon (Luminar's rail); otherwise hovering shows it. `active`\nnull shows no selection (e.g. a title is being edited).",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-navigation-rail.json#/components/components-navigation-rail"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-navigation-rail.json#/components/components-navigation-rail"
+      }
+    },
+    "components-layout-section": {
+      "id": "components-layout-section",
+      "name": "Section",
+      "description": "A tool card like Luminar Neo's (and RapidRAW's groups): icon and name, the\neye to compare without it and undo to reset it, opening smoothly to its\ncontrols. Each card remembers whether you left it open. The \"edited\" dot\npops in when something changes, and the card glows briefly on reset.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-layout-section.json#/components/components-layout-section"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-layout-section.json#/components/components-layout-section"
+      }
+    },
+    "components-layout-panel": {
+      "id": "components-layout-panel",
+      "name": "Panel",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-layout-panel.json#/components/components-layout-panel"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-layout-panel.json#/components/components-layout-panel"
+      }
+    },
+    "components-card-thumbcard": {
+      "id": "components-card-thumbcard",
+      "name": "ThumbCard",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-card-thumbcard.json#/components/components-card-thumbcard"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-card-thumbcard.json#/components/components-card-thumbcard"
+      }
+    },
+    "components-overlay-contextmenu": {
+      "id": "components-overlay-contextmenu",
+      "name": "ContextMenu",
+      "description": "A right-click menu at the pointer. It renders into <body> so a scrolling\npanel can't clip it, stays inside the window, and closes on a click\nelsewhere, Esc, scroll or resize.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-overlay-contextmenu.json#/components/components-overlay-contextmenu"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-overlay-contextmenu.json#/components/components-overlay-contextmenu"
+      }
+    },
+    "components-overlay-presetpicker": {
+      "id": "components-overlay-presetpicker",
+      "name": "PresetPicker",
+      "description": "A small list of presets that grades `paths` when one is clicked (the Library's\n\"Apply preset\"). Anchored by its bottom-left corner so it opens upward from the bar.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-overlay-presetpicker.json#/components/components-overlay-presetpicker"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-overlay-presetpicker.json#/components/components-overlay-presetpicker"
+      }
+    },
+    "components-feedback-errorboundary": {
+      "id": "components-feedback-errorboundary",
+      "name": "ErrorBoundary",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-feedback-errorboundary.json#/components/components-feedback-errorboundary"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-feedback-errorboundary.json#/components/components-feedback-errorboundary"
+      }
+    },
+    "components-brand-spudmark": {
+      "id": "components-brand-spudmark",
+      "name": "SpudMark",
+      "description": "SPUD's mark: the Pink Potato Design dot (identity/marks/dot-tight.svg, \"R1 · Soft\"), always in\nPotato #D9667F, never outlined or recoloured.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-brand-spudmark.json#/components/components-brand-spudmark"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-brand-spudmark.json#/components/components-brand-spudmark"
+      }
+    },
+    "governance-governance-and-releases": {
+      "id": "governance-governance-and-releases",
+      "name": "Governanceandreleases",
+      "docgen": {
+        "$ref": "../services/core/docgen/governance-governance-and-releases.json#/components/governance-governance-and-releases"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/governance-governance-and-releases.json#/components/governance-governance-and-releases"
       }
     }
   },

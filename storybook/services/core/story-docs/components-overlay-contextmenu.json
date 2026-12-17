@@ -1,0 +1,53 @@
+{
+  "components": {
+    "components-overlay-contextmenu": {
+      "id": "components-overlay-contextmenu",
+      "name": "ContextMenu",
+      "path": "./design-system/stories/components/overlay/ContextMenu.stories.tsx",
+      "import": "import { ContextMenu } from '../../../../src/components/ui/ContextMenu';\nimport { Force } from '../../force';\nimport { Frame } from '../../Frame';",
+      "stories": {
+        "components-overlay-contextmenu--item-default": {
+          "id": "components-overlay-contextmenu--item-default",
+          "name": "Item · State=default",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/overlay/ContextMenu.stories.tsx: (20:74)\n> 20 | export const ItemDefault: Story = { name: 'Item · State=default', render: item(apply) };\n     |                                                                           ^"
+          }
+        },
+        "components-overlay-contextmenu--item-hover": {
+          "id": "components-overlay-contextmenu--item-hover",
+          "name": "Item · State=hover",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/overlay/ContextMenu.stories.tsx: (21:70)\n> 21 | export const ItemHover: Story = { name: 'Item · State=hover', render: item(apply, true) };\n     |                                                                       ^"
+          }
+        },
+        "components-overlay-contextmenu--item-danger": {
+          "id": "components-overlay-contextmenu--item-danger",
+          "name": "Item · State=danger",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/overlay/ContextMenu.stories.tsx: (22:72)\n> 22 | export const ItemDanger: Story = { name: 'Item · State=danger', render: item(del) };\n     |                                                                         ^"
+          }
+        },
+        "components-overlay-contextmenu--item-danger-hover": {
+          "id": "components-overlay-contextmenu--item-danger-hover",
+          "name": "Item · State=danger-hover",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/overlay/ContextMenu.stories.tsx: (23:83)\n> 23 | export const ItemDangerHover: Story = { name: 'Item · State=danger-hover', render: item(del, true) };\n     |                                                                                    ^"
+          }
+        },
+        "components-overlay-contextmenu--menu": {
+          "id": "components-overlay-contextmenu--menu",
+          "name": "ContextMenu",
+          "snippet": "const Menu = () => (\n  <Frame name=\"ContextMenu\" shot={() => (\n    <ContextMenu x={185} y={95} onClose={noop} items={[apply, { label: 'Copy grade', icon: SlidersHorizontal, onSelect: noop }, { ...del, separated: true }]} />\n  )} />\n);",
+          "template": [
+            "const Menu = () => (\n  <Frame name=\"ContextMenu\" shot={() => (\n    <ContextMenu x={185} y={95} onClose={noop} items={[apply, { label: 'Copy grade', icon: SlidersHorizontal, onSelect: noop }, { ...del, separated: true }]} />\n  )} />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

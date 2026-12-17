@@ -1,0 +1,81 @@
+{
+  "components": {
+    "components-control-tagmarks": {
+      "id": "components-control-tagmarks",
+      "path": "./design-system/stories/components/control/TagMarks.stories.tsx",
+      "name": "TagMarks",
+      "description": "A thumbnail's flag and colour label: a small flag or ⊘, and a dot.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TagMarks",
+        "exportName": "TagMarks",
+        "filePath": "src/components/ui/Tags.tsx",
+        "props": {
+          "path": {
+            "name": "path",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/Tags.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "''"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/Tags.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "path": {
+          "name": "path",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "''"
+            }
+          }
+        }
+      }
+    }
+  }
+}

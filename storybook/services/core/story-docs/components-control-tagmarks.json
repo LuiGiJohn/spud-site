@@ -1,0 +1,103 @@
+{
+  "components": {
+    "components-control-tagmarks": {
+      "id": "components-control-tagmarks",
+      "name": "TagMarks",
+      "path": "./design-system/stories/components/control/TagMarks.stories.tsx",
+      "import": "import { Frame } from '../../Frame';\nimport { TagMarks } from '../../../../src/components/ui/Tags';",
+      "stories": {
+        "components-control-tagmarks--picked-off": {
+          "id": "components-control-tagmarks--picked-off",
+          "name": "Flag=picked, Label=off",
+          "snippet": "const PickedOff = () => <TagMarks />;",
+          "template": [
+            "const PickedOff = () => <TagMarks",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `...marks('picked', false)` could not be resolved statically."
+        },
+        "components-control-tagmarks--rejected-off": {
+          "id": "components-control-tagmarks--rejected-off",
+          "name": "Flag=rejected, Label=off",
+          "snippet": "const RejectedOff = () => <TagMarks />;",
+          "template": [
+            "const RejectedOff = () => <TagMarks",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `...marks('rejected', false)` could not be resolved statically."
+        },
+        "components-control-tagmarks--none-on": {
+          "id": "components-control-tagmarks--none-on",
+          "name": "Flag=none, Label=on",
+          "snippet": "const NoneOn = () => <TagMarks />;",
+          "template": [
+            "const NoneOn = () => <TagMarks",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `...marks(null, true)` could not be resolved statically."
+        },
+        "components-control-tagmarks--picked-on": {
+          "id": "components-control-tagmarks--picked-on",
+          "name": "Flag=picked, Label=on",
+          "snippet": "const PickedOn = () => <TagMarks />;",
+          "template": [
+            "const PickedOn = () => <TagMarks",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `...marks('picked', true)` could not be resolved statically."
+        },
+        "components-control-tagmarks--rejected-on": {
+          "id": "components-control-tagmarks--rejected-on",
+          "name": "Flag=rejected, Label=on",
+          "snippet": "const RejectedOn = () => <TagMarks />;",
+          "template": [
+            "const RejectedOn = () => <TagMarks",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `...marks('rejected', true)` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

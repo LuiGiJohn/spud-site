@@ -1,0 +1,141 @@
+{
+  "components": {
+    "components-overlay-contextmenu": {
+      "id": "components-overlay-contextmenu",
+      "path": "./design-system/stories/components/overlay/ContextMenu.stories.tsx",
+      "name": "ContextMenu",
+      "description": "A right-click menu at the pointer. It renders into <body> so a scrolling\npanel can't clip it, stays inside the window, and closes on a click\nelsewhere, Esc, scroll or resize.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ContextMenu",
+        "exportName": "ContextMenu",
+        "filePath": "src/components/ui/ContextMenu.tsx",
+        "props": {
+          "x": {
+            "name": "x",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/ContextMenu.tsx"
+              }
+            ]
+          },
+          "y": {
+            "name": "y",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/ContextMenu.tsx"
+              }
+            ]
+          },
+          "items": {
+            "name": "items",
+            "required": true,
+            "type": {
+              "name": "MenuItem[]",
+              "element": {
+                "name": "MenuItem"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/ContextMenu.tsx"
+              }
+            ]
+          },
+          "onClose": {
+            "name": "onClose",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/ContextMenu.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "x": {
+          "name": "x",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "y": {
+          "name": "y",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "items": {
+          "name": "items",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "MenuItem[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "MenuItem"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "MenuItem[]"
+            }
+          }
+        },
+        "onClose": {
+          "name": "onClose",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

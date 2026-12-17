@@ -1,0 +1,45 @@
+{
+  "components": {
+    "components-control-iconbutton": {
+      "id": "components-control-iconbutton",
+      "name": "IconButton",
+      "path": "./design-system/stories/components/control/IconButton.stories.tsx",
+      "import": "import { Force } from '../../force';\nimport { Frame } from '../../Frame';\nimport { IconButton } from '../../../../src/components/ui/IconButton';\nimport { RotateCcw } from 'lucide-react';",
+      "stories": {
+        "components-control-iconbutton--default": {
+          "id": "components-control-iconbutton--default",
+          "name": "State=default",
+          "snippet": "const Default = () => <Frame name=\"IconButton\" shot={() => <IconButton title=\"Reset\">{icon}</IconButton>} />;",
+          "template": [
+            "const Default = () => <Frame name=\"IconButton\" shot={() => <IconButton title=\"Reset\">{icon}</IconButton>} />;"
+          ]
+        },
+        "components-control-iconbutton--hover": {
+          "id": "components-control-iconbutton--hover",
+          "name": "State=hover",
+          "snippet": "const Hover = () => <Frame name=\"IconButton\" shot={() => <Force state=\"hover\"><IconButton title=\"Reset\">{icon}</IconButton></Force>} />;",
+          "template": [
+            "const Hover = () => <Frame name=\"IconButton\" shot={() => <Force state=\"hover\"><IconButton title=\"Reset\">{icon}</IconButton></Force>} />;"
+          ]
+        },
+        "components-control-iconbutton--active": {
+          "id": "components-control-iconbutton--active",
+          "name": "State=active",
+          "snippet": "const Active = () => <Frame name=\"IconButton\" shot={() => <IconButton title=\"Reset\" active>{icon}</IconButton>} />;",
+          "template": [
+            "const Active = () => <Frame name=\"IconButton\" shot={() => <IconButton title=\"Reset\" active>{icon}</IconButton>} />;"
+          ]
+        },
+        "components-control-iconbutton--disabled": {
+          "id": "components-control-iconbutton--disabled",
+          "name": "State=disabled",
+          "snippet": "const Disabled = () => <Frame name=\"IconButton\" shot={() => <IconButton title=\"Reset\" disabled>{icon}</IconButton>} />;",
+          "template": [
+            "const Disabled = () => <Frame name=\"IconButton\" shot={() => <IconButton title=\"Reset\" disabled>{icon}</IconButton>} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

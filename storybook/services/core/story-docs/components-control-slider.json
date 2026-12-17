@@ -1,0 +1,45 @@
+{
+  "components": {
+    "components-control-slider": {
+      "id": "components-control-slider",
+      "name": "Slider",
+      "path": "./design-system/stories/components/control/Slider.stories.tsx",
+      "import": "import { Force } from '../../force';\nimport { Frame } from '../../Frame';\nimport { Slider } from '../../../../src/components/ui/Slider';",
+      "stories": {
+        "components-control-slider--default": {
+          "id": "components-control-slider--default",
+          "name": "State=default",
+          "snippet": "const Default = () => <Frame name=\"Slider\" shot={() => <Exposure start={0} />} />;",
+          "template": [
+            "const Default = () => <Frame name=\"Slider\" shot={() => <Exposure start={0} />} />;"
+          ]
+        },
+        "components-control-slider--hover": {
+          "id": "components-control-slider--hover",
+          "name": "State=hover",
+          "snippet": "const Hover = () => <Frame name=\"Slider\" shot={() => <Force state=\"hover\" target=\"#storybook-root input[type=range]\"><Exposure start={0} /></Force>} />;",
+          "template": [
+            "const Hover = () => <Frame name=\"Slider\" shot={() => <Force state=\"hover\" target=\"#storybook-root input[type=range]\"><Exposure start={0} /></Force>} />;"
+          ]
+        },
+        "components-control-slider--active": {
+          "id": "components-control-slider--active",
+          "name": "State=active",
+          "snippet": "const Active = () => <Frame name=\"Slider\" shot={() => <Force state=\"active\" target=\"#storybook-root input[type=range]\"><Exposure start={0.4} /></Force>} />;",
+          "template": [
+            "const Active = () => <Frame name=\"Slider\" shot={() => <Force state=\"active\" target=\"#storybook-root input[type=range]\"><Exposure start={0.4} /></Force>} />;"
+          ]
+        },
+        "components-control-slider--keyframed": {
+          "id": "components-control-slider--keyframed",
+          "name": "State=keyframed",
+          "snippet": "const Keyframed = () => <Frame name=\"Slider\" shot={() => <Exposure start={0.4} kf={key} />} />;",
+          "template": [
+            "const Keyframed = () => <Frame name=\"Slider\" shot={() => <Exposure start={0.4} kf={key} />} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

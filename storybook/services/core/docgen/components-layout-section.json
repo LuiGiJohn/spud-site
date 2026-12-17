@@ -1,0 +1,577 @@
+{
+  "components": {
+    "components-layout-section": {
+      "id": "components-layout-section",
+      "path": "./design-system/stories/components/layout/Section.stories.tsx",
+      "name": "Section",
+      "description": "A tool card like Luminar Neo's (and RapidRAW's groups): icon and name, the\neye to compare without it and undo to reset it, opening smoothly to its\ncontrols. Each card remembers whether you left it open. The \"edited\" dot\npops in when something changes, and the card glows briefly on reset.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Section",
+        "exportName": "Section",
+        "filePath": "src/components/ui/Section.tsx",
+        "props": {
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SectionProps",
+              "fileName": "src/components/ui/Section.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SectionProps",
+                "fileName": "src/components/ui/Section.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SectionProps",
+              "fileName": "src/components/ui/Section.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SectionProps",
+                "fileName": "src/components/ui/Section.tsx"
+              }
+            ]
+          },
+          "defaultOpen": {
+            "name": "defaultOpen",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "SectionProps",
+              "fileName": "src/components/ui/Section.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SectionProps",
+                "fileName": "src/components/ui/Section.tsx"
+              }
+            ]
+          },
+          "active": {
+            "name": "active",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SectionProps",
+              "fileName": "src/components/ui/Section.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SectionProps",
+                "fileName": "src/components/ui/Section.tsx"
+              }
+            ]
+          },
+          "onReset": {
+            "name": "onReset",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SectionProps",
+              "fileName": "src/components/ui/Section.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SectionProps",
+                "fileName": "src/components/ui/Section.tsx"
+              }
+            ]
+          },
+          "right": {
+            "name": "right",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SectionProps",
+              "fileName": "src/components/ui/Section.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SectionProps",
+                "fileName": "src/components/ui/Section.tsx"
+              }
+            ]
+          },
+          "icon": {
+            "name": "icon",
+            "required": false,
+            "type": {
+              "name": "LucideIcon"
+            },
+            "description": "The tool's icon before its name (Luminar's tool cards).",
+            "defaultValue": null,
+            "parent": {
+              "name": "SectionProps",
+              "fileName": "src/components/ui/Section.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SectionProps",
+                "fileName": "src/components/ui/Section.tsx"
+              }
+            ]
+          },
+          "ai": {
+            "name": "ai",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "An \"AI\" superscript after the name.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SectionProps",
+              "fileName": "src/components/ui/Section.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SectionProps",
+                "fileName": "src/components/ui/Section.tsx"
+              }
+            ]
+          },
+          "onBypass": {
+            "name": "onBypass",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Eye toggle: preview the image without this tool's settings.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SectionProps",
+              "fileName": "src/components/ui/Section.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SectionProps",
+                "fileName": "src/components/ui/Section.tsx"
+              }
+            ]
+          },
+          "bypassed": {
+            "name": "bypassed",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SectionProps",
+              "fileName": "src/components/ui/Section.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SectionProps",
+                "fileName": "src/components/ui/Section.tsx"
+              }
+            ]
+          },
+          "tabs": {
+            "name": "tabs",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "A row under the header (e.g. \"Adjustments | Masking\" tabs).",
+            "defaultValue": null,
+            "parent": {
+              "name": "SectionProps",
+              "fileName": "src/components/ui/Section.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SectionProps",
+                "fileName": "src/components/ui/Section.tsx"
+              }
+            ]
+          },
+          "open": {
+            "name": "open",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Open state kept by the caller (the Edits tools share theirs across pages); `alt`: ⌥ was held.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SectionProps",
+              "fileName": "src/components/ui/Section.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SectionProps",
+                "fileName": "src/components/ui/Section.tsx"
+              }
+            ]
+          },
+          "onOpenChange": {
+            "name": "onOpenChange",
+            "required": false,
+            "type": {
+              "name": "(open: boolean, alt: boolean) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SectionProps",
+              "fileName": "src/components/ui/Section.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SectionProps",
+                "fileName": "src/components/ui/Section.tsx"
+              }
+            ]
+          },
+          "summary": {
+            "name": "summary",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Closed: a short line of what's changed, beside the name.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SectionProps",
+              "fileName": "src/components/ui/Section.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SectionProps",
+                "fileName": "src/components/ui/Section.tsx"
+              }
+            ]
+          },
+          "focusKey": {
+            "name": "focusKey",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Asks the card to scroll into view when this number changes (opened elsewhere, e.g. by a search).",
+            "defaultValue": null,
+            "parent": {
+              "name": "SectionProps",
+              "fileName": "src/components/ui/Section.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SectionProps",
+                "fileName": "src/components/ui/Section.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SectionProps",
+              "fileName": "src/components/ui/Section.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SectionProps",
+                "fileName": "src/components/ui/Section.tsx"
+              }
+            ]
+          },
+          "tool": {
+            "name": "tool",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "data-tool on the card, for finding a control inside it.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SectionProps",
+              "fileName": "src/components/ui/Section.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SectionProps",
+                "fileName": "src/components/ui/Section.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "title": {
+          "name": "title",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "defaultOpen": {
+          "name": "defaultOpen",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "active": {
+          "name": "active",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onReset": {
+          "name": "onReset",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "right": {
+          "name": "right",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "icon": {
+          "name": "icon",
+          "description": "The tool's icon before its name (Luminar's tool cards).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "LucideIcon"
+          },
+          "table": {
+            "type": {
+              "summary": "LucideIcon"
+            }
+          }
+        },
+        "ai": {
+          "name": "ai",
+          "description": "An \"AI\" superscript after the name.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onBypass": {
+          "name": "onBypass",
+          "description": "Eye toggle: preview the image without this tool's settings.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "bypassed": {
+          "name": "bypassed",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "tabs": {
+          "name": "tabs",
+          "description": "A row under the header (e.g. \"Adjustments | Masking\" tabs).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "open": {
+          "name": "open",
+          "description": "Open state kept by the caller (the Edits tools share theirs across pages); `alt`: ⌥ was held.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onOpenChange": {
+          "name": "onOpenChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(open: boolean, alt: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(open: boolean, alt: boolean) => void"
+            }
+          }
+        },
+        "summary": {
+          "name": "summary",
+          "description": "Closed: a short line of what's changed, beside the name.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "focusKey": {
+          "name": "focusKey",
+          "description": "Asks the card to scroll into view when this number changes (opened elsewhere, e.g. by a search).",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "tool": {
+          "name": "tool",
+          "description": "data-tool on the card, for finding a control inside it.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

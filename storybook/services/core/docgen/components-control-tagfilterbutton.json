@@ -1,0 +1,156 @@
+{
+  "components": {
+    "components-control-tagfilterbutton": {
+      "id": "components-control-tagfilterbutton",
+      "path": "./design-system/stories/components/control/TagFilterButton.stories.tsx",
+      "name": "TagFilterButton",
+      "description": "The filter menu: the tag bar in filter mode, in a popover. The button glows\nand names the filter while one is on, with × to clear it.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TagFilterButton",
+        "exportName": "TagFilterButton",
+        "filePath": "src/components/ui/Tags.tsx",
+        "props": {
+          "shown": {
+            "name": "shown",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/Tags.tsx"
+              }
+            ]
+          },
+          "total": {
+            "name": "total",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/Tags.tsx"
+              }
+            ]
+          },
+          "align": {
+            "name": "align",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"left\" | \"right\"",
+              "value": [
+                {
+                  "value": "\"left\""
+                },
+                {
+                  "value": "\"right\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "'right'"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/Tags.tsx"
+              }
+            ]
+          },
+          "up": {
+            "name": "up",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "true"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/Tags.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "shown": {
+          "name": "shown",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "total": {
+          "name": "total",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "align": {
+          "name": "align",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"left\" | \"right\"",
+            "name": "enum",
+            "value": [
+              "left",
+              "right"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"left\" | \"right\""
+            },
+            "defaultValue": {
+              "summary": "'right'"
+            }
+          }
+        },
+        "up": {
+          "name": "up",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        }
+      }
+    }
+  }
+}

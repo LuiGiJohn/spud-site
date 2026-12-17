@@ -620,19 +620,19 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">5/5 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">5/5 infos</a><span class="filter-pill ok" aria-disabled="true">24 stories ok</span></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">6/23 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">10/23 infos</a><a class="filter-pill err" data-k="story-errors" href="#filter-story-errors">40/85 story errors</a><a class="filter-pill info" data-k="story-warnings" href="#filter-story-warnings">5/85 incomplete snippets</a></div>
   </div>
 </header>
 <main>
   <div class="wrap">
     <div class="note ok" style="margin-bottom: 16px;">
-              Using <code>react-component-meta</code>. Generation took <strong>0.3s</strong>.
+              Using <code>react-component-meta</code>. Generation took <strong>0.0s</strong>.
             </div>
     <h2 class="section-title">Components</h2>
     <div class="grid" role="list">
       
 <article
-  id="components-brand-and-system"
+  id="components-control-conformcontrol"
   class="card 
   has-error
   has-info
@@ -641,28 +641,28 @@
   
   no-doc-error"
   role="listitem"
-  aria-label="Brandandsystem">
+  aria-label="ConformControl">
   <div class="head">
     <div class="title">
-      <h2><span class="status-dot dot-err"></span> Brandandsystem</h2>
+      <h2><span class="status-dot dot-err"></span> ConformControl</h2>
       <div class="badges">
-        <label for="c-0-components-brand-and-system-err" class="badge err as-toggle">API error</label>
-        <label for="c-0-components-brand-and-system-info" class="badge info as-toggle">1 info</label>
-        <label for="c-0-components-brand-and-system-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-0-components-control-conformcontrol-err" class="badge err as-toggle">API error</label>
+        <label for="c-0-components-control-conformcontrol-info" class="badge info as-toggle">1 info</label>
+        <label for="c-0-components-control-conformcontrol-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
     </div>
-    <div class="meta" title="./design-system/stories/Brand.stories.tsx">components-brand-and-system · ./design-system/stories/Brand.stories.tsx</div>
+    <div class="meta" title="./design-system/stories/components/control/ConformControl.stories.tsx">components-control-conformcontrol · ./design-system/stories/components/control/ConformControl.stories.tsx</div>
     
     
     
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-0-components-brand-and-system-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-0-components-brand-and-system-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-0-components-brand-and-system-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-0-components-control-conformcontrol-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-0-components-control-conformcontrol-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-0-components-control-conformcontrol-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -674,133 +674,19 @@
     <div class="note err">
       <div class="note-title">API error</div>
       <div class="note-body"><pre><code>We could not detect the component from your story file. Specify meta.component.
-design-system/stories/Brand.stories.tsx: (5:0)
-&gt; 5 | const meta = { title: &#39;Components/Brand and system&#39; } satisfies Meta;
+design-system/stories/components/control/ConformControl.stories.tsx: (5:0)
+&gt; 5 | const meta = { title: &#39;Components/Control/ConformControl&#39; } satisfies Meta;
     | ^
 
-./design-system/stories/Brand.stories.tsx:
-// One story per component, using the sample props in ../shots/samples.tsx.
+./design-system/stories/components/control/ConformControl.stories.tsx:
+// Figma: 04 · Components › FramePicker, PresetPicker, ConformControl › ConformControl (no variants).
 import type { Meta, StoryObj } from &#39;@storybook/react-vite&#39;;
-import { Frame } from &#39;./Frame&#39;;
+import { Frame } from &#39;../../Frame&#39;;
 
-const meta = { title: &#39;Components/Brand and system&#39; } satisfies Meta;
+const meta = { title: &#39;Components/Control/ConformControl&#39; } satisfies Meta;
 export default meta;
 type Story = StoryObj&lt;typeof meta&gt;;
 
-export const SpudMark: Story = { name: &#39;SpudMark&#39;, render: () =&gt; &lt;Frame name=&quot;SpudMark&quot; /&gt; };
-export const ErrorBoundary: Story = { name: &#39;ErrorBoundary&#39;, render: () =&gt; &lt;Frame name=&quot;ErrorBoundary&quot; /&gt; };
-</code></pre></div>
-    </div>
-        </div>
-    
-        <div class="panel panel-info">
-          
-    <div class="note info">
-      <div class="note-title">Info</div>
-      <div class="note-body">No description found. Write a jsdoc comment such as /** Component description */.</div>
-    </div>
-        </div>
-    
-    
-        <div class="panel panel-stories">
-          
-          
-          
-          <div class="note ok">
-                <div class="row">
-                  <span class="ex-name">Imports</span>
-                </div>
-                <pre><code>import { Frame } from './Frame';</code></pre>
-              </div>
-          
-          
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">SpudMark</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const SpudMark = () =&gt; &lt;Frame name=&quot;SpudMark&quot; /&gt;;</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">ErrorBoundary</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const ErrorBoundary = () =&gt; &lt;Frame name=&quot;ErrorBoundary&quot; /&gt;;</code></pre>
-              
-            </div>
-        </div>
-    
-    
-  </div>
-</article>
-<article
-  id="components-controls"
-  class="card 
-  has-error
-  has-info
-  no-story-error
-  no-story-warning
-  
-  no-doc-error"
-  role="listitem"
-  aria-label="Controls">
-  <div class="head">
-    <div class="title">
-      <h2><span class="status-dot dot-err"></span> Controls</h2>
-      <div class="badges">
-        <label for="c-1-components-controls-err" class="badge err as-toggle">API error</label>
-        <label for="c-1-components-controls-info" class="badge info as-toggle">1 info</label>
-        <label for="c-1-components-controls-stories" class="badge ok as-toggle">7 stories</label>
-        
-        
-      </div>
-    </div>
-    <div class="meta" title="./design-system/stories/Controls.stories.tsx">components-controls · ./design-system/stories/Controls.stories.tsx</div>
-    
-    
-    
-  </div>
-
-  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-1-components-controls-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-1-components-controls-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-1-components-controls-stories" class="tg tg-stories" type="checkbox" hidden />
-  
-  
-  
-
-  <div class="panels">
-    
-        <div class="panel panel-err">
-          
-    <div class="note err">
-      <div class="note-title">API error</div>
-      <div class="note-body"><pre><code>We could not detect the component from your story file. Specify meta.component.
-design-system/stories/Controls.stories.tsx: (5:0)
-&gt; 5 | const meta = { title: &#39;Components/Controls&#39; } satisfies Meta;
-    | ^
-
-./design-system/stories/Controls.stories.tsx:
-// One story per component, using the sample props in ../shots/samples.tsx.
-import type { Meta, StoryObj } from &#39;@storybook/react-vite&#39;;
-import { Frame } from &#39;./Frame&#39;;
-
-const meta = { title: &#39;Components/Controls&#39; } satisfies Meta;
-export default meta;
-type Story = StoryObj&lt;typeof meta&gt;;
-
-export const IconButton: Story = { name: &#39;IconButton&#39;, render: () =&gt; &lt;Frame name=&quot;IconButton&quot; /&gt; };
-export const Toggle: Story = { name: &#39;Toggle&#39;, render: () =&gt; &lt;Frame name=&quot;Toggle&quot; /&gt; };
-export const Segmented: Story = { name: &#39;Segmented&#39;, render: () =&gt; &lt;Frame name=&quot;Segmented&quot; /&gt; };
-export const Slider: Story = { name: &#39;Slider&#39;, render: () =&gt; &lt;Frame name=&quot;Slider&quot; /&gt; };
-export const ResetButton: Story = { name: &#39;ResetButton&#39;, render: () =&gt; &lt;Frame name=&quot;ResetButton&quot; /&gt; };
-export const FramePicker: Story = { name: &#39;FramePicker&#39;, render: () =&gt; &lt;Frame name=&quot;FramePicker&quot; /&gt; };
 export const ConformControl: Story = { name: &#39;ConformControl&#39;, render: () =&gt; &lt;Frame name=&quot;ConformControl&quot; /&gt; };
 </code></pre></div>
     </div>
@@ -823,70 +709,10 @@ export const ConformControl: Story = { name: &#39;ConformControl&#39;, render: (
                 <div class="row">
                   <span class="ex-name">Imports</span>
                 </div>
-                <pre><code>import { Frame } from './Frame';</code></pre>
+                <pre><code>import { Frame } from '../../Frame';</code></pre>
               </div>
           
           
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">IconButton</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const IconButton = () =&gt; &lt;Frame name=&quot;IconButton&quot; /&gt;;</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">Toggle</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const Toggle = () =&gt; &lt;Frame name=&quot;Toggle&quot; /&gt;;</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">Segmented</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const Segmented = () =&gt; &lt;Frame name=&quot;Segmented&quot; /&gt;;</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">Slider</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const Slider = () =&gt; &lt;Frame name=&quot;Slider&quot; /&gt;;</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">ResetButton</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const ResetButton = () =&gt; &lt;Frame name=&quot;ResetButton&quot; /&gt;;</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">FramePicker</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const FramePicker = () =&gt; &lt;Frame name=&quot;FramePicker&quot; /&gt;;</code></pre>
-              
-            </div>
             <div class="note ok">
               <div class="row">
                 <span class="ex-name">ConformControl</span>
@@ -895,6 +721,256 @@ export const ConformControl: Story = { name: &#39;ConformControl&#39;, render: (
               
               
               <pre><code>const ConformControl = () =&gt; &lt;Frame name=&quot;ConformControl&quot; /&gt;;</code></pre>
+              
+            </div>
+        </div>
+    
+    
+  </div>
+</article>
+<article
+  id="components-overlay-contextmenu"
+  class="card 
+  no-error
+  no-info
+  has-story-error
+  no-story-warning
+  
+  no-doc-error"
+  role="listitem"
+  aria-label="ContextMenu">
+  <div class="head">
+    <div class="title">
+      <h2><span class="status-dot dot-err"></span> ContextMenu</h2>
+      <div class="badges">
+        <label for="c-1-components-overlay-contextmenu-props" class="badge ok as-toggle">4 prop types</label>
+        
+        <label for="c-1-components-overlay-contextmenu-stories" class="badge err as-toggle">4/5 story errors</label>
+        
+        
+      </div>
+    </div>
+    <div class="meta" title="./design-system/stories/components/overlay/ContextMenu.stories.tsx">components-overlay-contextmenu · ./design-system/stories/components/overlay/ContextMenu.stories.tsx</div>
+    
+    <div class="hint">A right-click menu at the pointer. It renders into &lt;body&gt; so a scrolling
+panel can&#39;t clip it, stays inside the window, and closes on a click
+elsewhere, Esc, scroll or resize.</div>
+    
+  </div>
+
+  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
+  
+  
+  <input id="c-1-components-overlay-contextmenu-stories" class="tg tg-stories" type="checkbox" hidden />
+  
+  
+  <input id="c-1-components-overlay-contextmenu-props" class="tg tg-props" type="checkbox" hidden />
+
+  <div class="panels">
+    
+    
+    
+        <div class="panel panel-props">
+          <div class="note ok">
+            <div class="row">
+              <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
+              <span class="badge ok">4 prop types</span>
+            </div>
+            <pre><code>Component: src/components/ui/ContextMenu.tsx::ContextMenu</code></pre>
+            <pre><code>Props:</code></pre>
+            <pre><code>items: MenuItem[]
+
+onClose: () =&gt; void
+
+x: number
+
+y: number</code></pre>
+          </div>
+        </div>
+    
+        <div class="panel panel-stories">
+          
+            <div class="note err">
+              <div class="row">
+                <span class="ex-name">Item · State=default</span>
+                <span class="badge err">story error</span>
+                
+              </div>
+              
+              
+              
+              
+              <pre><code>Expected render to be an arrow function or function expression
+design-system/stories/components/overlay/ContextMenu.stories.tsx: (20:74)
+&gt; 20 | export const ItemDefault: Story = { name: &#39;Item · State=default&#39;, render: item(apply) };
+     |                                                                           ^</code></pre>
+            </div>
+            <div class="note err">
+              <div class="row">
+                <span class="ex-name">Item · State=hover</span>
+                <span class="badge err">story error</span>
+                
+              </div>
+              
+              
+              
+              
+              <pre><code>Expected render to be an arrow function or function expression
+design-system/stories/components/overlay/ContextMenu.stories.tsx: (21:70)
+&gt; 21 | export const ItemHover: Story = { name: &#39;Item · State=hover&#39;, render: item(apply, true) };
+     |                                                                       ^</code></pre>
+            </div>
+            <div class="note err">
+              <div class="row">
+                <span class="ex-name">Item · State=danger</span>
+                <span class="badge err">story error</span>
+                
+              </div>
+              
+              
+              
+              
+              <pre><code>Expected render to be an arrow function or function expression
+design-system/stories/components/overlay/ContextMenu.stories.tsx: (22:72)
+&gt; 22 | export const ItemDanger: Story = { name: &#39;Item · State=danger&#39;, render: item(del) };
+     |                                                                         ^</code></pre>
+            </div>
+            <div class="note err">
+              <div class="row">
+                <span class="ex-name">Item · State=danger-hover</span>
+                <span class="badge err">story error</span>
+                
+              </div>
+              
+              
+              
+              
+              <pre><code>Expected render to be an arrow function or function expression
+design-system/stories/components/overlay/ContextMenu.stories.tsx: (23:83)
+&gt; 23 | export const ItemDangerHover: Story = { name: &#39;Item · State=danger-hover&#39;, render: item(del, true) };
+     |                                                                                    ^</code></pre>
+            </div>
+          
+          
+          <div class="note ok">
+                <div class="row">
+                  <span class="ex-name">Imports</span>
+                </div>
+                <pre><code>import { ContextMenu } from '../../../../src/components/ui/ContextMenu';
+import { Force } from '../../force';
+import { Frame } from '../../Frame';</code></pre>
+              </div>
+          
+          
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">ContextMenu</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Menu = () =&gt; (
+  &lt;Frame name=&quot;ContextMenu&quot; shot={() =&gt; (
+    &lt;ContextMenu x={185} y={95} onClose={noop} items={[apply, { label: &#39;Copy grade&#39;, icon: SlidersHorizontal, onSelect: noop }, { ...del, separated: true }]} /&gt;
+  )} /&gt;
+);</code></pre>
+              
+            </div>
+        </div>
+    
+    
+  </div>
+</article>
+<article
+  id="components-feedback-errorboundary"
+  class="card 
+  has-error
+  has-info
+  no-story-error
+  no-story-warning
+  
+  no-doc-error"
+  role="listitem"
+  aria-label="ErrorBoundary">
+  <div class="head">
+    <div class="title">
+      <h2><span class="status-dot dot-err"></span> ErrorBoundary</h2>
+      <div class="badges">
+        <label for="c-2-components-feedback-errorboundary-err" class="badge err as-toggle">API error</label>
+        <label for="c-2-components-feedback-errorboundary-info" class="badge info as-toggle">1 info</label>
+        <label for="c-2-components-feedback-errorboundary-stories" class="badge ok as-toggle">1 story</label>
+        
+        
+      </div>
+    </div>
+    <div class="meta" title="./design-system/stories/components/feedback/ErrorBoundary.stories.tsx">components-feedback-errorboundary · ./design-system/stories/components/feedback/ErrorBoundary.stories.tsx</div>
+    
+    
+    
+  </div>
+
+  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
+  <input id="c-2-components-feedback-errorboundary-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-2-components-feedback-errorboundary-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-2-components-feedback-errorboundary-stories" class="tg tg-stories" type="checkbox" hidden />
+  
+  
+  
+
+  <div class="panels">
+    
+        <div class="panel panel-err">
+          
+    <div class="note err">
+      <div class="note-title">API error</div>
+      <div class="note-body"><pre><code>We could not detect the component from your story file. Specify meta.component.
+design-system/stories/components/feedback/ErrorBoundary.stories.tsx: (5:0)
+&gt; 5 | const meta = { title: &#39;Components/Feedback/ErrorBoundary&#39; } satisfies Meta;
+    | ^
+
+./design-system/stories/components/feedback/ErrorBoundary.stories.tsx:
+// Figma: 04 · Components › Feedback · ErrorBoundary.
+import type { Meta, StoryObj } from &#39;@storybook/react-vite&#39;;
+import { Frame } from &#39;../../Frame&#39;;
+
+const meta = { title: &#39;Components/Feedback/ErrorBoundary&#39; } satisfies Meta;
+export default meta;
+type Story = StoryObj&lt;typeof meta&gt;;
+
+export const Failed: Story = { name: &#39;State=error&#39;, render: () =&gt; &lt;Frame name=&quot;ErrorBoundary&quot; /&gt; };
+</code></pre></div>
+    </div>
+        </div>
+    
+        <div class="panel panel-info">
+          
+    <div class="note info">
+      <div class="note-title">Info</div>
+      <div class="note-body">No description found. Write a jsdoc comment such as /** Component description */.</div>
+    </div>
+        </div>
+    
+    
+        <div class="panel panel-stories">
+          
+          
+          
+          <div class="note ok">
+                <div class="row">
+                  <span class="ex-name">Imports</span>
+                </div>
+                <pre><code>import { Frame } from '../../Frame';</code></pre>
+              </div>
+          
+          
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">State=error</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Failed = () =&gt; &lt;Frame name=&quot;ErrorBoundary&quot; /&gt;;</code></pre>
               
             </div>
         </div>
@@ -917,9 +993,9 @@ export const ConformControl: Story = { name: &#39;ConformControl&#39;, render: (
     <div class="title">
       <h2><span class="status-dot dot-err"></span> Foundations</h2>
       <div class="badges">
-        <label for="c-2-foundations-err" class="badge err as-toggle">API error</label>
-        <label for="c-2-foundations-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-2-foundations-stories" class="badge ok as-toggle">5 stories</label>
+        <label for="c-3-foundations-err" class="badge err as-toggle">API error</label>
+        <label for="c-3-foundations-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-3-foundations-stories" class="badge ok as-toggle">6 stories</label>
         
         
       </div>
@@ -931,9 +1007,9 @@ export const ConformControl: Story = { name: &#39;ConformControl&#39;, render: (
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-2-foundations-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-2-foundations-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-2-foundations-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-3-foundations-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-3-foundations-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-3-foundations-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -950,7 +1026,7 @@ design-system/stories/Foundations.stories.tsx: (33:0)
      | ^
 
 ./design-system/stories/Foundations.stories.tsx:
-// Foundations, read straight from design-system/tokens.json: the file the app&#39;s CSS and palette are generated from.
+// Foundations, in the order of Figma&#39;s &quot;02 · Foundations &amp; tokens&quot; page, read straight from design-system/tokens.json: the file the app&#39;s CSS and palette are generated from.
 import type { Meta, StoryObj } from &#39;@storybook/react-vite&#39;;
 import type { ReactNode } from &#39;react&#39;;
 import tokens from &#39;../tokens.json&#39;;
@@ -1040,10 +1116,9 @@ export const Type: Story = {
   ),
 };
 
-export const ShapeAndDepth: Story = {
-  name: &#39;Radius and elevation&#39;,
+export const Radius: Story = {
   render: () =&gt; (
-    &lt;Sheet title=&quot;Radius and elevation&quot; note=&quot;Corner radii from chips to sheets, and the shadows and glows that lift a surface.&quot;&gt;
+    &lt;Sheet title=&quot;Radius&quot; note=&quot;Corner radii from chips to sheets.&quot;&gt;
       &lt;div className=&quot;flex flex-wrap gap-4&quot;&gt;
         {rows(tokens.radius).map(([k, v]) =&gt; (
           &lt;div key={k} className=&quot;flex flex-col items-center gap-1&quot;&gt;
@@ -1052,6 +1127,13 @@ export const ShapeAndDepth: Story = {
           &lt;/div&gt;
         ))}
       &lt;/div&gt;
+    &lt;/Sheet&gt;
+  ),
+};
+
+export const Elevation: Story = {
+  render: () =&gt; (
+    &lt;Sheet title=&quot;Elevation&quot; note=&quot;The shadows and glows that lift a surface.&quot;&gt;
       &lt;div className=&quot;flex flex-wrap gap-6 rounded-xl bg-surface p-6&quot;&gt;
         {rows(tokens.elevation).map(([k, v]) =&gt; (
           &lt;div key={k} className=&quot;flex flex-col items-center gap-2&quot;&gt;
@@ -1184,13 +1266,13 @@ export const Motion: Story = {
             </div>
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Radius and elevation</span>
+                <span class="ex-name">Radius</span>
                 <span class="badge ok">story ok</span>
               </div>
               
               
-              <pre><code>const ShapeAndDepth = () =&gt; (
-  &lt;Sheet title=&quot;Radius and elevation&quot; note=&quot;Corner radii from chips to sheets, and the shadows and glows that lift a surface.&quot;&gt;
+              <pre><code>const Radius = () =&gt; (
+  &lt;Sheet title=&quot;Radius&quot; note=&quot;Corner radii from chips to sheets.&quot;&gt;
     &lt;div className=&quot;flex flex-wrap gap-4&quot;&gt;
       {rows(tokens.radius).map(([k, v]) =&gt; (
         &lt;div key={k} className=&quot;flex flex-col items-center gap-1&quot;&gt;
@@ -1199,6 +1281,19 @@ export const Motion: Story = {
         &lt;/div&gt;
       ))}
     &lt;/div&gt;
+  &lt;/Sheet&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Elevation</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Elevation = () =&gt; (
+  &lt;Sheet title=&quot;Elevation&quot; note=&quot;The shadows and glows that lift a surface.&quot;&gt;
     &lt;div className=&quot;flex flex-wrap gap-6 rounded-xl bg-surface p-6&quot;&gt;
       {rows(tokens.elevation).map(([k, v]) =&gt; (
         &lt;div key={k} className=&quot;flex flex-col items-center gap-2&quot;&gt;
@@ -1246,7 +1341,95 @@ export const Motion: Story = {
   </div>
 </article>
 <article
-  id="components-library"
+  id="components-control-framepicker"
+  class="card 
+  no-error
+  has-info
+  no-story-error
+  no-story-warning
+  
+  no-doc-error"
+  role="listitem"
+  aria-label="FramePicker">
+  <div class="head">
+    <div class="title">
+      <h2><span class="status-dot dot-ok"></span> FramePicker</h2>
+      <div class="badges">
+        <label for="c-4-components-control-framepicker-props" class="badge ok as-toggle">2 prop types</label>
+        <label for="c-4-components-control-framepicker-info" class="badge info as-toggle">1 info</label>
+        <label for="c-4-components-control-framepicker-stories" class="badge ok as-toggle">1 story</label>
+        
+        
+      </div>
+    </div>
+    <div class="meta" title="./design-system/stories/components/control/FramePicker.stories.tsx">components-control-framepicker · ./design-system/stories/components/control/FramePicker.stories.tsx</div>
+    
+    
+    
+  </div>
+
+  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
+  
+  <input id="c-4-components-control-framepicker-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-4-components-control-framepicker-stories" class="tg tg-stories" type="checkbox" hidden />
+  
+  
+  <input id="c-4-components-control-framepicker-props" class="tg tg-props" type="checkbox" hidden />
+
+  <div class="panels">
+    
+    
+        <div class="panel panel-info">
+          
+    <div class="note info">
+      <div class="note-title">Info</div>
+      <div class="note-body">No description found. Write a jsdoc comment such as /** Component description */.</div>
+    </div>
+        </div>
+    
+        <div class="panel panel-props">
+          <div class="note ok">
+            <div class="row">
+              <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
+              <span class="badge ok">2 prop types</span>
+            </div>
+            <pre><code>Component: design-system/stories/Frame.tsx::Frame</code></pre>
+            <pre><code>Props:</code></pre>
+            <pre><code>name: string
+
+shot?: () =&gt; ReactNode</code></pre>
+          </div>
+        </div>
+    
+        <div class="panel panel-stories">
+          
+          
+          
+          <div class="note ok">
+                <div class="row">
+                  <span class="ex-name">Imports</span>
+                </div>
+                <pre><code>import { Frame } from '../../Frame';</code></pre>
+              </div>
+          
+          
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">FramePicker</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const FramePicker = () =&gt; &lt;Frame name=&quot;FramePicker&quot; /&gt;;</code></pre>
+              
+            </div>
+        </div>
+    
+    
+  </div>
+</article>
+<article
+  id="governance-governance-and-releases"
   class="card 
   has-error
   has-info
@@ -1255,28 +1438,28 @@ export const Motion: Story = {
   
   no-doc-error"
   role="listitem"
-  aria-label="Library">
+  aria-label="Governanceandreleases">
   <div class="head">
     <div class="title">
-      <h2><span class="status-dot dot-err"></span> Library</h2>
+      <h2><span class="status-dot dot-err"></span> Governanceandreleases</h2>
       <div class="badges">
-        <label for="c-3-components-library-err" class="badge err as-toggle">API error</label>
-        <label for="c-3-components-library-info" class="badge info as-toggle">1 info</label>
-        <label for="c-3-components-library-stories" class="badge ok as-toggle">5 stories</label>
+        <label for="c-5-governance-governance-and-releases-err" class="badge err as-toggle">API error</label>
+        <label for="c-5-governance-governance-and-releases-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-5-governance-governance-and-releases-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
     </div>
-    <div class="meta" title="./design-system/stories/Library.stories.tsx">components-library · ./design-system/stories/Library.stories.tsx</div>
+    <div class="meta" title="./design-system/stories/Governance.stories.tsx">governance-governance-and-releases · ./design-system/stories/Governance.stories.tsx</div>
     
     
     
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-3-components-library-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-3-components-library-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-3-components-library-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-5-governance-governance-and-releases-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-5-governance-governance-and-releases-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-5-governance-governance-and-releases-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -1288,24 +1471,77 @@ export const Motion: Story = {
     <div class="note err">
       <div class="note-title">API error</div>
       <div class="note-body"><pre><code>We could not detect the component from your story file. Specify meta.component.
-design-system/stories/Library.stories.tsx: (5:0)
-&gt; 5 | const meta = { title: &#39;Components/Library&#39; } satisfies Meta;
+design-system/stories/Governance.stories.tsx: (4:0)
+&gt; 4 | const meta = { title: &#39;Governance/Governance and releases&#39;, parameters: { layout: &#39;padded&#39; } } satisfies Meta;
     | ^
 
-./design-system/stories/Library.stories.tsx:
-// One story per component, using the sample props in ../shots/samples.tsx.
+./design-system/stories/Governance.stories.tsx:
+// Mirrors Figma&#39;s &quot;08 · Governance &amp; releases&quot; page.
 import type { Meta, StoryObj } from &#39;@storybook/react-vite&#39;;
-import { Frame } from &#39;./Frame&#39;;
 
-const meta = { title: &#39;Components/Library&#39; } satisfies Meta;
+const meta = { title: &#39;Governance/Governance and releases&#39;, parameters: { layout: &#39;padded&#39; } } satisfies Meta;
 export default meta;
 type Story = StoryObj&lt;typeof meta&gt;;
 
-export const ThumbCard: Story = { name: &#39;ThumbCard&#39;, render: () =&gt; &lt;Frame name=&quot;ThumbCard&quot; /&gt; };
-export const ShowSwitch: Story = { name: &#39;ShowSwitch&#39;, render: () =&gt; &lt;Frame name=&quot;ShowSwitch&quot; /&gt; };
-export const TagBar: Story = { name: &#39;TagBar&#39;, render: () =&gt; &lt;Frame name=&quot;TagBar&quot; /&gt; };
-export const TagFilterButton: Story = { name: &#39;TagFilterButton&#39;, render: () =&gt; &lt;Frame name=&quot;TagFilterButton&quot; /&gt; };
-export const TagMarks: Story = { name: &#39;TagMarks&#39;, render: () =&gt; &lt;Frame name=&quot;TagMarks&quot; /&gt; };
+const flow = [
+  &#39;Edit design-system/tokens.json (a token) or design-system/components.json (a component contract).&#39;,
+  &#39;Run npm run ds:tokens to regenerate the theme block in src/index.css.&#39;,
+  &#39;Run npm run ds:check (the lint and the contract check) until it is clean.&#39;,
+  &#39;Mirror the change in Figma: update the Color, Data, Radius, Type or Motion variable, or the component. Descriptions are copied from tokens.json.&#39;,
+  &#39;Bump the version on the cover (SPUD DS 1.0 · commit) and note added / changed / deprecated / migration in the PR.&#39;,
+];
+const lint = [
+  &#39;No hex or rgb() literals in src (colour comes from a token).&#39;,
+  &#39;No arbitrary colour classes, text-[Npx], rounded-[..] or shadow-[..].&#39;,
+  &#39;No Tailwind default palette classes (for example bg-gray-500); only theme tokens.&#39;,
+  &#39;Every contract in components.json matches a file and its exports; a stale allowlist entry fails the check.&#39;,
+];
+const gaps = [
+  &#39;Slider: label row is 16.25px in Figma against 19.5px from the text-style line height; thumb uses shadow/e1 where code is 0 1px 3px scrim-3.&#39;,
+  &#39;Toggle: code has no distinct disabled style, so none is drawn.&#39;,
+  &#39;Segmented: the select fallback and tooltips are not drawn.&#39;,
+  &#39;Panel: the divider and size readout are not drawn; the collapsed label uses muted where code uses text at 75%.&#39;,
+  &#39;Section: the reset glow is not drawn.&#39;,
+  &#39;TagFilterButton: the popover is not drawn. TagBar: the off state is not drawn. The Videos glyph uses the image icon.&#39;,
+  &#39;ResetButton: the spin animation and the toast are not drawn.&#39;,
+  &#39;Stars (in IconButton.tsx) is not a contract and is not drawn. ThumbGrid is not drawn.&#39;,
+  &#39;Type: body styles use 150% line height; the tokens proposedLineHeight is not emitted by the code.&#39;,
+  &#39;IconButton: components.json says 32px; the rendered size is 26px (13px root), so 26 is drawn and the contract text is stale.&#39;,
+  &#39;Effect styles: shadow colours are raw values inside the style (the style is the token). SpudMark is drawn at 24, code default is 14.&#39;,
+  &#39;PresetPicker: the selected check is a square placeholder, not the real glyph.&#39;,
+  &#39;Code Connect: see the repo map design-system/figma-map.json (the plan limits Code Connect to one library).&#39;,
+];
+const candidates = [&#39;Badge&#39;, &#39;Toast&#39;, &#39;Banner&#39;, &#39;Modal&#39;, &#39;TextField&#39;, &#39;Tooltip&#39;];
+
+const H = ({ children }: { children: string }) =&gt; &lt;h3 className=&quot;m-0 mt-4 text-title-sm font-semibold text-text&quot;&gt;{children}&lt;/h3&gt;;
+const List = ({ items, ordered }: { items: string[]; ordered?: boolean }) =&gt; {
+  const Tag = ordered ? &#39;ol&#39; : &#39;ul&#39;;
+  return &lt;Tag className=&quot;m-0 flex flex-col gap-1.5 pl-5 text-body text-muted&quot;&gt;{items.map((t) =&gt; &lt;li key={t}&gt;{t}&lt;/li&gt;)}&lt;/Tag&gt;;
+};
+
+export const Governance: Story = {
+  name: &#39;Governance and releases&#39;,
+  render: () =&gt; (
+    &lt;section className=&quot;flex w-full max-w-[760px] flex-col gap-2&quot;&gt;
+      &lt;h2 className=&quot;m-0 text-title font-semibold text-text&quot;&gt;Governance and releases&lt;/h2&gt;
+      &lt;p className=&quot;m-0 text-body text-muted&quot;&gt;
+        Code leads, Figma mirrors. design-system/tokens.json is the single source; the Figma file and this Storybook are mirrors and never the origin of a value.
+      &lt;/p&gt;
+      &lt;H&gt;How a change flows&lt;/H&gt;
+      &lt;List ordered items={flow} /&gt;
+      &lt;p className=&quot;m-0 text-body text-muted&quot;&gt;
+        A rename is breaking: keep the old name for one release and add a migration note. A missing token is added to tokens.json first, never invented in a screen or in a component.
+      &lt;/p&gt;
+      &lt;H&gt;What the lint enforces&lt;/H&gt;
+      &lt;List items={lint} /&gt;
+      &lt;H&gt;Gaps: not drawn faithfully in Figma&lt;/H&gt;
+      &lt;List items={gaps} /&gt;
+      &lt;H&gt;Inline patterns: library candidates (listed, not drawn)&lt;/H&gt;
+      &lt;List items={candidates} /&gt;
+      &lt;p className=&quot;m-0 text-body text-muted&quot;&gt;Each is repeated inline in screens. Promote one by adding a contract to components.json first, then draw it in Figma.&lt;/p&gt;
+    &lt;/section&gt;
+  ),
+};
 </code></pre></div>
     </div>
         </div>
@@ -1316,8 +1552,114 @@ export const TagMarks: Story = { name: &#39;TagMarks&#39;, render: () =&gt; &lt;
       <div class="note-title">Info</div>
       <div class="note-body">No description found. Write a jsdoc comment such as /** Component description */.</div>
     </div>
+    <div class="note info">
+      <div class="note-title">Info</div>
+      <div class="note-body">Specify an @import jsdoc tag on your component or your stories meta such as @import import { Governanceandreleases } from &#39;my-design-system&#39;;</div>
+    </div>
         </div>
     
+    
+        <div class="panel panel-stories">
+          
+          
+          
+          
+          
+          
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Governance and releases</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Governance = () =&gt; (
+  &lt;section className=&quot;flex w-full max-w-[760px] flex-col gap-2&quot;&gt;
+    &lt;h2 className=&quot;m-0 text-title font-semibold text-text&quot;&gt;Governance and releases&lt;/h2&gt;
+    &lt;p className=&quot;m-0 text-body text-muted&quot;&gt;
+      Code leads, Figma mirrors. design-system/tokens.json is the single source; the Figma file and this Storybook are mirrors and never the origin of a value.
+    &lt;/p&gt;
+    &lt;H&gt;How a change flows&lt;/H&gt;
+    &lt;List ordered items={flow} /&gt;
+    &lt;p className=&quot;m-0 text-body text-muted&quot;&gt;
+      A rename is breaking: keep the old name for one release and add a migration note. A missing token is added to tokens.json first, never invented in a screen or in a component.
+    &lt;/p&gt;
+    &lt;H&gt;What the lint enforces&lt;/H&gt;
+    &lt;List items={lint} /&gt;
+    &lt;H&gt;Gaps: not drawn faithfully in Figma&lt;/H&gt;
+    &lt;List items={gaps} /&gt;
+    &lt;H&gt;Inline patterns: library candidates (listed, not drawn)&lt;/H&gt;
+    &lt;List items={candidates} /&gt;
+    &lt;p className=&quot;m-0 text-body text-muted&quot;&gt;Each is repeated inline in screens. Promote one by adding a contract to components.json first, then draw it in Figma.&lt;/p&gt;
+  &lt;/section&gt;
+);</code></pre>
+              
+            </div>
+        </div>
+    
+    
+  </div>
+</article>
+<article
+  id="components-control-iconbutton"
+  class="card 
+  no-error
+  has-info
+  no-story-error
+  no-story-warning
+  
+  no-doc-error"
+  role="listitem"
+  aria-label="IconButton">
+  <div class="head">
+    <div class="title">
+      <h2><span class="status-dot dot-ok"></span> IconButton</h2>
+      <div class="badges">
+        <label for="c-6-components-control-iconbutton-props" class="badge ok as-toggle">2 prop types</label>
+        <label for="c-6-components-control-iconbutton-info" class="badge info as-toggle">1 info</label>
+        <label for="c-6-components-control-iconbutton-stories" class="badge ok as-toggle">4 stories</label>
+        
+        
+      </div>
+    </div>
+    <div class="meta" title="./design-system/stories/components/control/IconButton.stories.tsx">components-control-iconbutton · ./design-system/stories/components/control/IconButton.stories.tsx</div>
+    
+    
+    
+  </div>
+
+  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
+  
+  <input id="c-6-components-control-iconbutton-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-6-components-control-iconbutton-stories" class="tg tg-stories" type="checkbox" hidden />
+  
+  
+  <input id="c-6-components-control-iconbutton-props" class="tg tg-props" type="checkbox" hidden />
+
+  <div class="panels">
+    
+    
+        <div class="panel panel-info">
+          
+    <div class="note info">
+      <div class="note-title">Info</div>
+      <div class="note-body">No description found. Write a jsdoc comment such as /** Component description */.</div>
+    </div>
+        </div>
+    
+        <div class="panel panel-props">
+          <div class="note ok">
+            <div class="row">
+              <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
+              <span class="badge ok">2 prop types</span>
+            </div>
+            <pre><code>Component: src/components/ui/IconButton.tsx::IconButton</code></pre>
+            <pre><code>Props:</code></pre>
+            <pre><code>active?: boolean
+
+children: ReactNode</code></pre>
+          </div>
+        </div>
     
         <div class="panel panel-stories">
           
@@ -1327,58 +1669,51 @@ export const TagMarks: Story = { name: &#39;TagMarks&#39;, render: () =&gt; &lt;
                 <div class="row">
                   <span class="ex-name">Imports</span>
                 </div>
-                <pre><code>import { Frame } from './Frame';</code></pre>
+                <pre><code>import { Force } from '../../force';
+import { Frame } from '../../Frame';
+import { IconButton } from '../../../../src/components/ui/IconButton';
+import { RotateCcw } from 'lucide-react';</code></pre>
               </div>
           
           
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">ThumbCard</span>
+                <span class="ex-name">State=default</span>
                 <span class="badge ok">story ok</span>
               </div>
               
               
-              <pre><code>const ThumbCard = () =&gt; &lt;Frame name=&quot;ThumbCard&quot; /&gt;;</code></pre>
+              <pre><code>const Default = () =&gt; &lt;Frame name=&quot;IconButton&quot; shot={() =&gt; &lt;IconButton title=&quot;Reset&quot;&gt;{icon}&lt;/IconButton&gt;} /&gt;;</code></pre>
               
             </div>
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">ShowSwitch</span>
+                <span class="ex-name">State=hover</span>
                 <span class="badge ok">story ok</span>
               </div>
               
               
-              <pre><code>const ShowSwitch = () =&gt; &lt;Frame name=&quot;ShowSwitch&quot; /&gt;;</code></pre>
+              <pre><code>const Hover = () =&gt; &lt;Frame name=&quot;IconButton&quot; shot={() =&gt; &lt;Force state=&quot;hover&quot;&gt;&lt;IconButton title=&quot;Reset&quot;&gt;{icon}&lt;/IconButton&gt;&lt;/Force&gt;} /&gt;;</code></pre>
               
             </div>
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">TagBar</span>
+                <span class="ex-name">State=active</span>
                 <span class="badge ok">story ok</span>
               </div>
               
               
-              <pre><code>const TagBar = () =&gt; &lt;Frame name=&quot;TagBar&quot; /&gt;;</code></pre>
+              <pre><code>const Active = () =&gt; &lt;Frame name=&quot;IconButton&quot; shot={() =&gt; &lt;IconButton title=&quot;Reset&quot; active&gt;{icon}&lt;/IconButton&gt;} /&gt;;</code></pre>
               
             </div>
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">TagFilterButton</span>
+                <span class="ex-name">State=disabled</span>
                 <span class="badge ok">story ok</span>
               </div>
               
               
-              <pre><code>const TagFilterButton = () =&gt; &lt;Frame name=&quot;TagFilterButton&quot; /&gt;;</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">TagMarks</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const TagMarks = () =&gt; &lt;Frame name=&quot;TagMarks&quot; /&gt;;</code></pre>
+              <pre><code>const Disabled = () =&gt; &lt;Frame name=&quot;IconButton&quot; shot={() =&gt; &lt;IconButton title=&quot;Reset&quot; disabled&gt;{icon}&lt;/IconButton&gt;} /&gt;;</code></pre>
               
             </div>
         </div>
@@ -1387,7 +1722,7 @@ export const TagMarks: Story = { name: &#39;TagMarks&#39;, render: () =&gt; &lt;
   </div>
 </article>
 <article
-  id="components-navigation"
+  id="components-icons"
   class="card 
   has-error
   has-info
@@ -1396,28 +1731,28 @@ export const TagMarks: Story = { name: &#39;TagMarks&#39;, render: () =&gt; &lt;
   
   no-doc-error"
   role="listitem"
-  aria-label="Navigation">
+  aria-label="Icons">
   <div class="head">
     <div class="title">
-      <h2><span class="status-dot dot-err"></span> Navigation</h2>
+      <h2><span class="status-dot dot-err"></span> Icons</h2>
       <div class="badges">
-        <label for="c-4-components-navigation-err" class="badge err as-toggle">API error</label>
-        <label for="c-4-components-navigation-info" class="badge info as-toggle">1 info</label>
-        <label for="c-4-components-navigation-stories" class="badge ok as-toggle">5 stories</label>
+        <label for="c-7-components-icons-err" class="badge err as-toggle">API error</label>
+        <label for="c-7-components-icons-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-7-components-icons-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
     </div>
-    <div class="meta" title="./design-system/stories/Navigation.stories.tsx">components-navigation · ./design-system/stories/Navigation.stories.tsx</div>
+    <div class="meta" title="./design-system/stories/Icons.stories.tsx">components-icons · ./design-system/stories/Icons.stories.tsx</div>
     
     
     
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-4-components-navigation-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-4-components-navigation-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-4-components-navigation-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-7-components-icons-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-7-components-icons-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-7-components-icons-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -1429,30 +1764,1671 @@ export const TagMarks: Story = { name: &#39;TagMarks&#39;, render: () =&gt; &lt;
     <div class="note err">
       <div class="note-title">API error</div>
       <div class="note-body"><pre><code>We could not detect the component from your story file. Specify meta.component.
-design-system/stories/Navigation.stories.tsx: (6:0)
-&gt; 6 | const meta = { title: &#39;Components/Navigation&#39; } satisfies Meta;
+design-system/stories/Icons.stories.tsx: (9:0)
+&gt; 9 | const meta = { title: &#39;Components/Icons&#39;, parameters: { layout: &#39;padded&#39; } } satisfies Meta;
     | ^
 
-./design-system/stories/Navigation.stories.tsx:
-// One story per component, using the sample props in ../shots/samples.tsx.
+./design-system/stories/Icons.stories.tsx:
+// Mirrors the Icons section of Figma&#39;s &quot;04 · Components&quot; page: the lucide icons the components use,
+// under their Figma names (Icon/&lt;name&gt;).
 import type { Meta, StoryObj } from &#39;@storybook/react-vite&#39;;
-import { PresetPicker as PresetPickerView } from &#39;../../src/components/ui/PresetPicker&#39;;
-import { Frame } from &#39;./Frame&#39;;
+import {
+  ArrowRight, Ban, Check, ChevronDown, ChevronLeft, ChevronRight, Diamond, Eye, Flag, Funnel, Image,
+  type LucideIcon, Maximize, RotateCcw, SlidersHorizontal, Star, TriangleAlert, X,
+} from &#39;lucide-react&#39;;
 
-const meta = { title: &#39;Components/Navigation&#39; } satisfies Meta;
+const meta = { title: &#39;Components/Icons&#39;, parameters: { layout: &#39;padded&#39; } } satisfies Meta;
 export default meta;
 type Story = StoryObj&lt;typeof meta&gt;;
-const bare = { layout: &#39;fullscreen&#39;, bare: true };
 
-export const Rail: Story = { name: &#39;Rail&#39;, render: () =&gt; &lt;Frame name=&quot;Rail&quot; /&gt; };
-export const Section: Story = { name: &#39;Section&#39;, render: () =&gt; &lt;Frame name=&quot;Section&quot; /&gt; };
-export const Panel: Story = { name: &#39;Panel&#39;, render: () =&gt; &lt;Frame name=&quot;Panel&quot; /&gt; };
-export const ContextMenu: Story = { name: &#39;ContextMenu&#39;, parameters: bare, render: () =&gt; &lt;Frame name=&quot;ContextMenu&quot; /&gt; };
-// The picker is placed from the window&#39;s bottom edge; this puts it inside the 280px frame.
-export const PresetPicker: Story = {
-  name: &#39;PresetPicker&#39;,
-  parameters: bare,
-  render: () =&gt; &lt;Frame name=&quot;PresetPicker&quot; shot={() =&gt; &lt;PresetPickerView x={150} bottom={window.innerHeight - 264} paths={[]} onClose={() =&gt; {}} /&gt;} /&gt;,
+const icons: [string, LucideIcon][] = [
+  [&#39;rotate-ccw&#39;, RotateCcw], [&#39;chevron-down&#39;, ChevronDown], [&#39;chevron-left&#39;, ChevronLeft], [&#39;chevron-right&#39;, ChevronRight],
+  [&#39;eye&#39;, Eye], [&#39;star&#39;, Star], [&#39;flag&#39;, Flag], [&#39;ban&#39;, Ban], [&#39;funnel&#39;, Funnel], [&#39;check&#39;, Check], [&#39;diamond&#39;, Diamond],
+  [&#39;sliders&#39;, SlidersHorizontal], [&#39;image&#39;, Image], [&#39;arrow-right&#39;, ArrowRight], [&#39;x&#39;, X], [&#39;maximize&#39;, Maximize],
+  [&#39;triangle-alert&#39;, TriangleAlert],
+];
+
+export const Icons: Story = {
+  name: &#39;Icons&#39;,
+  render: () =&gt; (
+    &lt;section className=&quot;flex w-full max-w-[760px] flex-col gap-4&quot;&gt;
+      &lt;header className=&quot;flex flex-col gap-1&quot;&gt;
+        &lt;h2 className=&quot;m-0 text-title font-semibold text-text&quot;&gt;Icons&lt;/h2&gt;
+        &lt;p className=&quot;m-0 text-body text-muted&quot;&gt;lucide-react, 24px here. Components set their own size (11 to 17px).&lt;/p&gt;
+      &lt;/header&gt;
+      &lt;div className=&quot;grid grid-cols-6 gap-3&quot;&gt;
+        {icons.map(([name, I]) =&gt; (
+          &lt;div key={name} className=&quot;flex flex-col items-center gap-2 rounded-lg bg-surface py-4 ring-1 ring-hairline-1&quot;&gt;
+            &lt;I size={24} className=&quot;text-text&quot; /&gt;
+            &lt;span className=&quot;font-mono text-caption text-faint&quot;&gt;Icon/{name}&lt;/span&gt;
+          &lt;/div&gt;
+        ))}
+      &lt;/div&gt;
+    &lt;/section&gt;
+  ),
+};
+</code></pre></div>
+    </div>
+        </div>
+    
+        <div class="panel panel-info">
+          
+    <div class="note info">
+      <div class="note-title">Info</div>
+      <div class="note-body">No description found. Write a jsdoc comment such as /** Component description */.</div>
+    </div>
+    <div class="note info">
+      <div class="note-title">Info</div>
+      <div class="note-body">Specify an @import jsdoc tag on your component or your stories meta such as @import import { Icons } from &#39;my-design-system&#39;;</div>
+    </div>
+        </div>
+    
+    
+        <div class="panel panel-stories">
+          
+          
+          
+          
+          
+          
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Icons</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Icons = () =&gt; (
+  &lt;section className=&quot;flex w-full max-w-[760px] flex-col gap-4&quot;&gt;
+    &lt;header className=&quot;flex flex-col gap-1&quot;&gt;
+      &lt;h2 className=&quot;m-0 text-title font-semibold text-text&quot;&gt;Icons&lt;/h2&gt;
+      &lt;p className=&quot;m-0 text-body text-muted&quot;&gt;lucide-react, 24px here. Components set their own size (11 to 17px).&lt;/p&gt;
+    &lt;/header&gt;
+    &lt;div className=&quot;grid grid-cols-6 gap-3&quot;&gt;
+      {icons.map(([name, I]) =&gt; (
+        &lt;div key={name} className=&quot;flex flex-col items-center gap-2 rounded-lg bg-surface py-4 ring-1 ring-hairline-1&quot;&gt;
+          &lt;I size={24} className=&quot;text-text&quot; /&gt;
+          &lt;span className=&quot;font-mono text-caption text-faint&quot;&gt;Icon/{name}&lt;/span&gt;
+        &lt;/div&gt;
+      ))}
+    &lt;/div&gt;
+  &lt;/section&gt;
+);</code></pre>
+              
+            </div>
+        </div>
+    
+    
+  </div>
+</article>
+<article
+  id="components-layout-panel"
+  class="card 
+  no-error
+  has-info
+  no-story-error
+  no-story-warning
+  
+  no-doc-error"
+  role="listitem"
+  aria-label="Panel">
+  <div class="head">
+    <div class="title">
+      <h2><span class="status-dot dot-ok"></span> Panel</h2>
+      <div class="badges">
+        <label for="c-8-components-layout-panel-props" class="badge ok as-toggle">15 prop types</label>
+        <label for="c-8-components-layout-panel-info" class="badge info as-toggle">1 info</label>
+        <label for="c-8-components-layout-panel-stories" class="badge ok as-toggle">3 stories</label>
+        
+        
+      </div>
+    </div>
+    <div class="meta" title="./design-system/stories/components/layout/Panel.stories.tsx">components-layout-panel · ./design-system/stories/components/layout/Panel.stories.tsx</div>
+    
+    
+    
+  </div>
+
+  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
+  
+  <input id="c-8-components-layout-panel-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-8-components-layout-panel-stories" class="tg tg-stories" type="checkbox" hidden />
+  
+  
+  <input id="c-8-components-layout-panel-props" class="tg tg-props" type="checkbox" hidden />
+
+  <div class="panels">
+    
+    
+        <div class="panel panel-info">
+          
+    <div class="note info">
+      <div class="note-title">Info</div>
+      <div class="note-body">No description found. Write a jsdoc comment such as /** Component description */.</div>
+    </div>
+        </div>
+    
+        <div class="panel panel-props">
+          <div class="note ok">
+            <div class="row">
+              <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
+              <span class="badge ok">15 prop types</span>
+            </div>
+            <pre><code>Component: src/components/ui/Panel.tsx::Panel</code></pre>
+            <pre><code>Props:</code></pre>
+            <pre><code>/**
+ * Which way it is sized, for a panel without a divider (a row is `y`; its collapsed bar runs across).
+ */
+axis?: &quot;x&quot; | &quot;y&quot;
+
+children: ReactNode
+
+/**
+ * The panel&#39;s own box.
+ */
+className?: string = &#39;&#39;
+
+collapsible?: boolean = !fill
+
+/**
+ * Where the collapse / maximise buttons float on hover; `inline`: the panel&#39;s header shows &lt;PanelButtons /&gt;.
+ */
+controls?: &quot;top-right&quot; | &quot;top-left&quot; | &quot;bottom-right&quot; | &quot;bottom-before-rail&quot; | &quot;inline&quot; | &quot;none&quot; = &#39;top-right&#39;
+
+/**
+ * The side its divider is on; none for a panel that only fills.
+ */
+edge?: &quot;left&quot; | &quot;right&quot; | &quot;top&quot; | &quot;bottom&quot;
+
+/**
+ * Size in px while it has neither a dragged size nor a default.
+ */
+fallback?: number
+
+/**
+ * Takes the room the other panels leave (can be maximised, not collapsed or dragged).
+ */
+fill?: boolean = false
+
+/**
+ * The divider sits on the panel&#39;s edge rather than in an 8px gap beside it.
+ */
+flush?: boolean = false
+
+id: string
+
+maximizable?: boolean = true
+
+/**
+ * Extra classes for the sized wrapper around it (and its divider).
+ */
+outerClass?: string = &#39;&#39;
+
+/**
+ * The most it may grow to now, px (leaves the panels beside it their minimum).
+ */
+room?: () =&gt; number
+
+/**
+ * Classes that size it while it has no px size (its look before layouts were resizable).
+ */
+sizeClass?: string = &#39;&#39;
+
+style?: CSSProperties</code></pre>
+          </div>
+        </div>
+    
+        <div class="panel panel-stories">
+          
+          
+          
+          <div class="note ok">
+                <div class="row">
+                  <span class="ex-name">Imports</span>
+                </div>
+                <pre><code>import { Frame } from '../../Frame';
+import { Panel } from '../../../../src/components/ui/Panel';</code></pre>
+              </div>
+          
+          
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">State=default</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Default = () =&gt; (
+  &lt;Frame name=&quot;Panel&quot; shot={() =&gt; (
+    &lt;div className=&quot;flex h-[180px] w-[260px] justify-end&quot;&gt;
+      &lt;Panel id={id} fallback={260} className=&quot;h-full rounded-xl bg-surface ring-1 ring-hairline-1&quot;&gt;&lt;div /&gt;&lt;/Panel&gt;
+    &lt;/div&gt;
+  )} /&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">State=maximized</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Maximized = () =&gt; (
+  &lt;Frame name=&quot;Panel&quot; shot={() =&gt; (
+    &lt;div className=&quot;flex h-[180px] w-[260px] justify-end&quot;&gt;
+      &lt;Panel id={id} fallback={260} className=&quot;h-full rounded-xl bg-surface ring-1 ring-hairline-1&quot;&gt;&lt;div /&gt;&lt;/Panel&gt;
+    &lt;/div&gt;
+  )} /&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">State=collapsed</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Collapsed = () =&gt; (
+  &lt;Frame name=&quot;Panel&quot; shot={() =&gt; (
+    &lt;div className=&quot;flex h-[180px] w-[260px] justify-end&quot;&gt;
+      &lt;Panel id={id} fallback={260} className=&quot;h-full rounded-xl bg-surface ring-1 ring-hairline-1&quot;&gt;&lt;div /&gt;&lt;/Panel&gt;
+    &lt;/div&gt;
+  )} /&gt;
+);</code></pre>
+              
+            </div>
+        </div>
+    
+    
+  </div>
+</article>
+<article
+  id="components-overlay-presetpicker"
+  class="card 
+  no-error
+  no-info
+  no-story-error
+  no-story-warning
+  
+  no-doc-error"
+  role="listitem"
+  aria-label="PresetPicker">
+  <div class="head">
+    <div class="title">
+      <h2><span class="status-dot dot-ok"></span> PresetPicker</h2>
+      <div class="badges">
+        <label for="c-9-components-overlay-presetpicker-props" class="badge ok as-toggle">4 prop types</label>
+        
+        <label for="c-9-components-overlay-presetpicker-stories" class="badge ok as-toggle">1 story</label>
+        
+        
+      </div>
+    </div>
+    <div class="meta" title="./design-system/stories/components/overlay/PresetPicker.stories.tsx">components-overlay-presetpicker · ./design-system/stories/components/overlay/PresetPicker.stories.tsx</div>
+    
+    <div class="hint">A small list of presets that grades `paths` when one is clicked (the Library&#39;s
+&quot;Apply preset&quot;). Anchored by its bottom-left corner so it opens upward from the bar.</div>
+    
+  </div>
+
+  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
+  
+  
+  <input id="c-9-components-overlay-presetpicker-stories" class="tg tg-stories" type="checkbox" hidden />
+  
+  
+  <input id="c-9-components-overlay-presetpicker-props" class="tg tg-props" type="checkbox" hidden />
+
+  <div class="panels">
+    
+    
+    
+        <div class="panel panel-props">
+          <div class="note ok">
+            <div class="row">
+              <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
+              <span class="badge ok">4 prop types</span>
+            </div>
+            <pre><code>Component: src/components/ui/PresetPicker.tsx::PresetPicker</code></pre>
+            <pre><code>Props:</code></pre>
+            <pre><code>bottom: number
+
+onClose: () =&gt; void
+
+paths: string[]
+
+x: number</code></pre>
+          </div>
+        </div>
+    
+        <div class="panel panel-stories">
+          
+          
+          
+          <div class="note ok">
+                <div class="row">
+                  <span class="ex-name">Imports</span>
+                </div>
+                <pre><code>import { Frame } from '../../Frame';
+import { PresetPicker as PresetPickerView } from '../../../../src/components/ui/PresetPicker';</code></pre>
+              </div>
+          
+          
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">PresetPicker</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const PresetPicker = () =&gt; &lt;Frame name=&quot;PresetPicker&quot; shot={() =&gt; &lt;PresetPickerView x={150} bottom={window.innerHeight - 264} paths={[]} onClose={noop} /&gt;} /&gt;;</code></pre>
+              
+            </div>
+        </div>
+    
+    
+  </div>
+</article>
+<article
+  id="components-navigation-rail"
+  class="card 
+  no-error
+  no-info
+  has-story-error
+  no-story-warning
+  
+  no-doc-error"
+  role="listitem"
+  aria-label="Rail">
+  <div class="head">
+    <div class="title">
+      <h2><span class="status-dot dot-err"></span> Rail</h2>
+      <div class="badges">
+        <label for="c-10-components-navigation-rail-props" class="badge ok as-toggle">5 prop types</label>
+        
+        <label for="c-10-components-navigation-rail-stories" class="badge err as-toggle">6/6 story errors</label>
+        
+        
+      </div>
+    </div>
+    <div class="meta" title="./design-system/stories/components/navigation/Rail.stories.tsx">components-navigation-rail · ./design-system/stories/components/navigation/Rail.stories.tsx</div>
+    
+    <div class="hint">The vertical tab rail beside a panel (Color page, Timeline inspector). A
+pill with an accent bar slides to the active tab. `labeled` puts each tab&#39;s
+name under its icon (Luminar&#39;s rail); otherwise hovering shows it. `active`
+null shows no selection (e.g. a title is being edited).</div>
+    
+  </div>
+
+  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
+  
+  
+  <input id="c-10-components-navigation-rail-stories" class="tg tg-stories" type="checkbox" hidden />
+  
+  
+  <input id="c-10-components-navigation-rail-props" class="tg tg-props" type="checkbox" hidden />
+
+  <div class="panels">
+    
+    
+    
+        <div class="panel panel-props">
+          <div class="note ok">
+            <div class="row">
+              <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
+              <span class="badge ok">5 prop types</span>
+            </div>
+            <pre><code>Component: src/components/ui/Rail.tsx::Rail</code></pre>
+            <pre><code>Props:</code></pre>
+            <pre><code>active: string | null
+
+/**
+ * Pinned to the bottom of the rail (an action rather than a tab, e.g. Discard Edits).
+ */
+footer?: ReactNode
+
+items: RailItem&lt;T&gt;[]
+
+labeled?: boolean = false
+
+onSelect: (id: T) =&gt; void</code></pre>
+          </div>
+        </div>
+    
+        <div class="panel panel-stories">
+          
+            <div class="note err">
+              <div class="row">
+                <span class="ex-name">Labeled=false, Active=1</span>
+                <span class="badge err">story error</span>
+                
+              </div>
+              
+              
+              
+              
+              <pre><code>Expected render to be an arrow function or function expression
+design-system/stories/components/navigation/Rail.stories.tsx: (18:68)
+&gt; 18 | export const A1: Story = { name: &#39;Labeled=false, Active=1&#39;, render: rail(false, 1) };
+     |                                                                     ^</code></pre>
+            </div>
+            <div class="note err">
+              <div class="row">
+                <span class="ex-name">Labeled=false, Active=2</span>
+                <span class="badge err">story error</span>
+                
+              </div>
+              
+              
+              
+              
+              <pre><code>Expected render to be an arrow function or function expression
+design-system/stories/components/navigation/Rail.stories.tsx: (19:68)
+&gt; 19 | export const A2: Story = { name: &#39;Labeled=false, Active=2&#39;, render: rail(false, 2) };
+     |                                                                     ^</code></pre>
+            </div>
+            <div class="note err">
+              <div class="row">
+                <span class="ex-name">Labeled=false, Active=3</span>
+                <span class="badge err">story error</span>
+                
+              </div>
+              
+              
+              
+              
+              <pre><code>Expected render to be an arrow function or function expression
+design-system/stories/components/navigation/Rail.stories.tsx: (20:68)
+&gt; 20 | export const A3: Story = { name: &#39;Labeled=false, Active=3&#39;, render: rail(false, 3) };
+     |                                                                     ^</code></pre>
+            </div>
+            <div class="note err">
+              <div class="row">
+                <span class="ex-name">Labeled=true, Active=1</span>
+                <span class="badge err">story error</span>
+                
+              </div>
+              
+              
+              
+              
+              <pre><code>Expected render to be an arrow function or function expression
+design-system/stories/components/navigation/Rail.stories.tsx: (21:67)
+&gt; 21 | export const L1: Story = { name: &#39;Labeled=true, Active=1&#39;, render: rail(true, 1) };
+     |                                                                    ^</code></pre>
+            </div>
+            <div class="note err">
+              <div class="row">
+                <span class="ex-name">Labeled=true, Active=2</span>
+                <span class="badge err">story error</span>
+                
+              </div>
+              
+              
+              
+              
+              <pre><code>Expected render to be an arrow function or function expression
+design-system/stories/components/navigation/Rail.stories.tsx: (22:67)
+&gt; 22 | export const L2: Story = { name: &#39;Labeled=true, Active=2&#39;, render: rail(true, 2) };
+     |                                                                    ^</code></pre>
+            </div>
+            <div class="note err">
+              <div class="row">
+                <span class="ex-name">Labeled=true, Active=3</span>
+                <span class="badge err">story error</span>
+                
+              </div>
+              
+              
+              
+              
+              <pre><code>Expected render to be an arrow function or function expression
+design-system/stories/components/navigation/Rail.stories.tsx: (23:67)
+&gt; 23 | export const L3: Story = { name: &#39;Labeled=true, Active=3&#39;, render: rail(true, 3) };
+     |                                                                    ^</code></pre>
+            </div>
+          
+          
+          <div class="note ok">
+                <div class="row">
+                  <span class="ex-name">Imports</span>
+                </div>
+                <pre><code>import { Frame } from '../../Frame';
+import { Rail } from '../../../../src/components/ui/Rail';</code></pre>
+              </div>
+          
+          
+        </div>
+    
+    
+  </div>
+</article>
+<article
+  id="components-control-resetbutton"
+  class="card 
+  no-error
+  no-info
+  no-story-error
+  no-story-warning
+  
+  no-doc-error"
+  role="listitem"
+  aria-label="ResetButton">
+  <div class="head">
+    <div class="title">
+      <h2><span class="status-dot dot-ok"></span> ResetButton</h2>
+      <div class="badges">
+        <label for="c-11-components-control-resetbutton-props" class="badge ok as-toggle">4 prop types</label>
+        
+        <label for="c-11-components-control-resetbutton-stories" class="badge ok as-toggle">2 stories</label>
+        
+        
+      </div>
+    </div>
+    <div class="meta" title="./design-system/stories/components/control/ResetButton.stories.tsx">components-control-resetbutton · ./design-system/stories/components/control/ResetButton.stories.tsx</div>
+    
+    <div class="hint">A panel header&#39;s reset: greyed out when there is nothing to reset, spins once and confirms with a toast.</div>
+    
+  </div>
+
+  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
+  
+  
+  <input id="c-11-components-control-resetbutton-stories" class="tg tg-stories" type="checkbox" hidden />
+  
+  
+  <input id="c-11-components-control-resetbutton-props" class="tg tg-props" type="checkbox" hidden />
+
+  <div class="panels">
+    
+    
+    
+        <div class="panel panel-props">
+          <div class="note ok">
+            <div class="row">
+              <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
+              <span class="badge ok">4 prop types</span>
+            </div>
+            <pre><code>Component: src/components/ui/ResetButton.tsx::ResetButton</code></pre>
+            <pre><code>Props:</code></pre>
+            <pre><code>disabled?: boolean
+
+done: string
+
+onReset: () =&gt; void
+
+title: string</code></pre>
+          </div>
+        </div>
+    
+        <div class="panel panel-stories">
+          
+          
+          
+          <div class="note ok">
+                <div class="row">
+                  <span class="ex-name">Imports</span>
+                </div>
+                <pre><code>import { Frame } from '../../Frame';
+import { ResetButton } from '../../../../src/components/ui/ResetButton';</code></pre>
+              </div>
+          
+          
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">State=default</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Default = () =&gt; &lt;Frame name=&quot;ResetButton&quot; shot={() =&gt; &lt;ResetButton title=&quot;Reset exposure&quot; done=&quot;Exposure reset&quot; onReset={noop} /&gt;} /&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">State=disabled</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Disabled = () =&gt; &lt;Frame name=&quot;ResetButton&quot; shot={() =&gt; &lt;ResetButton title=&quot;Reset exposure&quot; done=&quot;Exposure reset&quot; onReset={noop} disabled /&gt;} /&gt;;</code></pre>
+              
+            </div>
+        </div>
+    
+    
+  </div>
+</article>
+<article
+  id="components-layout-section"
+  class="card 
+  no-error
+  no-info
+  no-story-error
+  no-story-warning
+  
+  no-doc-error"
+  role="listitem"
+  aria-label="Section">
+  <div class="head">
+    <div class="title">
+      <h2><span class="status-dot dot-ok"></span> Section</h2>
+      <div class="badges">
+        <label for="c-12-components-layout-section-props" class="badge ok as-toggle">17 prop types</label>
+        
+        <label for="c-12-components-layout-section-stories" class="badge ok as-toggle">4 stories</label>
+        
+        
+      </div>
+    </div>
+    <div class="meta" title="./design-system/stories/components/layout/Section.stories.tsx">components-layout-section · ./design-system/stories/components/layout/Section.stories.tsx</div>
+    
+    <div class="hint">A tool card like Luminar Neo&#39;s (and RapidRAW&#39;s groups): icon and name, the
+eye to compare without it and undo to reset it, opening smoothly to its
+controls. Each card remembers whether you left it open. The &quot;edited&quot; dot
+pops in when something changes, and the card glows briefly on reset.</div>
+    
+  </div>
+
+  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
+  
+  
+  <input id="c-12-components-layout-section-stories" class="tg tg-stories" type="checkbox" hidden />
+  
+  
+  <input id="c-12-components-layout-section-props" class="tg tg-props" type="checkbox" hidden />
+
+  <div class="panels">
+    
+    
+    
+        <div class="panel panel-props">
+          <div class="note ok">
+            <div class="row">
+              <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
+              <span class="badge ok">17 prop types</span>
+            </div>
+            <pre><code>Component: src/components/ui/Section.tsx::Section</code></pre>
+            <pre><code>Props:</code></pre>
+            <pre><code>active?: boolean
+
+/**
+ * An &quot;AI&quot; superscript after the name.
+ */
+ai?: boolean
+
+bypassed?: boolean
+
+children: ReactNode
+
+defaultOpen?: boolean = true
+
+/**
+ * Asks the card to scroll into view when this number changes (opened elsewhere, e.g. by a search).
+ */
+focusKey?: number
+
+/**
+ * The tool&#39;s icon before its name (Luminar&#39;s tool cards).
+ */
+icon?: LucideIcon
+
+/**
+ * Eye toggle: preview the image without this tool&#39;s settings.
+ */
+onBypass?: () =&gt; void
+
+onOpenChange?: (open: boolean, alt: boolean) =&gt; void
+
+onReset?: () =&gt; void
+
+/**
+ * Open state kept by the caller (the Edits tools share theirs across pages); `alt`: ⌥ was held.
+ */
+open?: boolean
+
+right?: ReactNode
+
+style?: CSSProperties
+
+/**
+ * Closed: a short line of what&#39;s changed, beside the name.
+ */
+summary?: string
+
+/**
+ * A row under the header (e.g. &quot;Adjustments | Masking&quot; tabs).
+ */
+tabs?: ReactNode
+
+title: string
+
+/**
+ * data-tool on the card, for finding a control inside it.
+ */
+tool?: string</code></pre>
+          </div>
+        </div>
+    
+        <div class="panel panel-stories">
+          
+          
+          
+          <div class="note ok">
+                <div class="row">
+                  <span class="ex-name">Imports</span>
+                </div>
+                <pre><code>import { Frame } from '../../Frame';
+import { Section } from '../../../../src/components/ui/Section';
+import { Slider } from '../../../../src/components/ui/Slider';</code></pre>
+              </div>
+          
+          
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">State=open</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Open = () =&gt; &lt;Frame name=&quot;Section&quot; shot={() =&gt; &lt;Light open /&gt;} /&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">State=closed</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Closed = () =&gt; &lt;Frame name=&quot;Section&quot; shot={() =&gt; &lt;Light open={false} /&gt;} /&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">State=edited</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Edited = () =&gt; &lt;Frame name=&quot;Section&quot; shot={() =&gt; &lt;Light open edited /&gt;} /&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">State=bypassed</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Bypassed = () =&gt; &lt;Frame name=&quot;Section&quot; shot={() =&gt; &lt;Light open bypassed /&gt;} /&gt;;</code></pre>
+              
+            </div>
+        </div>
+    
+    
+  </div>
+</article>
+<article
+  id="components-control-segmented"
+  class="card 
+  no-error
+  no-info
+  has-story-error
+  no-story-warning
+  
+  no-doc-error"
+  role="listitem"
+  aria-label="Segmented">
+  <div class="head">
+    <div class="title">
+      <h2><span class="status-dot dot-err"></span> Segmented</h2>
+      <div class="badges">
+        <label for="c-13-components-control-segmented-props" class="badge ok as-toggle">4 prop types</label>
+        
+        <label for="c-13-components-control-segmented-stories" class="badge err as-toggle">18/18 story errors</label>
+        
+        
+      </div>
+    </div>
+    <div class="meta" title="./design-system/stories/components/control/Segmented.stories.tsx">components-control-segmented · ./design-system/stories/components/control/Segmented.stories.tsx</div>
+    
+    <div class="hint">Equal-width choices; a highlight slides to the picked one. Each option keeps its label&#39;s width (no
+wrapping or overlap inside a button): when they don&#39;t all fit the width it&#39;s given, it becomes a
+dropdown of the same height.</div>
+    
+  </div>
+
+  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
+  
+  
+  <input id="c-13-components-control-segmented-stories" class="tg tg-stories" type="checkbox" hidden />
+  
+  
+  <input id="c-13-components-control-segmented-props" class="tg tg-props" type="checkbox" hidden />
+
+  <div class="panels">
+    
+    
+    
+        <div class="panel panel-props">
+          <div class="note ok">
+            <div class="row">
+              <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
+              <span class="badge ok">4 prop types</span>
+            </div>
+            <pre><code>Component: src/components/ui/Segmented.tsx::Segmented</code></pre>
+            <pre><code>Props:</code></pre>
+            <pre><code>disabled?: boolean
+
+onChange: (v: T) =&gt; void
+
+options: { value: T; label: string; }[]
+
+value: string | number</code></pre>
+          </div>
+        </div>
+    
+        <div class="panel panel-stories">
+          
+            <div class="note err">
+              <div class="row">
+                <span class="ex-name">Options=2, Active=1, Disabled=false</span>
+                <span class="badge err">story error</span>
+                
+              </div>
+              
+              
+              
+              
+              <pre><code>Expected render to be an arrow function or function expression
+design-system/stories/components/control/Segmented.stories.tsx: (19:84)
+&gt; 19 | export const O2A1On: Story = { name: &#39;Options=2, Active=1, Disabled=false&#39;, render: seg(2, 1, false) };
+     |                                                                                     ^</code></pre>
+            </div>
+            <div class="note err">
+              <div class="row">
+                <span class="ex-name">Options=2, Active=1, Disabled=true</span>
+                <span class="badge err">story error</span>
+                
+              </div>
+              
+              
+              
+              
+              <pre><code>Expected render to be an arrow function or function expression
+design-system/stories/components/control/Segmented.stories.tsx: (20:84)
+&gt; 20 | export const O2A1Off: Story = { name: &#39;Options=2, Active=1, Disabled=true&#39;, render: seg(2, 1, true) };
+     |                                                                                     ^</code></pre>
+            </div>
+            <div class="note err">
+              <div class="row">
+                <span class="ex-name">Options=2, Active=2, Disabled=false</span>
+                <span class="badge err">story error</span>
+                
+              </div>
+              
+              
+              
+              
+              <pre><code>Expected render to be an arrow function or function expression
+design-system/stories/components/control/Segmented.stories.tsx: (21:84)
+&gt; 21 | export const O2A2On: Story = { name: &#39;Options=2, Active=2, Disabled=false&#39;, render: seg(2, 2, false) };
+     |                                                                                     ^</code></pre>
+            </div>
+            <div class="note err">
+              <div class="row">
+                <span class="ex-name">Options=2, Active=2, Disabled=true</span>
+                <span class="badge err">story error</span>
+                
+              </div>
+              
+              
+              
+              
+              <pre><code>Expected render to be an arrow function or function expression
+design-system/stories/components/control/Segmented.stories.tsx: (22:84)
+&gt; 22 | export const O2A2Off: Story = { name: &#39;Options=2, Active=2, Disabled=true&#39;, render: seg(2, 2, true) };
+     |                                                                                     ^</code></pre>
+            </div>
+            <div class="note err">
+              <div class="row">
+                <span class="ex-name">Options=3, Active=1, Disabled=false</span>
+                <span class="badge err">story error</span>
+                
+              </div>
+              
+              
+              
+              
+              <pre><code>Expected render to be an arrow function or function expression
+design-system/stories/components/control/Segmented.stories.tsx: (23:84)
+&gt; 23 | export const O3A1On: Story = { name: &#39;Options=3, Active=1, Disabled=false&#39;, render: seg(3, 1, false) };
+     |                                                                                     ^</code></pre>
+            </div>
+            <div class="note err">
+              <div class="row">
+                <span class="ex-name">Options=3, Active=1, Disabled=true</span>
+                <span class="badge err">story error</span>
+                
+              </div>
+              
+              
+              
+              
+              <pre><code>Expected render to be an arrow function or function expression
+design-system/stories/components/control/Segmented.stories.tsx: (24:84)
+&gt; 24 | export const O3A1Off: Story = { name: &#39;Options=3, Active=1, Disabled=true&#39;, render: seg(3, 1, true) };
+     |                                                                                     ^</code></pre>
+            </div>
+            <div class="note err">
+              <div class="row">
+                <span class="ex-name">Options=3, Active=2, Disabled=false</span>
+                <span class="badge err">story error</span>
+                
+              </div>
+              
+              
+              
+              
+              <pre><code>Expected render to be an arrow function or function expression
+design-system/stories/components/control/Segmented.stories.tsx: (25:84)
+&gt; 25 | export const O3A2On: Story = { name: &#39;Options=3, Active=2, Disabled=false&#39;, render: seg(3, 2, false) };
+     |                                                                                     ^</code></pre>
+            </div>
+            <div class="note err">
+              <div class="row">
+                <span class="ex-name">Options=3, Active=2, Disabled=true</span>
+                <span class="badge err">story error</span>
+                
+              </div>
+              
+              
+              
+              
+              <pre><code>Expected render to be an arrow function or function expression
+design-system/stories/components/control/Segmented.stories.tsx: (26:84)
+&gt; 26 | export const O3A2Off: Story = { name: &#39;Options=3, Active=2, Disabled=true&#39;, render: seg(3, 2, true) };
+     |                                                                                     ^</code></pre>
+            </div>
+            <div class="note err">
+              <div class="row">
+                <span class="ex-name">Options=3, Active=3, Disabled=false</span>
+                <span class="badge err">story error</span>
+                
+              </div>
+              
+              
+              
+              
+              <pre><code>Expected render to be an arrow function or function expression
+design-system/stories/components/control/Segmented.stories.tsx: (27:84)
+&gt; 27 | export const O3A3On: Story = { name: &#39;Options=3, Active=3, Disabled=false&#39;, render: seg(3, 3, false) };
+     |                                                                                     ^</code></pre>
+            </div>
+            <div class="note err">
+              <div class="row">
+                <span class="ex-name">Options=3, Active=3, Disabled=true</span>
+                <span class="badge err">story error</span>
+                
+              </div>
+              
+              
+              
+              
+              <pre><code>Expected render to be an arrow function or function expression
+design-system/stories/components/control/Segmented.stories.tsx: (28:84)
+&gt; 28 | export const O3A3Off: Story = { name: &#39;Options=3, Active=3, Disabled=true&#39;, render: seg(3, 3, true) };
+     |                                                                                     ^</code></pre>
+            </div>
+            <div class="note err">
+              <div class="row">
+                <span class="ex-name">Options=4, Active=1, Disabled=false</span>
+                <span class="badge err">story error</span>
+                
+              </div>
+              
+              
+              
+              
+              <pre><code>Expected render to be an arrow function or function expression
+design-system/stories/components/control/Segmented.stories.tsx: (29:84)
+&gt; 29 | export const O4A1On: Story = { name: &#39;Options=4, Active=1, Disabled=false&#39;, render: seg(4, 1, false) };
+     |                                                                                     ^</code></pre>
+            </div>
+            <div class="note err">
+              <div class="row">
+                <span class="ex-name">Options=4, Active=1, Disabled=true</span>
+                <span class="badge err">story error</span>
+                
+              </div>
+              
+              
+              
+              
+              <pre><code>Expected render to be an arrow function or function expression
+design-system/stories/components/control/Segmented.stories.tsx: (30:84)
+&gt; 30 | export const O4A1Off: Story = { name: &#39;Options=4, Active=1, Disabled=true&#39;, render: seg(4, 1, true) };
+     |                                                                                     ^</code></pre>
+            </div>
+            <div class="note err">
+              <div class="row">
+                <span class="ex-name">Options=4, Active=2, Disabled=false</span>
+                <span class="badge err">story error</span>
+                
+              </div>
+              
+              
+              
+              
+              <pre><code>Expected render to be an arrow function or function expression
+design-system/stories/components/control/Segmented.stories.tsx: (31:84)
+&gt; 31 | export const O4A2On: Story = { name: &#39;Options=4, Active=2, Disabled=false&#39;, render: seg(4, 2, false) };
+     |                                                                                     ^</code></pre>
+            </div>
+            <div class="note err">
+              <div class="row">
+                <span class="ex-name">Options=4, Active=2, Disabled=true</span>
+                <span class="badge err">story error</span>
+                
+              </div>
+              
+              
+              
+              
+              <pre><code>Expected render to be an arrow function or function expression
+design-system/stories/components/control/Segmented.stories.tsx: (32:84)
+&gt; 32 | export const O4A2Off: Story = { name: &#39;Options=4, Active=2, Disabled=true&#39;, render: seg(4, 2, true) };
+     |                                                                                     ^</code></pre>
+            </div>
+            <div class="note err">
+              <div class="row">
+                <span class="ex-name">Options=4, Active=3, Disabled=false</span>
+                <span class="badge err">story error</span>
+                
+              </div>
+              
+              
+              
+              
+              <pre><code>Expected render to be an arrow function or function expression
+design-system/stories/components/control/Segmented.stories.tsx: (33:84)
+&gt; 33 | export const O4A3On: Story = { name: &#39;Options=4, Active=3, Disabled=false&#39;, render: seg(4, 3, false) };
+     |                                                                                     ^</code></pre>
+            </div>
+            <div class="note err">
+              <div class="row">
+                <span class="ex-name">Options=4, Active=3, Disabled=true</span>
+                <span class="badge err">story error</span>
+                
+              </div>
+              
+              
+              
+              
+              <pre><code>Expected render to be an arrow function or function expression
+design-system/stories/components/control/Segmented.stories.tsx: (34:84)
+&gt; 34 | export const O4A3Off: Story = { name: &#39;Options=4, Active=3, Disabled=true&#39;, render: seg(4, 3, true) };
+     |                                                                                     ^</code></pre>
+            </div>
+            <div class="note err">
+              <div class="row">
+                <span class="ex-name">Options=4, Active=4, Disabled=false</span>
+                <span class="badge err">story error</span>
+                
+              </div>
+              
+              
+              
+              
+              <pre><code>Expected render to be an arrow function or function expression
+design-system/stories/components/control/Segmented.stories.tsx: (35:84)
+&gt; 35 | export const O4A4On: Story = { name: &#39;Options=4, Active=4, Disabled=false&#39;, render: seg(4, 4, false) };
+     |                                                                                     ^</code></pre>
+            </div>
+            <div class="note err">
+              <div class="row">
+                <span class="ex-name">Options=4, Active=4, Disabled=true</span>
+                <span class="badge err">story error</span>
+                
+              </div>
+              
+              
+              
+              
+              <pre><code>Expected render to be an arrow function or function expression
+design-system/stories/components/control/Segmented.stories.tsx: (36:84)
+&gt; 36 | export const O4A4Off: Story = { name: &#39;Options=4, Active=4, Disabled=true&#39;, render: seg(4, 4, true) };
+     |                                                                                     ^</code></pre>
+            </div>
+          
+          
+          <div class="note ok">
+                <div class="row">
+                  <span class="ex-name">Imports</span>
+                </div>
+                <pre><code>import { Frame } from '../../Frame';
+import { Segmented } from '../../../../src/components/ui/Segmented';</code></pre>
+              </div>
+          
+          
+        </div>
+    
+    
+  </div>
+</article>
+<article
+  id="components-control-showswitch"
+  class="card 
+  no-error
+  no-info
+  has-story-error
+  no-story-warning
+  
+  no-doc-error"
+  role="listitem"
+  aria-label="ShowSwitch">
+  <div class="head">
+    <div class="title">
+      <h2><span class="status-dot dot-err"></span> ShowSwitch</h2>
+      <div class="badges">
+        <label for="c-14-components-control-showswitch-props" class="badge ok as-toggle">4 prop types</label>
+        
+        <label for="c-14-components-control-showswitch-stories" class="badge err as-toggle">6/6 story errors</label>
+        
+        
+      </div>
+    </div>
+    <div class="meta" title="./design-system/stories/components/control/ShowSwitch.stories.tsx">components-control-showswitch · ./design-system/stories/components/control/ShowSwitch.stories.tsx</div>
+    
+    <div class="hint">Show: All / Videos / Photos, with how many of each, and a highlight that slides to the choice.</div>
+    
+  </div>
+
+  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
+  
+  
+  <input id="c-14-components-control-showswitch-stories" class="tg tg-stories" type="checkbox" hidden />
+  
+  
+  <input id="c-14-components-control-showswitch-props" class="tg tg-props" type="checkbox" hidden />
+
+  <div class="panels">
+    
+    
+    
+        <div class="panel panel-props">
+          <div class="note ok">
+            <div class="row">
+              <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
+              <span class="badge ok">4 prop types</span>
+            </div>
+            <pre><code>Component: src/components/ui/Tags.tsx::ShowSwitch</code></pre>
+            <pre><code>Props:</code></pre>
+            <pre><code>compact?: boolean
+
+counts: Record&lt;Show, number&gt;
+
+onChange: (v: Show) =&gt; void
+
+value: &quot;all&quot; | &quot;videos&quot; | &quot;photos&quot;</code></pre>
+          </div>
+        </div>
+    
+        <div class="panel panel-stories">
+          
+            <div class="note err">
+              <div class="row">
+                <span class="ex-name">Value=All, Compact=false</span>
+                <span class="badge err">story error</span>
+                
+              </div>
+              
+              
+              
+              
+              <pre><code>Expected render to be an arrow function or function expression
+design-system/stories/components/control/ShowSwitch.stories.tsx: (14:70)
+&gt; 14 | export const All: Story = { name: &#39;Value=All, Compact=false&#39;, render: sw(&#39;all&#39;, false) };
+     |                                                                       ^</code></pre>
+            </div>
+            <div class="note err">
+              <div class="row">
+                <span class="ex-name">Value=Videos, Compact=false</span>
+                <span class="badge err">story error</span>
+                
+              </div>
+              
+              
+              
+              
+              <pre><code>Expected render to be an arrow function or function expression
+design-system/stories/components/control/ShowSwitch.stories.tsx: (15:76)
+&gt; 15 | export const Videos: Story = { name: &#39;Value=Videos, Compact=false&#39;, render: sw(&#39;videos&#39;, false) };
+     |                                                                             ^</code></pre>
+            </div>
+            <div class="note err">
+              <div class="row">
+                <span class="ex-name">Value=Photos, Compact=false</span>
+                <span class="badge err">story error</span>
+                
+              </div>
+              
+              
+              
+              
+              <pre><code>Expected render to be an arrow function or function expression
+design-system/stories/components/control/ShowSwitch.stories.tsx: (16:76)
+&gt; 16 | export const Photos: Story = { name: &#39;Value=Photos, Compact=false&#39;, render: sw(&#39;photos&#39;, false) };
+     |                                                                             ^</code></pre>
+            </div>
+            <div class="note err">
+              <div class="row">
+                <span class="ex-name">Value=All, Compact=true</span>
+                <span class="badge err">story error</span>
+                
+              </div>
+              
+              
+              
+              
+              <pre><code>Expected render to be an arrow function or function expression
+design-system/stories/components/control/ShowSwitch.stories.tsx: (17:76)
+&gt; 17 | export const AllCompact: Story = { name: &#39;Value=All, Compact=true&#39;, render: sw(&#39;all&#39;, true) };
+     |                                                                             ^</code></pre>
+            </div>
+            <div class="note err">
+              <div class="row">
+                <span class="ex-name">Value=Videos, Compact=true</span>
+                <span class="badge err">story error</span>
+                
+              </div>
+              
+              
+              
+              
+              <pre><code>Expected render to be an arrow function or function expression
+design-system/stories/components/control/ShowSwitch.stories.tsx: (18:82)
+&gt; 18 | export const VideosCompact: Story = { name: &#39;Value=Videos, Compact=true&#39;, render: sw(&#39;videos&#39;, true) };
+     |                                                                                   ^</code></pre>
+            </div>
+            <div class="note err">
+              <div class="row">
+                <span class="ex-name">Value=Photos, Compact=true</span>
+                <span class="badge err">story error</span>
+                
+              </div>
+              
+              
+              
+              
+              <pre><code>Expected render to be an arrow function or function expression
+design-system/stories/components/control/ShowSwitch.stories.tsx: (19:82)
+&gt; 19 | export const PhotosCompact: Story = { name: &#39;Value=Photos, Compact=true&#39;, render: sw(&#39;photos&#39;, true) };
+     |                                                                                   ^</code></pre>
+            </div>
+          
+          
+          <div class="note ok">
+                <div class="row">
+                  <span class="ex-name">Imports</span>
+                </div>
+                <pre><code>import { Frame } from '../../Frame';
+import { ShowSwitch } from '../../../../src/components/ui/Tags';</code></pre>
+              </div>
+          
+          
+        </div>
+    
+    
+  </div>
+</article>
+<article
+  id="components-control-slider"
+  class="card 
+  no-error
+  no-info
+  no-story-error
+  no-story-warning
+  
+  no-doc-error"
+  role="listitem"
+  aria-label="Slider">
+  <div class="head">
+    <div class="title">
+      <h2><span class="status-dot dot-ok"></span> Slider</h2>
+      <div class="badges">
+        <label for="c-15-components-control-slider-props" class="badge ok as-toggle">17 prop types</label>
+        
+        <label for="c-15-components-control-slider-stories" class="badge ok as-toggle">4 stories</label>
+        
+        
+      </div>
+    </div>
+    <div class="meta" title="./design-system/stories/components/control/Slider.stories.tsx">components-control-slider · ./design-system/stories/components/control/Slider.stories.tsx</div>
+    
+    <div class="hint">Label + value on top, thin track below. Double-click the label to reset; click the value to type.</div>
+    
+  </div>
+
+  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
+  
+  
+  <input id="c-15-components-control-slider-stories" class="tg tg-stories" type="checkbox" hidden />
+  
+  
+  <input id="c-15-components-control-slider-props" class="tg tg-props" type="checkbox" hidden />
+
+  <div class="panels">
+    
+    
+    
+        <div class="panel panel-props">
+          <div class="note ok">
+            <div class="row">
+              <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
+              <span class="badge ok">17 prop types</span>
+            </div>
+            <pre><code>Component: src/components/ui/Slider.tsx::Slider</code></pre>
+            <pre><code>Props:</code></pre>
+            <pre><code>decimals?: number = 0
+
+defaultValue?: number = 0
+
+/**
+ * A small control at the end of the label row (e.g. an eyedropper), so the track keeps its full width.
+ */
+extra?: ReactNode
+
+/**
+ * Shows the value in other units (e.g. Kelvin for a relative Temperature); suffix is added after it.
+ */
+formatValue?: (v: number) =&gt; string
+
+/**
+ * A quiet note after the label (e.g. &quot;from Effects&quot;: where the value shown comes from).
+ */
+hint?: string
+
+hintTitle?: string
+
+/**
+ * Keyframe controls (timeline clips only).
+ */
+kf?: SliderKeyframe
+
+label: string
+
+max: number
+
+min: number
+
+onChange: (v: number) =&gt; void
+
+onCommit?: () =&gt; void
+
+/**
+ * Reads a typed value in those units back into the slider&#39;s own (null = not a value).
+ */
+parseValue?: (text: string) =&gt; number | null
+
+step?: number = 1
+
+suffix?: string = &#39;&#39;
+
+/**
+ * CSS background for the track, e.g. a gradient for temperature.
+ */
+track?: string
+
+value: number</code></pre>
+          </div>
+        </div>
+    
+        <div class="panel panel-stories">
+          
+          
+          
+          <div class="note ok">
+                <div class="row">
+                  <span class="ex-name">Imports</span>
+                </div>
+                <pre><code>import { Force } from '../../force';
+import { Frame } from '../../Frame';
+import { Slider } from '../../../../src/components/ui/Slider';</code></pre>
+              </div>
+          
+          
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">State=default</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Default = () =&gt; &lt;Frame name=&quot;Slider&quot; shot={() =&gt; &lt;Exposure start={0} /&gt;} /&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">State=hover</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Hover = () =&gt; &lt;Frame name=&quot;Slider&quot; shot={() =&gt; &lt;Force state=&quot;hover&quot; target=&quot;#storybook-root input[type=range]&quot;&gt;&lt;Exposure start={0} /&gt;&lt;/Force&gt;} /&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">State=active</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Active = () =&gt; &lt;Frame name=&quot;Slider&quot; shot={() =&gt; &lt;Force state=&quot;active&quot; target=&quot;#storybook-root input[type=range]&quot;&gt;&lt;Exposure start={0.4} /&gt;&lt;/Force&gt;} /&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">State=keyframed</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Keyframed = () =&gt; &lt;Frame name=&quot;Slider&quot; shot={() =&gt; &lt;Exposure start={0.4} kf={key} /&gt;} /&gt;;</code></pre>
+              
+            </div>
+        </div>
+    
+    
+  </div>
+</article>
+<article
+  id="components-brand-spudmark"
+  class="card 
+  no-error
+  no-info
+  no-story-error
+  no-story-warning
+  
+  no-doc-error"
+  role="listitem"
+  aria-label="SpudMark">
+  <div class="head">
+    <div class="title">
+      <h2><span class="status-dot dot-ok"></span> SpudMark</h2>
+      <div class="badges">
+        <label for="c-16-components-brand-spudmark-props" class="badge ok as-toggle">3 prop types</label>
+        
+        <label for="c-16-components-brand-spudmark-stories" class="badge ok as-toggle">2 stories</label>
+        
+        
+      </div>
+    </div>
+    <div class="meta" title="./design-system/stories/components/brand/SpudMark.stories.tsx">components-brand-spudmark · ./design-system/stories/components/brand/SpudMark.stories.tsx</div>
+    
+    <div class="hint">SPUD&#39;s mark: the Pink Potato Design dot (identity/marks/dot-tight.svg, &quot;R1 · Soft&quot;), always in
+Potato #D9667F, never outlined or recoloured.</div>
+    
+  </div>
+
+  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
+  
+  
+  <input id="c-16-components-brand-spudmark-stories" class="tg tg-stories" type="checkbox" hidden />
+  
+  
+  <input id="c-16-components-brand-spudmark-props" class="tg tg-props" type="checkbox" hidden />
+
+  <div class="panels">
+    
+    
+    
+        <div class="panel panel-props">
+          <div class="note ok">
+            <div class="row">
+              <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
+              <span class="badge ok">3 prop types</span>
+            </div>
+            <pre><code>Component: src/components/ui/SpudMark.tsx::SpudMark</code></pre>
+            <pre><code>Props:</code></pre>
+            <pre><code>className?: string = &#39;&#39;
+
+glow?: boolean = false
+
+size?: number = 14</code></pre>
+          </div>
+        </div>
+    
+        <div class="panel panel-stories">
+          
+          
+          
+          <div class="note ok">
+                <div class="row">
+                  <span class="ex-name">Imports</span>
+                </div>
+                <pre><code>import { Frame } from '../../Frame';
+import { SpudMark } from '../../../../src/components/ui/SpudMark';</code></pre>
+              </div>
+          
+          
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Glow=false</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Plain = () =&gt; &lt;Frame name=&quot;SpudMark&quot; shot={() =&gt; &lt;SpudMark size={24} /&gt;} /&gt;;</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Glow=true</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Glow = () =&gt; &lt;Frame name=&quot;SpudMark&quot; shot={() =&gt; &lt;SpudMark size={24} glow /&gt;} /&gt;;</code></pre>
+              
+            </div>
+        </div>
+    
+    
+  </div>
+</article>
+<article
+  id="start-here"
+  class="card 
+  has-error
+  has-info
+  no-story-error
+  no-story-warning
+  
+  no-doc-error"
+  role="listitem"
+  aria-label="Starthere">
+  <div class="head">
+    <div class="title">
+      <h2><span class="status-dot dot-err"></span> Starthere</h2>
+      <div class="badges">
+        <label for="c-17-start-here-err" class="badge err as-toggle">API error</label>
+        <label for="c-17-start-here-info" class="badge info as-toggle">1 info</label>
+        <label for="c-17-start-here-stories" class="badge ok as-toggle">1 story</label>
+        
+        
+      </div>
+    </div>
+    <div class="meta" title="./design-system/stories/StartHere.stories.tsx">start-here · ./design-system/stories/StartHere.stories.tsx</div>
+    
+    
+    
+  </div>
+
+  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
+  <input id="c-17-start-here-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-17-start-here-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-17-start-here-stories" class="tg tg-stories" type="checkbox" hidden />
+  
+  
+  
+
+  <div class="panels">
+    
+        <div class="panel panel-err">
+          
+    <div class="note err">
+      <div class="note-title">API error</div>
+      <div class="note-body"><pre><code>We could not detect the component from your story file. Specify meta.component.
+design-system/stories/StartHere.stories.tsx: (5:0)
+&gt; 5 | const meta = { title: &#39;Start here&#39;, parameters: { layout: &#39;padded&#39; } } satisfies Meta;
+    | ^
+
+./design-system/stories/StartHere.stories.tsx:
+// Mirrors the Figma file&#39;s cover (page &quot;00 · Start here&quot;).
+import type { Meta, StoryObj } from &#39;@storybook/react-vite&#39;;
+import { SpudMark } from &#39;../../src/components/ui/SpudMark&#39;;
+
+const meta = { title: &#39;Start here&#39;, parameters: { layout: &#39;padded&#39; } } satisfies Meta;
+export default meta;
+type Story = StoryObj&lt;typeof meta&gt;;
+
+const pages: [string, string][] = [
+  [&#39;Foundations&#39;, &#39;Colour, data colours, type, radius, elevation and motion, read from design-system/tokens.json.&#39;],
+  [&#39;Components&#39;, &#39;Icons, then one story per Figma variant, named as in Figma (State=hover, Options=3, Active=2…), grouped Control, Navigation, Layout, Card, Overlay, Feedback, Brand.&#39;],
+  [&#39;Governance&#39;, &#39;How a change flows, what the lint enforces, and what Figma does not draw faithfully.&#39;],
+];
+
+export const StartHere: Story = {
+  name: &#39;Start here&#39;,
+  render: () =&gt; (
+    &lt;section className=&quot;flex w-full max-w-[760px] flex-col gap-6&quot;&gt;
+      &lt;div className=&quot;flex flex-col gap-3 rounded-xl bg-surface p-8 ring-1 ring-hairline-1&quot;&gt;
+        &lt;SpudMark size={28} glow /&gt;
+        &lt;h1 className=&quot;m-0 text-title font-semibold text-text&quot;&gt;SPUD · design system&lt;/h1&gt;
+        &lt;span className=&quot;font-mono text-caption text-faint&quot;&gt;SPUD DS 1.0 · 7ee7e35&lt;/span&gt;
+        &lt;p className=&quot;m-0 text-body text-muted&quot;&gt;
+          The look of SPUD, the studio&#39;s photo and video grading app, as variables, styles and components, mirrored from code.
+        &lt;/p&gt;
+        &lt;span className=&quot;font-mono text-caption text-faint&quot;&gt;Source: design-system/tokens.json (code leads)&lt;/span&gt;
+      &lt;/div&gt;
+      &lt;p className=&quot;m-0 text-body text-muted&quot;&gt;
+        This Storybook follows the Figma file page by page. Every story renders the real component from src/components/ui; hover and pressed states are forced so they show without a pointer.
+      &lt;/p&gt;
+      &lt;dl className=&quot;m-0 flex flex-col gap-3&quot;&gt;
+        {pages.map(([t, d]) =&gt; (
+          &lt;div key={t} className=&quot;flex flex-col gap-0.5&quot;&gt;
+            &lt;dt className=&quot;text-title-sm font-semibold text-text&quot;&gt;{t}&lt;/dt&gt;
+            &lt;dd className=&quot;m-0 text-body text-muted&quot;&gt;{d}&lt;/dd&gt;
+          &lt;/div&gt;
+        ))}
+      &lt;/dl&gt;
+    &lt;/section&gt;
+  ),
 };
 </code></pre></div>
     </div>
@@ -1475,59 +3451,662 @@ export const PresetPicker: Story = {
                 <div class="row">
                   <span class="ex-name">Imports</span>
                 </div>
-                <pre><code>import { Frame } from './Frame';
-import { PresetPicker as PresetPickerView } from '../../src/components/ui/PresetPicker';</code></pre>
+                <pre><code>import { SpudMark } from '../../src/components/ui/SpudMark';</code></pre>
               </div>
           
           
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Rail</span>
+                <span class="ex-name">Start here</span>
                 <span class="badge ok">story ok</span>
               </div>
               
               
-              <pre><code>const Rail = () =&gt; &lt;Frame name=&quot;Rail&quot; /&gt;;</code></pre>
+              <pre><code>const StartHere = () =&gt; (
+  &lt;section className=&quot;flex w-full max-w-[760px] flex-col gap-6&quot;&gt;
+    &lt;div className=&quot;flex flex-col gap-3 rounded-xl bg-surface p-8 ring-1 ring-hairline-1&quot;&gt;
+      &lt;SpudMark size={28} glow /&gt;
+      &lt;h1 className=&quot;m-0 text-title font-semibold text-text&quot;&gt;SPUD · design system&lt;/h1&gt;
+      &lt;span className=&quot;font-mono text-caption text-faint&quot;&gt;SPUD DS 1.0 · 7ee7e35&lt;/span&gt;
+      &lt;p className=&quot;m-0 text-body text-muted&quot;&gt;
+        The look of SPUD, the studio&#39;s photo and video grading app, as variables, styles and components, mirrored from code.
+      &lt;/p&gt;
+      &lt;span className=&quot;font-mono text-caption text-faint&quot;&gt;Source: design-system/tokens.json (code leads)&lt;/span&gt;
+    &lt;/div&gt;
+    &lt;p className=&quot;m-0 text-body text-muted&quot;&gt;
+      This Storybook follows the Figma file page by page. Every story renders the real component from src/components/ui; hover and pressed states are forced so they show without a pointer.
+    &lt;/p&gt;
+    &lt;dl className=&quot;m-0 flex flex-col gap-3&quot;&gt;
+      {pages.map(([t, d]) =&gt; (
+        &lt;div key={t} className=&quot;flex flex-col gap-0.5&quot;&gt;
+          &lt;dt className=&quot;text-title-sm font-semibold text-text&quot;&gt;{t}&lt;/dt&gt;
+          &lt;dd className=&quot;m-0 text-body text-muted&quot;&gt;{d}&lt;/dd&gt;
+        &lt;/div&gt;
+      ))}
+    &lt;/dl&gt;
+  &lt;/section&gt;
+);</code></pre>
+              
+            </div>
+        </div>
+    
+    
+  </div>
+</article>
+<article
+  id="components-control-tagbar"
+  class="card 
+  no-error
+  no-info
+  has-story-error
+  no-story-warning
+  
+  no-doc-error"
+  role="listitem"
+  aria-label="TagBar">
+  <div class="head">
+    <div class="title">
+      <h2><span class="status-dot dot-err"></span> TagBar</h2>
+      <div class="badges">
+        <label for="c-18-components-control-tagbar-props" class="badge ok as-toggle">1 prop type</label>
+        
+        <label for="c-18-components-control-tagbar-stories" class="badge err as-toggle">6/6 story errors</label>
+        
+        
+      </div>
+    </div>
+    <div class="meta" title="./design-system/stories/components/control/TagBar.stories.tsx">components-control-tagbar · ./design-system/stories/components/control/TagBar.stories.tsx</div>
+    
+    <div class="hint">The culling bar (RapidRAW / Lightroom): stars, a flag and a reject, and six
+colour labels. In `tag` mode it shows and sets the tags of the clip on the
+Color page or the selection; in `filter` mode it sets what the view shows,
+with ≥ switching the stars between &quot;exactly&quot; and &quot;at least&quot;.</div>
+    
+  </div>
+
+  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
+  
+  
+  <input id="c-18-components-control-tagbar-stories" class="tg tg-stories" type="checkbox" hidden />
+  
+  
+  <input id="c-18-components-control-tagbar-props" class="tg tg-props" type="checkbox" hidden />
+
+  <div class="panels">
+    
+    
+    
+        <div class="panel panel-props">
+          <div class="note ok">
+            <div class="row">
+              <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
+              <span class="badge ok">1 prop type</span>
+            </div>
+            <pre><code>Component: src/components/ui/Tags.tsx::TagBar</code></pre>
+            <pre><code>Props:</code></pre>
+            <pre><code>mode: &quot;tag&quot; | &quot;filter&quot;</code></pre>
+          </div>
+        </div>
+    
+        <div class="panel panel-stories">
+          
+            <div class="note err">
+              <div class="row">
+                <span class="ex-name">Mode=tag, Flag=none</span>
+                <span class="badge err">story error</span>
+                
+              </div>
+              
+              
+              
+              
+              <pre><code>Expected render to be an arrow function or function expression
+design-system/stories/components/control/TagBar.stories.tsx: (19:92)
+&gt; 19 | export const TagNone: Story = { name: &#39;Mode=tag, Flag=none&#39;, beforeEach: tag(null), render: bar(&#39;tag&#39;) };
+     |                                                                                             ^</code></pre>
+            </div>
+            <div class="note err">
+              <div class="row">
+                <span class="ex-name">Mode=tag, Flag=picked</span>
+                <span class="badge err">story error</span>
+                
+              </div>
+              
+              
+              
+              
+              <pre><code>Expected render to be an arrow function or function expression
+design-system/stories/components/control/TagBar.stories.tsx: (20:100)
+&gt; 20 | export const TagPicked: Story = { name: &#39;Mode=tag, Flag=picked&#39;, beforeEach: tag(&#39;picked&#39;), render: bar(&#39;tag&#39;) };
+     |                                                                                                     ^</code></pre>
+            </div>
+            <div class="note err">
+              <div class="row">
+                <span class="ex-name">Mode=tag, Flag=rejected</span>
+                <span class="badge err">story error</span>
+                
+              </div>
+              
+              
+              
+              
+              <pre><code>Expected render to be an arrow function or function expression
+design-system/stories/components/control/TagBar.stories.tsx: (21:106)
+&gt; 21 | export const TagRejected: Story = { name: &#39;Mode=tag, Flag=rejected&#39;, beforeEach: tag(&#39;rejected&#39;), render: bar(&#39;tag&#39;) };
+     |                                                                                                           ^</code></pre>
+            </div>
+            <div class="note err">
+              <div class="row">
+                <span class="ex-name">Mode=filter, Flag=none</span>
+                <span class="badge err">story error</span>
+                
+              </div>
+              
+              
+              
+              
+              <pre><code>Expected render to be an arrow function or function expression
+design-system/stories/components/control/TagBar.stories.tsx: (22:101)
+&gt; 22 | export const FilterNone: Story = { name: &#39;Mode=filter, Flag=none&#39;, beforeEach: filter(null), render: bar(&#39;filter&#39;) };
+     |                                                                                                      ^</code></pre>
+            </div>
+            <div class="note err">
+              <div class="row">
+                <span class="ex-name">Mode=filter, Flag=picked</span>
+                <span class="badge err">story error</span>
+                
+              </div>
+              
+              
+              
+              
+              <pre><code>Expected render to be an arrow function or function expression
+design-system/stories/components/control/TagBar.stories.tsx: (23:109)
+&gt; 23 | export const FilterPicked: Story = { name: &#39;Mode=filter, Flag=picked&#39;, beforeEach: filter(&#39;picked&#39;), render: bar(&#39;filter&#39;) };
+     |                                                                                                              ^</code></pre>
+            </div>
+            <div class="note err">
+              <div class="row">
+                <span class="ex-name">Mode=filter, Flag=rejected</span>
+                <span class="badge err">story error</span>
+                
+              </div>
+              
+              
+              
+              
+              <pre><code>Expected render to be an arrow function or function expression
+design-system/stories/components/control/TagBar.stories.tsx: (24:115)
+&gt; 24 | export const FilterRejected: Story = { name: &#39;Mode=filter, Flag=rejected&#39;, beforeEach: filter(&#39;rejected&#39;), render: bar(&#39;filter&#39;) };
+     |                                                                                                                    ^</code></pre>
+            </div>
+          
+          
+          <div class="note ok">
+                <div class="row">
+                  <span class="ex-name">Imports</span>
+                </div>
+                <pre><code>import { Frame } from '../../Frame';
+import { TagBar } from '../../../../src/components/ui/Tags';</code></pre>
+              </div>
+          
+          
+        </div>
+    
+    
+  </div>
+</article>
+<article
+  id="components-control-tagfilterbutton"
+  class="card 
+  no-error
+  no-info
+  no-story-error
+  no-story-warning
+  
+  no-doc-error"
+  role="listitem"
+  aria-label="TagFilterButton">
+  <div class="head">
+    <div class="title">
+      <h2><span class="status-dot dot-ok"></span> TagFilterButton</h2>
+      <div class="badges">
+        <label for="c-19-components-control-tagfilterbutton-props" class="badge ok as-toggle">4 prop types</label>
+        
+        <label for="c-19-components-control-tagfilterbutton-stories" class="badge ok as-toggle">2 stories</label>
+        
+        
+      </div>
+    </div>
+    <div class="meta" title="./design-system/stories/components/control/TagFilterButton.stories.tsx">components-control-tagfilterbutton · ./design-system/stories/components/control/TagFilterButton.stories.tsx</div>
+    
+    <div class="hint">The filter menu: the tag bar in filter mode, in a popover. The button glows
+and names the filter while one is on, with × to clear it.</div>
+    
+  </div>
+
+  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
+  
+  
+  <input id="c-19-components-control-tagfilterbutton-stories" class="tg tg-stories" type="checkbox" hidden />
+  
+  
+  <input id="c-19-components-control-tagfilterbutton-props" class="tg tg-props" type="checkbox" hidden />
+
+  <div class="panels">
+    
+    
+    
+        <div class="panel panel-props">
+          <div class="note ok">
+            <div class="row">
+              <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
+              <span class="badge ok">4 prop types</span>
+            </div>
+            <pre><code>Component: src/components/ui/Tags.tsx::TagFilterButton</code></pre>
+            <pre><code>Props:</code></pre>
+            <pre><code>align?: &quot;left&quot; | &quot;right&quot; = &#39;right&#39;
+
+shown: number
+
+total: number
+
+up?: boolean = true</code></pre>
+          </div>
+        </div>
+    
+        <div class="panel panel-stories">
+          
+          
+          
+          <div class="note ok">
+                <div class="row">
+                  <span class="ex-name">Imports</span>
+                </div>
+                <pre><code>import { Frame } from '../../Frame';
+import { TagFilterButton } from '../../../../src/components/ui/Tags';</code></pre>
+              </div>
+          
+          
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Active=false</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Off = () =&gt; &lt;Frame name=&quot;TagFilterButton&quot; shot={() =&gt; &lt;TagFilterButton shown={120} total={1240} up={false} /&gt;} /&gt;;</code></pre>
               
             </div>
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Section</span>
+                <span class="ex-name">Active=true</span>
                 <span class="badge ok">story ok</span>
               </div>
               
               
-              <pre><code>const Section = () =&gt; &lt;Frame name=&quot;Section&quot; /&gt;;</code></pre>
+              <pre><code>const On = () =&gt; &lt;Frame name=&quot;TagFilterButton&quot; shot={() =&gt; &lt;TagFilterButton shown={120} total={1240} up={false} /&gt;} /&gt;;</code></pre>
+              
+            </div>
+        </div>
+    
+    
+  </div>
+</article>
+<article
+  id="components-control-tagmarks"
+  class="card 
+  no-error
+  no-info
+  no-story-error
+  has-story-warning
+  
+  no-doc-error"
+  role="listitem"
+  aria-label="TagMarks">
+  <div class="head">
+    <div class="title">
+      <h2><span class="status-dot dot-ok"></span> TagMarks</h2>
+      <div class="badges">
+        <label for="c-20-components-control-tagmarks-props" class="badge ok as-toggle">2 prop types</label>
+        
+        <label for="c-20-components-control-tagmarks-stories" class="badge ok as-toggle">5 stories · 5 incomplete</label>
+        
+        
+      </div>
+    </div>
+    <div class="meta" title="./design-system/stories/components/control/TagMarks.stories.tsx">components-control-tagmarks · ./design-system/stories/components/control/TagMarks.stories.tsx</div>
+    
+    <div class="hint">A thumbnail&#39;s flag and colour label: a small flag or ⊘, and a dot.</div>
+    
+  </div>
+
+  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
+  
+  
+  <input id="c-20-components-control-tagmarks-stories" class="tg tg-stories" type="checkbox" hidden />
+  
+  
+  <input id="c-20-components-control-tagmarks-props" class="tg tg-props" type="checkbox" hidden />
+
+  <div class="panels">
+    
+    
+    
+        <div class="panel panel-props">
+          <div class="note ok">
+            <div class="row">
+              <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
+              <span class="badge ok">2 prop types</span>
+            </div>
+            <pre><code>Component: src/components/ui/Tags.tsx::TagMarks</code></pre>
+            <pre><code>Props:</code></pre>
+            <pre><code>className?: string = &#39;&#39;
+
+path: string</code></pre>
+          </div>
+        </div>
+    
+        <div class="panel panel-stories">
+          
+          
+          
+          <div class="note ok">
+                <div class="row">
+                  <span class="ex-name">Imports</span>
+                </div>
+                <pre><code>import { Frame } from '../../Frame';
+import { TagMarks } from '../../../../src/components/ui/Tags';</code></pre>
+              </div>
+          
+          
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Flag=picked, Label=off</span>
+                <span class="badge info">incomplete example</span>
+              </div>
+              
+              
+              <pre><code>const PickedOff = () =&gt; &lt;TagMarks /&gt;;</code></pre>
+              <div class="snippet-warning">Incomplete snippet: `...marks(&#39;picked&#39;, false)` could not be resolved statically.</div>
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Flag=rejected, Label=off</span>
+                <span class="badge info">incomplete example</span>
+              </div>
+              
+              
+              <pre><code>const RejectedOff = () =&gt; &lt;TagMarks /&gt;;</code></pre>
+              <div class="snippet-warning">Incomplete snippet: `...marks(&#39;rejected&#39;, false)` could not be resolved statically.</div>
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Flag=none, Label=on</span>
+                <span class="badge info">incomplete example</span>
+              </div>
+              
+              
+              <pre><code>const NoneOn = () =&gt; &lt;TagMarks /&gt;;</code></pre>
+              <div class="snippet-warning">Incomplete snippet: `...marks(null, true)` could not be resolved statically.</div>
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Flag=picked, Label=on</span>
+                <span class="badge info">incomplete example</span>
+              </div>
+              
+              
+              <pre><code>const PickedOn = () =&gt; &lt;TagMarks /&gt;;</code></pre>
+              <div class="snippet-warning">Incomplete snippet: `...marks(&#39;picked&#39;, true)` could not be resolved statically.</div>
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Flag=rejected, Label=on</span>
+                <span class="badge info">incomplete example</span>
+              </div>
+              
+              
+              <pre><code>const RejectedOn = () =&gt; &lt;TagMarks /&gt;;</code></pre>
+              <div class="snippet-warning">Incomplete snippet: `...marks(&#39;rejected&#39;, true)` could not be resolved statically.</div>
+            </div>
+        </div>
+    
+    
+  </div>
+</article>
+<article
+  id="components-card-thumbcard"
+  class="card 
+  no-error
+  has-info
+  no-story-error
+  no-story-warning
+  
+  no-doc-error"
+  role="listitem"
+  aria-label="ThumbCard">
+  <div class="head">
+    <div class="title">
+      <h2><span class="status-dot dot-ok"></span> ThumbCard</h2>
+      <div class="badges">
+        <label for="c-21-components-card-thumbcard-props" class="badge ok as-toggle">13 prop types</label>
+        <label for="c-21-components-card-thumbcard-info" class="badge info as-toggle">1 info</label>
+        <label for="c-21-components-card-thumbcard-stories" class="badge ok as-toggle">3 stories</label>
+        
+        
+      </div>
+    </div>
+    <div class="meta" title="./design-system/stories/components/card/ThumbCard.stories.tsx">components-card-thumbcard · ./design-system/stories/components/card/ThumbCard.stories.tsx</div>
+    
+    
+    
+  </div>
+
+  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
+  
+  <input id="c-21-components-card-thumbcard-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-21-components-card-thumbcard-stories" class="tg tg-stories" type="checkbox" hidden />
+  
+  
+  <input id="c-21-components-card-thumbcard-props" class="tg tg-props" type="checkbox" hidden />
+
+  <div class="panels">
+    
+    
+        <div class="panel panel-info">
+          
+    <div class="note info">
+      <div class="note-title">Info</div>
+      <div class="note-body">No description found. Write a jsdoc comment such as /** Component description */.</div>
+    </div>
+        </div>
+    
+        <div class="panel panel-props">
+          <div class="note ok">
+            <div class="row">
+              <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
+              <span class="badge ok">13 prop types</span>
+            </div>
+            <pre><code>Component: src/components/ui/ThumbCard.tsx::ThumbCard</code></pre>
+            <pre><code>Props:</code></pre>
+            <pre><code>/**
+ * Overlays (e.g. an &quot;added&quot; flash).
+ */
+children?: ReactNode
+
+/**
+ * A second, quieter line under the name.
+ */
+detail?: ReactNode
+
+/**
+ * Dragged rather than clicked (timeline items).
+ */
+grab?: boolean
+
+name: string
+
+onClick?: () =&gt; void
+
+onDoubleClick?: () =&gt; void
+
+onPointerDown?: (e: PointerEvent&lt;Element&gt;) =&gt; void
+
+onPointerEnter?: () =&gt; void
+
+onPointerLeave?: () =&gt; void
+
+selected?: boolean
+
+style?: CSSProperties
+
+/**
+ * The preview tile&#39;s content (an image, a styled sample, an icon).
+ */
+thumb: ReactNode
+
+title?: string</code></pre>
+          </div>
+        </div>
+    
+        <div class="panel panel-stories">
+          
+          
+          
+          <div class="note ok">
+                <div class="row">
+                  <span class="ex-name">Imports</span>
+                </div>
+                <pre><code>import { Force } from '../../force';
+import { Frame } from '../../Frame';
+import { Thumb } from '../../kit';
+import { ThumbCard } from '../../../../src/components/ui/ThumbCard';</code></pre>
+              </div>
+          
+          
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">State=default</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Default = () =&gt; &lt;Frame name=&quot;ThumbCard&quot; shot={() =&gt; card()} /&gt;;</code></pre>
               
             </div>
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Panel</span>
+                <span class="ex-name">State=hover</span>
                 <span class="badge ok">story ok</span>
               </div>
               
               
-              <pre><code>const Panel = () =&gt; &lt;Frame name=&quot;Panel&quot; /&gt;;</code></pre>
+              <pre><code>const Hover = () =&gt; &lt;Frame name=&quot;ThumbCard&quot; shot={() =&gt; &lt;Force state=&quot;hover&quot; target=&quot;#storybook-root .rr-enter&quot;&gt;{card()}&lt;/Force&gt;} /&gt;;</code></pre>
               
             </div>
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">ContextMenu</span>
+                <span class="ex-name">State=selected</span>
                 <span class="badge ok">story ok</span>
               </div>
               
               
-              <pre><code>const ContextMenu = () =&gt; &lt;Frame name=&quot;ContextMenu&quot; /&gt;;</code></pre>
+              <pre><code>const Selected = () =&gt; &lt;Frame name=&quot;ThumbCard&quot; shot={() =&gt; card(true)} /&gt;;</code></pre>
+              
+            </div>
+        </div>
+    
+    
+  </div>
+</article>
+<article
+  id="components-control-toggle"
+  class="card 
+  no-error
+  no-info
+  no-story-error
+  no-story-warning
+  
+  no-doc-error"
+  role="listitem"
+  aria-label="Toggle">
+  <div class="head">
+    <div class="title">
+      <h2><span class="status-dot dot-ok"></span> Toggle</h2>
+      <div class="badges">
+        <label for="c-22-components-control-toggle-props" class="badge ok as-toggle">3 prop types</label>
+        
+        <label for="c-22-components-control-toggle-stories" class="badge ok as-toggle">2 stories</label>
+        
+        
+      </div>
+    </div>
+    <div class="meta" title="./design-system/stories/components/control/Toggle.stories.tsx">components-control-toggle · ./design-system/stories/components/control/Toggle.stories.tsx</div>
+    
+    <div class="hint">An on / off switch; the knob slides across.</div>
+    
+  </div>
+
+  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
+  
+  
+  <input id="c-22-components-control-toggle-stories" class="tg tg-stories" type="checkbox" hidden />
+  
+  
+  <input id="c-22-components-control-toggle-props" class="tg tg-props" type="checkbox" hidden />
+
+  <div class="panels">
+    
+    
+    
+        <div class="panel panel-props">
+          <div class="note ok">
+            <div class="row">
+              <span class="ex-name">Prop types <small>(react-component-meta)</small></span>
+              <span class="badge ok">3 prop types</span>
+            </div>
+            <pre><code>Component: src/components/ui/Toggle.tsx::Toggle</code></pre>
+            <pre><code>Props:</code></pre>
+            <pre><code>checked: boolean
+
+disabled?: boolean
+
+onChange: (v: boolean) =&gt; void</code></pre>
+          </div>
+        </div>
+    
+        <div class="panel panel-stories">
+          
+          
+          
+          <div class="note ok">
+                <div class="row">
+                  <span class="ex-name">Imports</span>
+                </div>
+                <pre><code>import { Frame } from '../../Frame';
+import { Toggle } from '../../../../src/components/ui/Toggle';</code></pre>
+              </div>
+          
+          
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">State=off</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Off = () =&gt; &lt;Frame name=&quot;Toggle&quot; shot={() =&gt; &lt;Toggle checked={false} onChange={noop} /&gt;} /&gt;;</code></pre>
               
             </div>
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">PresetPicker</span>
+                <span class="ex-name">State=on</span>
                 <span class="badge ok">story ok</span>
               </div>
               
               
-              <pre><code>const PresetPicker = () =&gt; &lt;Frame name=&quot;PresetPicker&quot; shot={() =&gt; &lt;PresetPickerView x={150} bottom={window.innerHeight - 264} paths={[]} onClose={() =&gt; {}} /&gt;} /&gt;;</code></pre>
+              <pre><code>const On = () =&gt; &lt;Frame name=&quot;Toggle&quot; shot={() =&gt; &lt;Toggle checked onChange={noop} /&gt;} /&gt;;</code></pre>
               
             </div>
         </div>
@@ -1542,7 +4121,7 @@ import { PresetPicker as PresetPickerView } from '../../src/components/ui/Preset
           <label for="no-component-found-toggle" class="group-header">
             <span class="caret">▸</span>
             <span class="group-title">No component found</span>
-            <span class="group-count">5</span>
+            <span class="group-count">6</span>
           </label>
           <div class="group-cards">
 <article
@@ -1555,28 +4134,28 @@ import { PresetPicker as PresetPickerView } from '../../src/components/ui/Preset
   
   no-doc-error"
   role="listitem"
-  aria-label="Brandandsystem">
+  aria-label="ConformControl">
   <div class="head">
     <div class="title">
-      <h2><span class="status-dot dot-err"></span> Brandandsystem</h2>
+      <h2><span class="status-dot dot-err"></span> ConformControl</h2>
       <div class="badges">
-        <label for="c-error-0-components-brand-and-system-err" class="badge err as-toggle">API error</label>
-        <label for="c-error-0-components-brand-and-system-info" class="badge info as-toggle">1 info</label>
-        <label for="c-error-0-components-brand-and-system-stories" class="badge ok as-toggle">2 stories</label>
+        <label for="c-error-0-components-control-conformcontrol-err" class="badge err as-toggle">API error</label>
+        <label for="c-error-0-components-control-conformcontrol-info" class="badge info as-toggle">1 info</label>
+        <label for="c-error-0-components-control-conformcontrol-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
     </div>
-    <div class="meta" title="./design-system/stories/Brand.stories.tsx">components-brand-and-system · ./design-system/stories/Brand.stories.tsx</div>
+    <div class="meta" title="./design-system/stories/components/control/ConformControl.stories.tsx">components-control-conformcontrol · ./design-system/stories/components/control/ConformControl.stories.tsx</div>
     
     
     
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-error-0-components-brand-and-system-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-error-0-components-brand-and-system-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-error-0-components-brand-and-system-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-error-0-components-control-conformcontrol-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-error-0-components-control-conformcontrol-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-error-0-components-control-conformcontrol-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -1588,133 +4167,19 @@ import { PresetPicker as PresetPickerView } from '../../src/components/ui/Preset
     <div class="note err">
       <div class="note-title">API error</div>
       <div class="note-body"><pre><code>We could not detect the component from your story file. Specify meta.component.
-design-system/stories/Brand.stories.tsx: (5:0)
-&gt; 5 | const meta = { title: &#39;Components/Brand and system&#39; } satisfies Meta;
+design-system/stories/components/control/ConformControl.stories.tsx: (5:0)
+&gt; 5 | const meta = { title: &#39;Components/Control/ConformControl&#39; } satisfies Meta;
     | ^
 
-./design-system/stories/Brand.stories.tsx:
-// One story per component, using the sample props in ../shots/samples.tsx.
+./design-system/stories/components/control/ConformControl.stories.tsx:
+// Figma: 04 · Components › FramePicker, PresetPicker, ConformControl › ConformControl (no variants).
 import type { Meta, StoryObj } from &#39;@storybook/react-vite&#39;;
-import { Frame } from &#39;./Frame&#39;;
+import { Frame } from &#39;../../Frame&#39;;
 
-const meta = { title: &#39;Components/Brand and system&#39; } satisfies Meta;
+const meta = { title: &#39;Components/Control/ConformControl&#39; } satisfies Meta;
 export default meta;
 type Story = StoryObj&lt;typeof meta&gt;;
 
-export const SpudMark: Story = { name: &#39;SpudMark&#39;, render: () =&gt; &lt;Frame name=&quot;SpudMark&quot; /&gt; };
-export const ErrorBoundary: Story = { name: &#39;ErrorBoundary&#39;, render: () =&gt; &lt;Frame name=&quot;ErrorBoundary&quot; /&gt; };
-</code></pre></div>
-    </div>
-        </div>
-    
-        <div class="panel panel-info">
-          
-    <div class="note info">
-      <div class="note-title">Info</div>
-      <div class="note-body">No description found. Write a jsdoc comment such as /** Component description */.</div>
-    </div>
-        </div>
-    
-    
-        <div class="panel panel-stories">
-          
-          
-          
-          <div class="note ok">
-                <div class="row">
-                  <span class="ex-name">Imports</span>
-                </div>
-                <pre><code>import { Frame } from './Frame';</code></pre>
-              </div>
-          
-          
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">SpudMark</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const SpudMark = () =&gt; &lt;Frame name=&quot;SpudMark&quot; /&gt;;</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">ErrorBoundary</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const ErrorBoundary = () =&gt; &lt;Frame name=&quot;ErrorBoundary&quot; /&gt;;</code></pre>
-              
-            </div>
-        </div>
-    
-    
-  </div>
-</article>
-<article
-  
-  class="card 
-  has-error
-  has-info
-  no-story-error
-  no-story-warning
-  
-  no-doc-error"
-  role="listitem"
-  aria-label="Controls">
-  <div class="head">
-    <div class="title">
-      <h2><span class="status-dot dot-err"></span> Controls</h2>
-      <div class="badges">
-        <label for="c-error-1-components-controls-err" class="badge err as-toggle">API error</label>
-        <label for="c-error-1-components-controls-info" class="badge info as-toggle">1 info</label>
-        <label for="c-error-1-components-controls-stories" class="badge ok as-toggle">7 stories</label>
-        
-        
-      </div>
-    </div>
-    <div class="meta" title="./design-system/stories/Controls.stories.tsx">components-controls · ./design-system/stories/Controls.stories.tsx</div>
-    
-    
-    
-  </div>
-
-  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-error-1-components-controls-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-error-1-components-controls-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-error-1-components-controls-stories" class="tg tg-stories" type="checkbox" hidden />
-  
-  
-  
-
-  <div class="panels">
-    
-        <div class="panel panel-err">
-          
-    <div class="note err">
-      <div class="note-title">API error</div>
-      <div class="note-body"><pre><code>We could not detect the component from your story file. Specify meta.component.
-design-system/stories/Controls.stories.tsx: (5:0)
-&gt; 5 | const meta = { title: &#39;Components/Controls&#39; } satisfies Meta;
-    | ^
-
-./design-system/stories/Controls.stories.tsx:
-// One story per component, using the sample props in ../shots/samples.tsx.
-import type { Meta, StoryObj } from &#39;@storybook/react-vite&#39;;
-import { Frame } from &#39;./Frame&#39;;
-
-const meta = { title: &#39;Components/Controls&#39; } satisfies Meta;
-export default meta;
-type Story = StoryObj&lt;typeof meta&gt;;
-
-export const IconButton: Story = { name: &#39;IconButton&#39;, render: () =&gt; &lt;Frame name=&quot;IconButton&quot; /&gt; };
-export const Toggle: Story = { name: &#39;Toggle&#39;, render: () =&gt; &lt;Frame name=&quot;Toggle&quot; /&gt; };
-export const Segmented: Story = { name: &#39;Segmented&#39;, render: () =&gt; &lt;Frame name=&quot;Segmented&quot; /&gt; };
-export const Slider: Story = { name: &#39;Slider&#39;, render: () =&gt; &lt;Frame name=&quot;Slider&quot; /&gt; };
-export const ResetButton: Story = { name: &#39;ResetButton&#39;, render: () =&gt; &lt;Frame name=&quot;ResetButton&quot; /&gt; };
-export const FramePicker: Story = { name: &#39;FramePicker&#39;, render: () =&gt; &lt;Frame name=&quot;FramePicker&quot; /&gt; };
 export const ConformControl: Story = { name: &#39;ConformControl&#39;, render: () =&gt; &lt;Frame name=&quot;ConformControl&quot; /&gt; };
 </code></pre></div>
     </div>
@@ -1737,70 +4202,10 @@ export const ConformControl: Story = { name: &#39;ConformControl&#39;, render: (
                 <div class="row">
                   <span class="ex-name">Imports</span>
                 </div>
-                <pre><code>import { Frame } from './Frame';</code></pre>
+                <pre><code>import { Frame } from '../../Frame';</code></pre>
               </div>
           
           
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">IconButton</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const IconButton = () =&gt; &lt;Frame name=&quot;IconButton&quot; /&gt;;</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">Toggle</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const Toggle = () =&gt; &lt;Frame name=&quot;Toggle&quot; /&gt;;</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">Segmented</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const Segmented = () =&gt; &lt;Frame name=&quot;Segmented&quot; /&gt;;</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">Slider</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const Slider = () =&gt; &lt;Frame name=&quot;Slider&quot; /&gt;;</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">ResetButton</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const ResetButton = () =&gt; &lt;Frame name=&quot;ResetButton&quot; /&gt;;</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">FramePicker</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const FramePicker = () =&gt; &lt;Frame name=&quot;FramePicker&quot; /&gt;;</code></pre>
-              
-            </div>
             <div class="note ok">
               <div class="row">
                 <span class="ex-name">ConformControl</span>
@@ -1826,6 +4231,103 @@ export const ConformControl: Story = { name: &#39;ConformControl&#39;, render: (
   
   no-doc-error"
   role="listitem"
+  aria-label="ErrorBoundary">
+  <div class="head">
+    <div class="title">
+      <h2><span class="status-dot dot-err"></span> ErrorBoundary</h2>
+      <div class="badges">
+        <label for="c-error-1-components-feedback-errorboundary-err" class="badge err as-toggle">API error</label>
+        <label for="c-error-1-components-feedback-errorboundary-info" class="badge info as-toggle">1 info</label>
+        <label for="c-error-1-components-feedback-errorboundary-stories" class="badge ok as-toggle">1 story</label>
+        
+        
+      </div>
+    </div>
+    <div class="meta" title="./design-system/stories/components/feedback/ErrorBoundary.stories.tsx">components-feedback-errorboundary · ./design-system/stories/components/feedback/ErrorBoundary.stories.tsx</div>
+    
+    
+    
+  </div>
+
+  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
+  <input id="c-error-1-components-feedback-errorboundary-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-error-1-components-feedback-errorboundary-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-error-1-components-feedback-errorboundary-stories" class="tg tg-stories" type="checkbox" hidden />
+  
+  
+  
+
+  <div class="panels">
+    
+        <div class="panel panel-err">
+          
+    <div class="note err">
+      <div class="note-title">API error</div>
+      <div class="note-body"><pre><code>We could not detect the component from your story file. Specify meta.component.
+design-system/stories/components/feedback/ErrorBoundary.stories.tsx: (5:0)
+&gt; 5 | const meta = { title: &#39;Components/Feedback/ErrorBoundary&#39; } satisfies Meta;
+    | ^
+
+./design-system/stories/components/feedback/ErrorBoundary.stories.tsx:
+// Figma: 04 · Components › Feedback · ErrorBoundary.
+import type { Meta, StoryObj } from &#39;@storybook/react-vite&#39;;
+import { Frame } from &#39;../../Frame&#39;;
+
+const meta = { title: &#39;Components/Feedback/ErrorBoundary&#39; } satisfies Meta;
+export default meta;
+type Story = StoryObj&lt;typeof meta&gt;;
+
+export const Failed: Story = { name: &#39;State=error&#39;, render: () =&gt; &lt;Frame name=&quot;ErrorBoundary&quot; /&gt; };
+</code></pre></div>
+    </div>
+        </div>
+    
+        <div class="panel panel-info">
+          
+    <div class="note info">
+      <div class="note-title">Info</div>
+      <div class="note-body">No description found. Write a jsdoc comment such as /** Component description */.</div>
+    </div>
+        </div>
+    
+    
+        <div class="panel panel-stories">
+          
+          
+          
+          <div class="note ok">
+                <div class="row">
+                  <span class="ex-name">Imports</span>
+                </div>
+                <pre><code>import { Frame } from '../../Frame';</code></pre>
+              </div>
+          
+          
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">State=error</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Failed = () =&gt; &lt;Frame name=&quot;ErrorBoundary&quot; /&gt;;</code></pre>
+              
+            </div>
+        </div>
+    
+    
+  </div>
+</article>
+<article
+  
+  class="card 
+  has-error
+  has-info
+  no-story-error
+  no-story-warning
+  
+  no-doc-error"
+  role="listitem"
   aria-label="Foundations">
   <div class="head">
     <div class="title">
@@ -1833,7 +4335,7 @@ export const ConformControl: Story = { name: &#39;ConformControl&#39;, render: (
       <div class="badges">
         <label for="c-error-2-foundations-err" class="badge err as-toggle">API error</label>
         <label for="c-error-2-foundations-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-error-2-foundations-stories" class="badge ok as-toggle">5 stories</label>
+        <label for="c-error-2-foundations-stories" class="badge ok as-toggle">6 stories</label>
         
         
       </div>
@@ -1864,7 +4366,7 @@ design-system/stories/Foundations.stories.tsx: (33:0)
      | ^
 
 ./design-system/stories/Foundations.stories.tsx:
-// Foundations, read straight from design-system/tokens.json: the file the app&#39;s CSS and palette are generated from.
+// Foundations, in the order of Figma&#39;s &quot;02 · Foundations &amp; tokens&quot; page, read straight from design-system/tokens.json: the file the app&#39;s CSS and palette are generated from.
 import type { Meta, StoryObj } from &#39;@storybook/react-vite&#39;;
 import type { ReactNode } from &#39;react&#39;;
 import tokens from &#39;../tokens.json&#39;;
@@ -1954,10 +4456,9 @@ export const Type: Story = {
   ),
 };
 
-export const ShapeAndDepth: Story = {
-  name: &#39;Radius and elevation&#39;,
+export const Radius: Story = {
   render: () =&gt; (
-    &lt;Sheet title=&quot;Radius and elevation&quot; note=&quot;Corner radii from chips to sheets, and the shadows and glows that lift a surface.&quot;&gt;
+    &lt;Sheet title=&quot;Radius&quot; note=&quot;Corner radii from chips to sheets.&quot;&gt;
       &lt;div className=&quot;flex flex-wrap gap-4&quot;&gt;
         {rows(tokens.radius).map(([k, v]) =&gt; (
           &lt;div key={k} className=&quot;flex flex-col items-center gap-1&quot;&gt;
@@ -1966,6 +4467,13 @@ export const ShapeAndDepth: Story = {
           &lt;/div&gt;
         ))}
       &lt;/div&gt;
+    &lt;/Sheet&gt;
+  ),
+};
+
+export const Elevation: Story = {
+  render: () =&gt; (
+    &lt;Sheet title=&quot;Elevation&quot; note=&quot;The shadows and glows that lift a surface.&quot;&gt;
       &lt;div className=&quot;flex flex-wrap gap-6 rounded-xl bg-surface p-6&quot;&gt;
         {rows(tokens.elevation).map(([k, v]) =&gt; (
           &lt;div key={k} className=&quot;flex flex-col items-center gap-2&quot;&gt;
@@ -2098,13 +4606,13 @@ export const Motion: Story = {
             </div>
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Radius and elevation</span>
+                <span class="ex-name">Radius</span>
                 <span class="badge ok">story ok</span>
               </div>
               
               
-              <pre><code>const ShapeAndDepth = () =&gt; (
-  &lt;Sheet title=&quot;Radius and elevation&quot; note=&quot;Corner radii from chips to sheets, and the shadows and glows that lift a surface.&quot;&gt;
+              <pre><code>const Radius = () =&gt; (
+  &lt;Sheet title=&quot;Radius&quot; note=&quot;Corner radii from chips to sheets.&quot;&gt;
     &lt;div className=&quot;flex flex-wrap gap-4&quot;&gt;
       {rows(tokens.radius).map(([k, v]) =&gt; (
         &lt;div key={k} className=&quot;flex flex-col items-center gap-1&quot;&gt;
@@ -2113,6 +4621,19 @@ export const Motion: Story = {
         &lt;/div&gt;
       ))}
     &lt;/div&gt;
+  &lt;/Sheet&gt;
+);</code></pre>
+              
+            </div>
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Elevation</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Elevation = () =&gt; (
+  &lt;Sheet title=&quot;Elevation&quot; note=&quot;The shadows and glows that lift a surface.&quot;&gt;
     &lt;div className=&quot;flex flex-wrap gap-6 rounded-xl bg-surface p-6&quot;&gt;
       {rows(tokens.elevation).map(([k, v]) =&gt; (
         &lt;div key={k} className=&quot;flex flex-col items-center gap-2&quot;&gt;
@@ -2169,28 +4690,28 @@ export const Motion: Story = {
   
   no-doc-error"
   role="listitem"
-  aria-label="Library">
+  aria-label="Governanceandreleases">
   <div class="head">
     <div class="title">
-      <h2><span class="status-dot dot-err"></span> Library</h2>
+      <h2><span class="status-dot dot-err"></span> Governanceandreleases</h2>
       <div class="badges">
-        <label for="c-error-3-components-library-err" class="badge err as-toggle">API error</label>
-        <label for="c-error-3-components-library-info" class="badge info as-toggle">1 info</label>
-        <label for="c-error-3-components-library-stories" class="badge ok as-toggle">5 stories</label>
+        <label for="c-error-3-governance-governance-and-releases-err" class="badge err as-toggle">API error</label>
+        <label for="c-error-3-governance-governance-and-releases-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-error-3-governance-governance-and-releases-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
     </div>
-    <div class="meta" title="./design-system/stories/Library.stories.tsx">components-library · ./design-system/stories/Library.stories.tsx</div>
+    <div class="meta" title="./design-system/stories/Governance.stories.tsx">governance-governance-and-releases · ./design-system/stories/Governance.stories.tsx</div>
     
     
     
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-error-3-components-library-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-error-3-components-library-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-error-3-components-library-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-error-3-governance-governance-and-releases-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-error-3-governance-governance-and-releases-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-error-3-governance-governance-and-releases-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -2202,24 +4723,77 @@ export const Motion: Story = {
     <div class="note err">
       <div class="note-title">API error</div>
       <div class="note-body"><pre><code>We could not detect the component from your story file. Specify meta.component.
-design-system/stories/Library.stories.tsx: (5:0)
-&gt; 5 | const meta = { title: &#39;Components/Library&#39; } satisfies Meta;
+design-system/stories/Governance.stories.tsx: (4:0)
+&gt; 4 | const meta = { title: &#39;Governance/Governance and releases&#39;, parameters: { layout: &#39;padded&#39; } } satisfies Meta;
     | ^
 
-./design-system/stories/Library.stories.tsx:
-// One story per component, using the sample props in ../shots/samples.tsx.
+./design-system/stories/Governance.stories.tsx:
+// Mirrors Figma&#39;s &quot;08 · Governance &amp; releases&quot; page.
 import type { Meta, StoryObj } from &#39;@storybook/react-vite&#39;;
-import { Frame } from &#39;./Frame&#39;;
 
-const meta = { title: &#39;Components/Library&#39; } satisfies Meta;
+const meta = { title: &#39;Governance/Governance and releases&#39;, parameters: { layout: &#39;padded&#39; } } satisfies Meta;
 export default meta;
 type Story = StoryObj&lt;typeof meta&gt;;
 
-export const ThumbCard: Story = { name: &#39;ThumbCard&#39;, render: () =&gt; &lt;Frame name=&quot;ThumbCard&quot; /&gt; };
-export const ShowSwitch: Story = { name: &#39;ShowSwitch&#39;, render: () =&gt; &lt;Frame name=&quot;ShowSwitch&quot; /&gt; };
-export const TagBar: Story = { name: &#39;TagBar&#39;, render: () =&gt; &lt;Frame name=&quot;TagBar&quot; /&gt; };
-export const TagFilterButton: Story = { name: &#39;TagFilterButton&#39;, render: () =&gt; &lt;Frame name=&quot;TagFilterButton&quot; /&gt; };
-export const TagMarks: Story = { name: &#39;TagMarks&#39;, render: () =&gt; &lt;Frame name=&quot;TagMarks&quot; /&gt; };
+const flow = [
+  &#39;Edit design-system/tokens.json (a token) or design-system/components.json (a component contract).&#39;,
+  &#39;Run npm run ds:tokens to regenerate the theme block in src/index.css.&#39;,
+  &#39;Run npm run ds:check (the lint and the contract check) until it is clean.&#39;,
+  &#39;Mirror the change in Figma: update the Color, Data, Radius, Type or Motion variable, or the component. Descriptions are copied from tokens.json.&#39;,
+  &#39;Bump the version on the cover (SPUD DS 1.0 · commit) and note added / changed / deprecated / migration in the PR.&#39;,
+];
+const lint = [
+  &#39;No hex or rgb() literals in src (colour comes from a token).&#39;,
+  &#39;No arbitrary colour classes, text-[Npx], rounded-[..] or shadow-[..].&#39;,
+  &#39;No Tailwind default palette classes (for example bg-gray-500); only theme tokens.&#39;,
+  &#39;Every contract in components.json matches a file and its exports; a stale allowlist entry fails the check.&#39;,
+];
+const gaps = [
+  &#39;Slider: label row is 16.25px in Figma against 19.5px from the text-style line height; thumb uses shadow/e1 where code is 0 1px 3px scrim-3.&#39;,
+  &#39;Toggle: code has no distinct disabled style, so none is drawn.&#39;,
+  &#39;Segmented: the select fallback and tooltips are not drawn.&#39;,
+  &#39;Panel: the divider and size readout are not drawn; the collapsed label uses muted where code uses text at 75%.&#39;,
+  &#39;Section: the reset glow is not drawn.&#39;,
+  &#39;TagFilterButton: the popover is not drawn. TagBar: the off state is not drawn. The Videos glyph uses the image icon.&#39;,
+  &#39;ResetButton: the spin animation and the toast are not drawn.&#39;,
+  &#39;Stars (in IconButton.tsx) is not a contract and is not drawn. ThumbGrid is not drawn.&#39;,
+  &#39;Type: body styles use 150% line height; the tokens proposedLineHeight is not emitted by the code.&#39;,
+  &#39;IconButton: components.json says 32px; the rendered size is 26px (13px root), so 26 is drawn and the contract text is stale.&#39;,
+  &#39;Effect styles: shadow colours are raw values inside the style (the style is the token). SpudMark is drawn at 24, code default is 14.&#39;,
+  &#39;PresetPicker: the selected check is a square placeholder, not the real glyph.&#39;,
+  &#39;Code Connect: see the repo map design-system/figma-map.json (the plan limits Code Connect to one library).&#39;,
+];
+const candidates = [&#39;Badge&#39;, &#39;Toast&#39;, &#39;Banner&#39;, &#39;Modal&#39;, &#39;TextField&#39;, &#39;Tooltip&#39;];
+
+const H = ({ children }: { children: string }) =&gt; &lt;h3 className=&quot;m-0 mt-4 text-title-sm font-semibold text-text&quot;&gt;{children}&lt;/h3&gt;;
+const List = ({ items, ordered }: { items: string[]; ordered?: boolean }) =&gt; {
+  const Tag = ordered ? &#39;ol&#39; : &#39;ul&#39;;
+  return &lt;Tag className=&quot;m-0 flex flex-col gap-1.5 pl-5 text-body text-muted&quot;&gt;{items.map((t) =&gt; &lt;li key={t}&gt;{t}&lt;/li&gt;)}&lt;/Tag&gt;;
+};
+
+export const Governance: Story = {
+  name: &#39;Governance and releases&#39;,
+  render: () =&gt; (
+    &lt;section className=&quot;flex w-full max-w-[760px] flex-col gap-2&quot;&gt;
+      &lt;h2 className=&quot;m-0 text-title font-semibold text-text&quot;&gt;Governance and releases&lt;/h2&gt;
+      &lt;p className=&quot;m-0 text-body text-muted&quot;&gt;
+        Code leads, Figma mirrors. design-system/tokens.json is the single source; the Figma file and this Storybook are mirrors and never the origin of a value.
+      &lt;/p&gt;
+      &lt;H&gt;How a change flows&lt;/H&gt;
+      &lt;List ordered items={flow} /&gt;
+      &lt;p className=&quot;m-0 text-body text-muted&quot;&gt;
+        A rename is breaking: keep the old name for one release and add a migration note. A missing token is added to tokens.json first, never invented in a screen or in a component.
+      &lt;/p&gt;
+      &lt;H&gt;What the lint enforces&lt;/H&gt;
+      &lt;List items={lint} /&gt;
+      &lt;H&gt;Gaps: not drawn faithfully in Figma&lt;/H&gt;
+      &lt;List items={gaps} /&gt;
+      &lt;H&gt;Inline patterns: library candidates (listed, not drawn)&lt;/H&gt;
+      &lt;List items={candidates} /&gt;
+      &lt;p className=&quot;m-0 text-body text-muted&quot;&gt;Each is repeated inline in screens. Promote one by adding a contract to components.json first, then draw it in Figma.&lt;/p&gt;
+    &lt;/section&gt;
+  ),
+};
 </code></pre></div>
     </div>
         </div>
@@ -2230,6 +4804,10 @@ export const TagMarks: Story = { name: &#39;TagMarks&#39;, render: () =&gt; &lt;
       <div class="note-title">Info</div>
       <div class="note-body">No description found. Write a jsdoc comment such as /** Component description */.</div>
     </div>
+    <div class="note info">
+      <div class="note-title">Info</div>
+      <div class="note-body">Specify an @import jsdoc tag on your component or your stories meta such as @import import { Governanceandreleases } from &#39;my-design-system&#39;;</div>
+    </div>
         </div>
     
     
@@ -2237,62 +4815,36 @@ export const TagMarks: Story = { name: &#39;TagMarks&#39;, render: () =&gt; &lt;
           
           
           
-          <div class="note ok">
-                <div class="row">
-                  <span class="ex-name">Imports</span>
-                </div>
-                <pre><code>import { Frame } from './Frame';</code></pre>
-              </div>
+          
           
           
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">ThumbCard</span>
+                <span class="ex-name">Governance and releases</span>
                 <span class="badge ok">story ok</span>
               </div>
               
               
-              <pre><code>const ThumbCard = () =&gt; &lt;Frame name=&quot;ThumbCard&quot; /&gt;;</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">ShowSwitch</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const ShowSwitch = () =&gt; &lt;Frame name=&quot;ShowSwitch&quot; /&gt;;</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">TagBar</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const TagBar = () =&gt; &lt;Frame name=&quot;TagBar&quot; /&gt;;</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">TagFilterButton</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const TagFilterButton = () =&gt; &lt;Frame name=&quot;TagFilterButton&quot; /&gt;;</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">TagMarks</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const TagMarks = () =&gt; &lt;Frame name=&quot;TagMarks&quot; /&gt;;</code></pre>
+              <pre><code>const Governance = () =&gt; (
+  &lt;section className=&quot;flex w-full max-w-[760px] flex-col gap-2&quot;&gt;
+    &lt;h2 className=&quot;m-0 text-title font-semibold text-text&quot;&gt;Governance and releases&lt;/h2&gt;
+    &lt;p className=&quot;m-0 text-body text-muted&quot;&gt;
+      Code leads, Figma mirrors. design-system/tokens.json is the single source; the Figma file and this Storybook are mirrors and never the origin of a value.
+    &lt;/p&gt;
+    &lt;H&gt;How a change flows&lt;/H&gt;
+    &lt;List ordered items={flow} /&gt;
+    &lt;p className=&quot;m-0 text-body text-muted&quot;&gt;
+      A rename is breaking: keep the old name for one release and add a migration note. A missing token is added to tokens.json first, never invented in a screen or in a component.
+    &lt;/p&gt;
+    &lt;H&gt;What the lint enforces&lt;/H&gt;
+    &lt;List items={lint} /&gt;
+    &lt;H&gt;Gaps: not drawn faithfully in Figma&lt;/H&gt;
+    &lt;List items={gaps} /&gt;
+    &lt;H&gt;Inline patterns: library candidates (listed, not drawn)&lt;/H&gt;
+    &lt;List items={candidates} /&gt;
+    &lt;p className=&quot;m-0 text-body text-muted&quot;&gt;Each is repeated inline in screens. Promote one by adding a contract to components.json first, then draw it in Figma.&lt;/p&gt;
+  &lt;/section&gt;
+);</code></pre>
               
             </div>
         </div>
@@ -2310,28 +4862,28 @@ export const TagMarks: Story = { name: &#39;TagMarks&#39;, render: () =&gt; &lt;
   
   no-doc-error"
   role="listitem"
-  aria-label="Navigation">
+  aria-label="Icons">
   <div class="head">
     <div class="title">
-      <h2><span class="status-dot dot-err"></span> Navigation</h2>
+      <h2><span class="status-dot dot-err"></span> Icons</h2>
       <div class="badges">
-        <label for="c-error-4-components-navigation-err" class="badge err as-toggle">API error</label>
-        <label for="c-error-4-components-navigation-info" class="badge info as-toggle">1 info</label>
-        <label for="c-error-4-components-navigation-stories" class="badge ok as-toggle">5 stories</label>
+        <label for="c-error-4-components-icons-err" class="badge err as-toggle">API error</label>
+        <label for="c-error-4-components-icons-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-error-4-components-icons-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
     </div>
-    <div class="meta" title="./design-system/stories/Navigation.stories.tsx">components-navigation · ./design-system/stories/Navigation.stories.tsx</div>
+    <div class="meta" title="./design-system/stories/Icons.stories.tsx">components-icons · ./design-system/stories/Icons.stories.tsx</div>
     
     
     
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-error-4-components-navigation-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-error-4-components-navigation-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-error-4-components-navigation-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-error-4-components-icons-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-error-4-components-icons-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-error-4-components-icons-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -2343,30 +4895,191 @@ export const TagMarks: Story = { name: &#39;TagMarks&#39;, render: () =&gt; &lt;
     <div class="note err">
       <div class="note-title">API error</div>
       <div class="note-body"><pre><code>We could not detect the component from your story file. Specify meta.component.
-design-system/stories/Navigation.stories.tsx: (6:0)
-&gt; 6 | const meta = { title: &#39;Components/Navigation&#39; } satisfies Meta;
+design-system/stories/Icons.stories.tsx: (9:0)
+&gt; 9 | const meta = { title: &#39;Components/Icons&#39;, parameters: { layout: &#39;padded&#39; } } satisfies Meta;
     | ^
 
-./design-system/stories/Navigation.stories.tsx:
-// One story per component, using the sample props in ../shots/samples.tsx.
+./design-system/stories/Icons.stories.tsx:
+// Mirrors the Icons section of Figma&#39;s &quot;04 · Components&quot; page: the lucide icons the components use,
+// under their Figma names (Icon/&lt;name&gt;).
 import type { Meta, StoryObj } from &#39;@storybook/react-vite&#39;;
-import { PresetPicker as PresetPickerView } from &#39;../../src/components/ui/PresetPicker&#39;;
-import { Frame } from &#39;./Frame&#39;;
+import {
+  ArrowRight, Ban, Check, ChevronDown, ChevronLeft, ChevronRight, Diamond, Eye, Flag, Funnel, Image,
+  type LucideIcon, Maximize, RotateCcw, SlidersHorizontal, Star, TriangleAlert, X,
+} from &#39;lucide-react&#39;;
 
-const meta = { title: &#39;Components/Navigation&#39; } satisfies Meta;
+const meta = { title: &#39;Components/Icons&#39;, parameters: { layout: &#39;padded&#39; } } satisfies Meta;
 export default meta;
 type Story = StoryObj&lt;typeof meta&gt;;
-const bare = { layout: &#39;fullscreen&#39;, bare: true };
 
-export const Rail: Story = { name: &#39;Rail&#39;, render: () =&gt; &lt;Frame name=&quot;Rail&quot; /&gt; };
-export const Section: Story = { name: &#39;Section&#39;, render: () =&gt; &lt;Frame name=&quot;Section&quot; /&gt; };
-export const Panel: Story = { name: &#39;Panel&#39;, render: () =&gt; &lt;Frame name=&quot;Panel&quot; /&gt; };
-export const ContextMenu: Story = { name: &#39;ContextMenu&#39;, parameters: bare, render: () =&gt; &lt;Frame name=&quot;ContextMenu&quot; /&gt; };
-// The picker is placed from the window&#39;s bottom edge; this puts it inside the 280px frame.
-export const PresetPicker: Story = {
-  name: &#39;PresetPicker&#39;,
-  parameters: bare,
-  render: () =&gt; &lt;Frame name=&quot;PresetPicker&quot; shot={() =&gt; &lt;PresetPickerView x={150} bottom={window.innerHeight - 264} paths={[]} onClose={() =&gt; {}} /&gt;} /&gt;,
+const icons: [string, LucideIcon][] = [
+  [&#39;rotate-ccw&#39;, RotateCcw], [&#39;chevron-down&#39;, ChevronDown], [&#39;chevron-left&#39;, ChevronLeft], [&#39;chevron-right&#39;, ChevronRight],
+  [&#39;eye&#39;, Eye], [&#39;star&#39;, Star], [&#39;flag&#39;, Flag], [&#39;ban&#39;, Ban], [&#39;funnel&#39;, Funnel], [&#39;check&#39;, Check], [&#39;diamond&#39;, Diamond],
+  [&#39;sliders&#39;, SlidersHorizontal], [&#39;image&#39;, Image], [&#39;arrow-right&#39;, ArrowRight], [&#39;x&#39;, X], [&#39;maximize&#39;, Maximize],
+  [&#39;triangle-alert&#39;, TriangleAlert],
+];
+
+export const Icons: Story = {
+  name: &#39;Icons&#39;,
+  render: () =&gt; (
+    &lt;section className=&quot;flex w-full max-w-[760px] flex-col gap-4&quot;&gt;
+      &lt;header className=&quot;flex flex-col gap-1&quot;&gt;
+        &lt;h2 className=&quot;m-0 text-title font-semibold text-text&quot;&gt;Icons&lt;/h2&gt;
+        &lt;p className=&quot;m-0 text-body text-muted&quot;&gt;lucide-react, 24px here. Components set their own size (11 to 17px).&lt;/p&gt;
+      &lt;/header&gt;
+      &lt;div className=&quot;grid grid-cols-6 gap-3&quot;&gt;
+        {icons.map(([name, I]) =&gt; (
+          &lt;div key={name} className=&quot;flex flex-col items-center gap-2 rounded-lg bg-surface py-4 ring-1 ring-hairline-1&quot;&gt;
+            &lt;I size={24} className=&quot;text-text&quot; /&gt;
+            &lt;span className=&quot;font-mono text-caption text-faint&quot;&gt;Icon/{name}&lt;/span&gt;
+          &lt;/div&gt;
+        ))}
+      &lt;/div&gt;
+    &lt;/section&gt;
+  ),
+};
+</code></pre></div>
+    </div>
+        </div>
+    
+        <div class="panel panel-info">
+          
+    <div class="note info">
+      <div class="note-title">Info</div>
+      <div class="note-body">No description found. Write a jsdoc comment such as /** Component description */.</div>
+    </div>
+    <div class="note info">
+      <div class="note-title">Info</div>
+      <div class="note-body">Specify an @import jsdoc tag on your component or your stories meta such as @import import { Icons } from &#39;my-design-system&#39;;</div>
+    </div>
+        </div>
+    
+    
+        <div class="panel panel-stories">
+          
+          
+          
+          
+          
+          
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Icons</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Icons = () =&gt; (
+  &lt;section className=&quot;flex w-full max-w-[760px] flex-col gap-4&quot;&gt;
+    &lt;header className=&quot;flex flex-col gap-1&quot;&gt;
+      &lt;h2 className=&quot;m-0 text-title font-semibold text-text&quot;&gt;Icons&lt;/h2&gt;
+      &lt;p className=&quot;m-0 text-body text-muted&quot;&gt;lucide-react, 24px here. Components set their own size (11 to 17px).&lt;/p&gt;
+    &lt;/header&gt;
+    &lt;div className=&quot;grid grid-cols-6 gap-3&quot;&gt;
+      {icons.map(([name, I]) =&gt; (
+        &lt;div key={name} className=&quot;flex flex-col items-center gap-2 rounded-lg bg-surface py-4 ring-1 ring-hairline-1&quot;&gt;
+          &lt;I size={24} className=&quot;text-text&quot; /&gt;
+          &lt;span className=&quot;font-mono text-caption text-faint&quot;&gt;Icon/{name}&lt;/span&gt;
+        &lt;/div&gt;
+      ))}
+    &lt;/div&gt;
+  &lt;/section&gt;
+);</code></pre>
+              
+            </div>
+        </div>
+    
+    
+  </div>
+</article>
+<article
+  
+  class="card 
+  has-error
+  has-info
+  no-story-error
+  no-story-warning
+  
+  no-doc-error"
+  role="listitem"
+  aria-label="Starthere">
+  <div class="head">
+    <div class="title">
+      <h2><span class="status-dot dot-err"></span> Starthere</h2>
+      <div class="badges">
+        <label for="c-error-5-start-here-err" class="badge err as-toggle">API error</label>
+        <label for="c-error-5-start-here-info" class="badge info as-toggle">1 info</label>
+        <label for="c-error-5-start-here-stories" class="badge ok as-toggle">1 story</label>
+        
+        
+      </div>
+    </div>
+    <div class="meta" title="./design-system/stories/StartHere.stories.tsx">start-here · ./design-system/stories/StartHere.stories.tsx</div>
+    
+    
+    
+  </div>
+
+  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
+  <input id="c-error-5-start-here-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-error-5-start-here-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-error-5-start-here-stories" class="tg tg-stories" type="checkbox" hidden />
+  
+  
+  
+
+  <div class="panels">
+    
+        <div class="panel panel-err">
+          
+    <div class="note err">
+      <div class="note-title">API error</div>
+      <div class="note-body"><pre><code>We could not detect the component from your story file. Specify meta.component.
+design-system/stories/StartHere.stories.tsx: (5:0)
+&gt; 5 | const meta = { title: &#39;Start here&#39;, parameters: { layout: &#39;padded&#39; } } satisfies Meta;
+    | ^
+
+./design-system/stories/StartHere.stories.tsx:
+// Mirrors the Figma file&#39;s cover (page &quot;00 · Start here&quot;).
+import type { Meta, StoryObj } from &#39;@storybook/react-vite&#39;;
+import { SpudMark } from &#39;../../src/components/ui/SpudMark&#39;;
+
+const meta = { title: &#39;Start here&#39;, parameters: { layout: &#39;padded&#39; } } satisfies Meta;
+export default meta;
+type Story = StoryObj&lt;typeof meta&gt;;
+
+const pages: [string, string][] = [
+  [&#39;Foundations&#39;, &#39;Colour, data colours, type, radius, elevation and motion, read from design-system/tokens.json.&#39;],
+  [&#39;Components&#39;, &#39;Icons, then one story per Figma variant, named as in Figma (State=hover, Options=3, Active=2…), grouped Control, Navigation, Layout, Card, Overlay, Feedback, Brand.&#39;],
+  [&#39;Governance&#39;, &#39;How a change flows, what the lint enforces, and what Figma does not draw faithfully.&#39;],
+];
+
+export const StartHere: Story = {
+  name: &#39;Start here&#39;,
+  render: () =&gt; (
+    &lt;section className=&quot;flex w-full max-w-[760px] flex-col gap-6&quot;&gt;
+      &lt;div className=&quot;flex flex-col gap-3 rounded-xl bg-surface p-8 ring-1 ring-hairline-1&quot;&gt;
+        &lt;SpudMark size={28} glow /&gt;
+        &lt;h1 className=&quot;m-0 text-title font-semibold text-text&quot;&gt;SPUD · design system&lt;/h1&gt;
+        &lt;span className=&quot;font-mono text-caption text-faint&quot;&gt;SPUD DS 1.0 · 7ee7e35&lt;/span&gt;
+        &lt;p className=&quot;m-0 text-body text-muted&quot;&gt;
+          The look of SPUD, the studio&#39;s photo and video grading app, as variables, styles and components, mirrored from code.
+        &lt;/p&gt;
+        &lt;span className=&quot;font-mono text-caption text-faint&quot;&gt;Source: design-system/tokens.json (code leads)&lt;/span&gt;
+      &lt;/div&gt;
+      &lt;p className=&quot;m-0 text-body text-muted&quot;&gt;
+        This Storybook follows the Figma file page by page. Every story renders the real component from src/components/ui; hover and pressed states are forced so they show without a pointer.
+      &lt;/p&gt;
+      &lt;dl className=&quot;m-0 flex flex-col gap-3&quot;&gt;
+        {pages.map(([t, d]) =&gt; (
+          &lt;div key={t} className=&quot;flex flex-col gap-0.5&quot;&gt;
+            &lt;dt className=&quot;text-title-sm font-semibold text-text&quot;&gt;{t}&lt;/dt&gt;
+            &lt;dd className=&quot;m-0 text-body text-muted&quot;&gt;{d}&lt;/dd&gt;
+          &lt;/div&gt;
+        ))}
+      &lt;/dl&gt;
+    &lt;/section&gt;
+  ),
 };
 </code></pre></div>
     </div>
@@ -2389,59 +5102,41 @@ export const PresetPicker: Story = {
                 <div class="row">
                   <span class="ex-name">Imports</span>
                 </div>
-                <pre><code>import { Frame } from './Frame';
-import { PresetPicker as PresetPickerView } from '../../src/components/ui/PresetPicker';</code></pre>
+                <pre><code>import { SpudMark } from '../../src/components/ui/SpudMark';</code></pre>
               </div>
           
           
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Rail</span>
+                <span class="ex-name">Start here</span>
                 <span class="badge ok">story ok</span>
               </div>
               
               
-              <pre><code>const Rail = () =&gt; &lt;Frame name=&quot;Rail&quot; /&gt;;</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">Section</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const Section = () =&gt; &lt;Frame name=&quot;Section&quot; /&gt;;</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">Panel</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const Panel = () =&gt; &lt;Frame name=&quot;Panel&quot; /&gt;;</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">ContextMenu</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const ContextMenu = () =&gt; &lt;Frame name=&quot;ContextMenu&quot; /&gt;;</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">PresetPicker</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const PresetPicker = () =&gt; &lt;Frame name=&quot;PresetPicker&quot; shot={() =&gt; &lt;PresetPickerView x={150} bottom={window.innerHeight - 264} paths={[]} onClose={() =&gt; {}} /&gt;} /&gt;;</code></pre>
+              <pre><code>const StartHere = () =&gt; (
+  &lt;section className=&quot;flex w-full max-w-[760px] flex-col gap-6&quot;&gt;
+    &lt;div className=&quot;flex flex-col gap-3 rounded-xl bg-surface p-8 ring-1 ring-hairline-1&quot;&gt;
+      &lt;SpudMark size={28} glow /&gt;
+      &lt;h1 className=&quot;m-0 text-title font-semibold text-text&quot;&gt;SPUD · design system&lt;/h1&gt;
+      &lt;span className=&quot;font-mono text-caption text-faint&quot;&gt;SPUD DS 1.0 · 7ee7e35&lt;/span&gt;
+      &lt;p className=&quot;m-0 text-body text-muted&quot;&gt;
+        The look of SPUD, the studio&#39;s photo and video grading app, as variables, styles and components, mirrored from code.
+      &lt;/p&gt;
+      &lt;span className=&quot;font-mono text-caption text-faint&quot;&gt;Source: design-system/tokens.json (code leads)&lt;/span&gt;
+    &lt;/div&gt;
+    &lt;p className=&quot;m-0 text-body text-muted&quot;&gt;
+      This Storybook follows the Figma file page by page. Every story renders the real component from src/components/ui; hover and pressed states are forced so they show without a pointer.
+    &lt;/p&gt;
+    &lt;dl className=&quot;m-0 flex flex-col gap-3&quot;&gt;
+      {pages.map(([t, d]) =&gt; (
+        &lt;div key={t} className=&quot;flex flex-col gap-0.5&quot;&gt;
+          &lt;dt className=&quot;text-title-sm font-semibold text-text&quot;&gt;{t}&lt;/dt&gt;
+          &lt;dd className=&quot;m-0 text-body text-muted&quot;&gt;{d}&lt;/dd&gt;
+        &lt;/div&gt;
+      ))}
+    &lt;/dl&gt;
+  &lt;/section&gt;
+);</code></pre>
               
             </div>
         </div>

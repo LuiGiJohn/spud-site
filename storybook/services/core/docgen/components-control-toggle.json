@@ -1,0 +1,105 @@
+{
+  "components": {
+    "components-control-toggle": {
+      "id": "components-control-toggle",
+      "path": "./design-system/stories/components/control/Toggle.stories.tsx",
+      "name": "Toggle",
+      "description": "An on / off switch; the knob slides across.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Toggle",
+        "exportName": "Toggle",
+        "filePath": "src/components/ui/Toggle.tsx",
+        "props": {
+          "checked": {
+            "name": "checked",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/Toggle.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/Toggle.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": true,
+            "type": {
+              "name": "(v: boolean) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/Toggle.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "checked": {
+          "name": "checked",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(v: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(v: boolean) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}
