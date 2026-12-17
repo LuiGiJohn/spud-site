@@ -1,0 +1,392 @@
+{
+  "components": {
+    "components-card-thumbcard": {
+      "id": "components-card-thumbcard",
+      "path": "./design-system/stories/components/card/ThumbCard.stories.tsx",
+      "name": "ThumbCard",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ThumbCard",
+        "exportName": "ThumbCard",
+        "filePath": "src/components/ui/ThumbCard.tsx",
+        "props": {
+          "thumb": {
+            "name": "thumb",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The preview tile's content (an image, a styled sample, an icon).",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/ThumbCard.tsx"
+              }
+            ]
+          },
+          "name": {
+            "name": "name",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/ThumbCard.tsx"
+              }
+            ]
+          },
+          "detail": {
+            "name": "detail",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "A second, quieter line under the name.",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/ThumbCard.tsx"
+              }
+            ]
+          },
+          "selected": {
+            "name": "selected",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/ThumbCard.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/ThumbCard.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/ThumbCard.tsx"
+              }
+            ]
+          },
+          "onClick": {
+            "name": "onClick",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/ThumbCard.tsx"
+              }
+            ]
+          },
+          "onDoubleClick": {
+            "name": "onDoubleClick",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/ThumbCard.tsx"
+              }
+            ]
+          },
+          "onPointerDown": {
+            "name": "onPointerDown",
+            "required": false,
+            "type": {
+              "name": "(e: PointerEvent<Element>) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/ThumbCard.tsx"
+              }
+            ]
+          },
+          "onPointerEnter": {
+            "name": "onPointerEnter",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/ThumbCard.tsx"
+              }
+            ]
+          },
+          "onPointerLeave": {
+            "name": "onPointerLeave",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/ThumbCard.tsx"
+              }
+            ]
+          },
+          "grab": {
+            "name": "grab",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Dragged rather than clicked (timeline items).",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/ThumbCard.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Overlays (e.g. an \"added\" flash).",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/ThumbCard.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "thumb": {
+          "name": "thumb",
+          "description": "The preview tile's content (an image, a styled sample, an icon).",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "name": {
+          "name": "name",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "detail": {
+          "name": "detail",
+          "description": "A second, quieter line under the name.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "selected": {
+          "name": "selected",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "onClick": {
+          "name": "onClick",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onDoubleClick": {
+          "name": "onDoubleClick",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onPointerDown": {
+          "name": "onPointerDown",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(e: PointerEvent<Element>) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(e: PointerEvent<Element>) => void"
+            }
+          }
+        },
+        "onPointerEnter": {
+          "name": "onPointerEnter",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onPointerLeave": {
+          "name": "onPointerLeave",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "grab": {
+          "name": "grab",
+          "description": "Dragged rather than clicked (timeline items).",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "Overlays (e.g. an \"added\" flash).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

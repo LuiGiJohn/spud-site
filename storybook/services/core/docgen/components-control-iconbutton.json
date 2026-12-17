@@ -1,0 +1,96 @@
+{
+  "components": {
+    "components-control-iconbutton": {
+      "id": "components-control-iconbutton",
+      "path": "./design-system/stories/components/control/IconButton.stories.tsx",
+      "name": "IconButton",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "IconButton",
+        "exportName": "IconButton",
+        "filePath": "src/components/ui/IconButton.tsx",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DOMAttributes",
+              "fileName": "node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "DOMAttributes",
+                "fileName": "node_modules/@types/react/index.d.ts"
+              },
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/IconButton.tsx"
+              }
+            ]
+          },
+          "active": {
+            "name": "active",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/IconButton.tsx"
+              }
+            ]
+          }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "AriaAttributes",
+              "HTMLAttributes",
+              "ButtonHTMLAttributes"
+            ],
+            "count": 273
+          }
+        ]
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "active": {
+          "name": "active",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

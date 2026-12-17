@@ -1,0 +1,37 @@
+{
+  "components": {
+    "components-layout-panel": {
+      "id": "components-layout-panel",
+      "name": "Panel",
+      "path": "./design-system/stories/components/layout/Panel.stories.tsx",
+      "import": "import { Frame } from '../../Frame';\nimport { Panel } from '../../../../src/components/ui/Panel';",
+      "stories": {
+        "components-layout-panel--default": {
+          "id": "components-layout-panel--default",
+          "name": "State=default",
+          "snippet": "const Default = () => (\n  <Frame name=\"Panel\" shot={() => (\n    <div className=\"flex h-[180px] w-[260px] justify-end\">\n      <Panel id={id} fallback={260} className=\"h-full rounded-xl bg-surface ring-1 ring-hairline-1\"><div /></Panel>\n    </div>\n  )} />\n);",
+          "template": [
+            "const Default = () => (\n  <Frame name=\"Panel\" shot={() => (\n    <div className=\"flex h-[180px] w-[260px] justify-end\">\n      <Panel id={id} fallback={260} className=\"h-full rounded-xl bg-surface ring-1 ring-hairline-1\"><div /></Panel>\n    </div>\n  )} />\n);"
+          ]
+        },
+        "components-layout-panel--maximized": {
+          "id": "components-layout-panel--maximized",
+          "name": "State=maximized",
+          "snippet": "const Maximized = () => (\n  <Frame name=\"Panel\" shot={() => (\n    <div className=\"flex h-[180px] w-[260px] justify-end\">\n      <Panel id={id} fallback={260} className=\"h-full rounded-xl bg-surface ring-1 ring-hairline-1\"><div /></Panel>\n    </div>\n  )} />\n);",
+          "template": [
+            "const Maximized = () => (\n  <Frame name=\"Panel\" shot={() => (\n    <div className=\"flex h-[180px] w-[260px] justify-end\">\n      <Panel id={id} fallback={260} className=\"h-full rounded-xl bg-surface ring-1 ring-hairline-1\"><div /></Panel>\n    </div>\n  )} />\n);"
+          ]
+        },
+        "components-layout-panel--collapsed": {
+          "id": "components-layout-panel--collapsed",
+          "name": "State=collapsed",
+          "snippet": "const Collapsed = () => (\n  <Frame name=\"Panel\" shot={() => (\n    <div className=\"flex h-[180px] w-[260px] justify-end\">\n      <Panel id={id} fallback={260} className=\"h-full rounded-xl bg-surface ring-1 ring-hairline-1\"><div /></Panel>\n    </div>\n  )} />\n);",
+          "template": [
+            "const Collapsed = () => (\n  <Frame name=\"Panel\" shot={() => (\n    <div className=\"flex h-[180px] w-[260px] justify-end\">\n      <Panel id={id} fallback={260} className=\"h-full rounded-xl bg-surface ring-1 ring-hairline-1\"><div /></Panel>\n    </div>\n  )} />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

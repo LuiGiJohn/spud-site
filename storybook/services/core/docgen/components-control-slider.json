@@ -1,0 +1,590 @@
+{
+  "components": {
+    "components-control-slider": {
+      "id": "components-control-slider",
+      "path": "./design-system/stories/components/control/Slider.stories.tsx",
+      "name": "Slider",
+      "description": "Label + value on top, thin track below. Double-click the label to reset; click the value to type.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Slider",
+        "exportName": "Slider",
+        "filePath": "src/components/ui/Slider.tsx",
+        "props": {
+          "label": {
+            "name": "label",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/components/ui/Slider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/components/ui/Slider.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/components/ui/Slider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/components/ui/Slider.tsx"
+              }
+            ]
+          },
+          "min": {
+            "name": "min",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/components/ui/Slider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/components/ui/Slider.tsx"
+              }
+            ]
+          },
+          "max": {
+            "name": "max",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/components/ui/Slider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/components/ui/Slider.tsx"
+              }
+            ]
+          },
+          "step": {
+            "name": "step",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "1"
+            },
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/components/ui/Slider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/components/ui/Slider.tsx"
+              }
+            ]
+          },
+          "defaultValue": {
+            "name": "defaultValue",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/components/ui/Slider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/components/ui/Slider.tsx"
+              }
+            ]
+          },
+          "decimals": {
+            "name": "decimals",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/components/ui/Slider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/components/ui/Slider.tsx"
+              }
+            ]
+          },
+          "suffix": {
+            "name": "suffix",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "''"
+            },
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/components/ui/Slider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/components/ui/Slider.tsx"
+              }
+            ]
+          },
+          "track": {
+            "name": "track",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "CSS background for the track, e.g. a gradient for temperature.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/components/ui/Slider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/components/ui/Slider.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": true,
+            "type": {
+              "name": "(v: number) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/components/ui/Slider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/components/ui/Slider.tsx"
+              }
+            ]
+          },
+          "onCommit": {
+            "name": "onCommit",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/components/ui/Slider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/components/ui/Slider.tsx"
+              }
+            ]
+          },
+          "kf": {
+            "name": "kf",
+            "required": false,
+            "type": {
+              "name": "SliderKeyframe"
+            },
+            "description": "Keyframe controls (timeline clips only).",
+            "defaultValue": null,
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/components/ui/Slider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/components/ui/Slider.tsx"
+              }
+            ]
+          },
+          "extra": {
+            "name": "extra",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "A small control at the end of the label row (e.g. an eyedropper), so the track keeps its full width.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/components/ui/Slider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/components/ui/Slider.tsx"
+              }
+            ]
+          },
+          "hint": {
+            "name": "hint",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "A quiet note after the label (e.g. \"from Effects\": where the value shown comes from).",
+            "defaultValue": null,
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/components/ui/Slider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/components/ui/Slider.tsx"
+              }
+            ]
+          },
+          "hintTitle": {
+            "name": "hintTitle",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/components/ui/Slider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/components/ui/Slider.tsx"
+              }
+            ]
+          },
+          "formatValue": {
+            "name": "formatValue",
+            "required": false,
+            "type": {
+              "name": "(v: number) => string"
+            },
+            "description": "Shows the value in other units (e.g. Kelvin for a relative Temperature); suffix is added after it.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/components/ui/Slider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/components/ui/Slider.tsx"
+              }
+            ]
+          },
+          "parseValue": {
+            "name": "parseValue",
+            "required": false,
+            "type": {
+              "name": "(text: string) => number | null"
+            },
+            "description": "Reads a typed value in those units back into the slider's own (null = not a value).",
+            "defaultValue": null,
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/components/ui/Slider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/components/ui/Slider.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "min": {
+          "name": "min",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "max": {
+          "name": "max",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "step": {
+          "name": "step",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "1"
+            }
+          }
+        },
+        "defaultValue": {
+          "name": "defaultValue",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "decimals": {
+          "name": "decimals",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "suffix": {
+          "name": "suffix",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "''"
+            }
+          }
+        },
+        "track": {
+          "name": "track",
+          "description": "CSS background for the track, e.g. a gradient for temperature.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(v: number) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(v: number) => void"
+            }
+          }
+        },
+        "onCommit": {
+          "name": "onCommit",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "kf": {
+          "name": "kf",
+          "description": "Keyframe controls (timeline clips only).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "SliderKeyframe"
+          },
+          "table": {
+            "type": {
+              "summary": "SliderKeyframe"
+            }
+          }
+        },
+        "extra": {
+          "name": "extra",
+          "description": "A small control at the end of the label row (e.g. an eyedropper), so the track keeps its full width.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "hint": {
+          "name": "hint",
+          "description": "A quiet note after the label (e.g. \"from Effects\": where the value shown comes from).",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "hintTitle": {
+          "name": "hintTitle",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "formatValue": {
+          "name": "formatValue",
+          "description": "Shows the value in other units (e.g. Kelvin for a relative Temperature); suffix is added after it.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(v: number) => string"
+          },
+          "table": {
+            "type": {
+              "summary": "(v: number) => string"
+            }
+          }
+        },
+        "parseValue": {
+          "name": "parseValue",
+          "description": "Reads a typed value in those units back into the slider's own (null = not a value).",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(text: string) => number | null"
+          },
+          "table": {
+            "type": {
+              "summary": "(text: string) => number | null"
+            }
+          }
+        }
+      }
+    }
+  }
+}

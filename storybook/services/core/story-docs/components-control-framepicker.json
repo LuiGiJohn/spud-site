@@ -1,0 +1,21 @@
+{
+  "components": {
+    "components-control-framepicker": {
+      "id": "components-control-framepicker",
+      "name": "FramePicker",
+      "path": "./design-system/stories/components/control/FramePicker.stories.tsx",
+      "import": "import { Frame } from '../../Frame';",
+      "stories": {
+        "components-control-framepicker--frame-picker": {
+          "id": "components-control-framepicker--frame-picker",
+          "name": "FramePicker",
+          "snippet": "const FramePicker = () => <Frame name=\"FramePicker\" />;",
+          "template": [
+            "const FramePicker = () => <Frame name=\"FramePicker\" />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

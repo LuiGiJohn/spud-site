@@ -1,0 +1,21 @@
+{
+  "components": {
+    "components-overlay-presetpicker": {
+      "id": "components-overlay-presetpicker",
+      "name": "PresetPicker",
+      "path": "./design-system/stories/components/overlay/PresetPicker.stories.tsx",
+      "import": "import { Frame } from '../../Frame';\nimport { PresetPicker as PresetPickerView } from '../../../../src/components/ui/PresetPicker';",
+      "stories": {
+        "components-overlay-presetpicker--preset-picker": {
+          "id": "components-overlay-presetpicker--preset-picker",
+          "name": "PresetPicker",
+          "snippet": "const PresetPicker = () => <Frame name=\"PresetPicker\" shot={() => <PresetPickerView x={150} bottom={window.innerHeight - 264} paths={[]} onClose={noop} />} />;",
+          "template": [
+            "const PresetPicker = () => <Frame name=\"PresetPicker\" shot={() => <PresetPickerView x={150} bottom={window.innerHeight - 264} paths={[]} onClose={noop} />} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

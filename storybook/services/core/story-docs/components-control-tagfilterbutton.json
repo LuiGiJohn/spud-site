@@ -1,0 +1,29 @@
+{
+  "components": {
+    "components-control-tagfilterbutton": {
+      "id": "components-control-tagfilterbutton",
+      "name": "TagFilterButton",
+      "path": "./design-system/stories/components/control/TagFilterButton.stories.tsx",
+      "import": "import { Frame } from '../../Frame';\nimport { TagFilterButton } from '../../../../src/components/ui/Tags';",
+      "stories": {
+        "components-control-tagfilterbutton--off": {
+          "id": "components-control-tagfilterbutton--off",
+          "name": "Active=false",
+          "snippet": "const Off = () => <Frame name=\"TagFilterButton\" shot={() => <TagFilterButton shown={120} total={1240} up={false} />} />;",
+          "template": [
+            "const Off = () => <Frame name=\"TagFilterButton\" shot={() => <TagFilterButton shown={120} total={1240} up={false} />} />;"
+          ]
+        },
+        "components-control-tagfilterbutton--on": {
+          "id": "components-control-tagfilterbutton--on",
+          "name": "Active=true",
+          "snippet": "const On = () => <Frame name=\"TagFilterButton\" shot={() => <TagFilterButton shown={120} total={1240} up={false} />} />;",
+          "template": [
+            "const On = () => <Frame name=\"TagFilterButton\" shot={() => <TagFilterButton shown={120} total={1240} up={false} />} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,140 @@
+{
+  "components": {
+    "components-overlay-presetpicker": {
+      "id": "components-overlay-presetpicker",
+      "path": "./design-system/stories/components/overlay/PresetPicker.stories.tsx",
+      "name": "PresetPicker",
+      "description": "A small list of presets that grades `paths` when one is clicked (the Library's\n\"Apply preset\"). Anchored by its bottom-left corner so it opens upward from the bar.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "PresetPicker",
+        "exportName": "PresetPicker",
+        "filePath": "src/components/ui/PresetPicker.tsx",
+        "props": {
+          "x": {
+            "name": "x",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/PresetPicker.tsx"
+              }
+            ]
+          },
+          "bottom": {
+            "name": "bottom",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/PresetPicker.tsx"
+              }
+            ]
+          },
+          "paths": {
+            "name": "paths",
+            "required": true,
+            "type": {
+              "name": "string[]",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/PresetPicker.tsx"
+              }
+            ]
+          },
+          "onClose": {
+            "name": "onClose",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/PresetPicker.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "x": {
+          "name": "x",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "bottom": {
+          "name": "bottom",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "paths": {
+          "name": "paths",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "string[]",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "string[]"
+            }
+          }
+        },
+        "onClose": {
+          "name": "onClose",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

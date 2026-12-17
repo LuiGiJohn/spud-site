@@ -1,0 +1,61 @@
+{
+  "components": {
+    "components-navigation-rail": {
+      "id": "components-navigation-rail",
+      "name": "Rail",
+      "path": "./design-system/stories/components/navigation/Rail.stories.tsx",
+      "import": "import { Frame } from '../../Frame';\nimport { Rail } from '../../../../src/components/ui/Rail';",
+      "stories": {
+        "components-navigation-rail--a-1": {
+          "id": "components-navigation-rail--a-1",
+          "name": "Labeled=false, Active=1",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/navigation/Rail.stories.tsx: (18:68)\n> 18 | export const A1: Story = { name: 'Labeled=false, Active=1', render: rail(false, 1) };\n     |                                                                     ^"
+          }
+        },
+        "components-navigation-rail--a-2": {
+          "id": "components-navigation-rail--a-2",
+          "name": "Labeled=false, Active=2",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/navigation/Rail.stories.tsx: (19:68)\n> 19 | export const A2: Story = { name: 'Labeled=false, Active=2', render: rail(false, 2) };\n     |                                                                     ^"
+          }
+        },
+        "components-navigation-rail--a-3": {
+          "id": "components-navigation-rail--a-3",
+          "name": "Labeled=false, Active=3",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/navigation/Rail.stories.tsx: (20:68)\n> 20 | export const A3: Story = { name: 'Labeled=false, Active=3', render: rail(false, 3) };\n     |                                                                     ^"
+          }
+        },
+        "components-navigation-rail--l-1": {
+          "id": "components-navigation-rail--l-1",
+          "name": "Labeled=true, Active=1",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/navigation/Rail.stories.tsx: (21:67)\n> 21 | export const L1: Story = { name: 'Labeled=true, Active=1', render: rail(true, 1) };\n     |                                                                    ^"
+          }
+        },
+        "components-navigation-rail--l-2": {
+          "id": "components-navigation-rail--l-2",
+          "name": "Labeled=true, Active=2",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/navigation/Rail.stories.tsx: (22:67)\n> 22 | export const L2: Story = { name: 'Labeled=true, Active=2', render: rail(true, 2) };\n     |                                                                    ^"
+          }
+        },
+        "components-navigation-rail--l-3": {
+          "id": "components-navigation-rail--l-3",
+          "name": "Labeled=true, Active=3",
+          "error": {
+            "name": "SyntaxError",
+            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/navigation/Rail.stories.tsx: (23:67)\n> 23 | export const L3: Story = { name: 'Labeled=true, Active=3', render: rail(true, 3) };\n     |                                                                    ^"
+          }
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

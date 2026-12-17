@@ -1,0 +1,76 @@
+{
+  "components": {
+    "components-control-framepicker": {
+      "id": "components-control-framepicker",
+      "path": "./design-system/stories/components/control/FramePicker.stories.tsx",
+      "name": "FramePicker",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Frame",
+        "exportName": "Frame",
+        "filePath": "design-system/stories/Frame.tsx",
+        "props": {
+          "name": {
+            "name": "name",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "design-system/stories/Frame.tsx"
+              }
+            ]
+          },
+          "shot": {
+            "name": "shot",
+            "required": false,
+            "type": {
+              "name": "() => ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "design-system/stories/Frame.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "name": {
+          "name": "name",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "shot": {
+          "name": "shot",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "() => ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

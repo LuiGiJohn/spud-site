@@ -1,0 +1,37 @@
+{
+  "components": {
+    "components-card-thumbcard": {
+      "id": "components-card-thumbcard",
+      "name": "ThumbCard",
+      "path": "./design-system/stories/components/card/ThumbCard.stories.tsx",
+      "import": "import { Force } from '../../force';\nimport { Frame } from '../../Frame';\nimport { Thumb } from '../../kit';\nimport { ThumbCard } from '../../../../src/components/ui/ThumbCard';",
+      "stories": {
+        "components-card-thumbcard--default": {
+          "id": "components-card-thumbcard--default",
+          "name": "State=default",
+          "snippet": "const Default = () => <Frame name=\"ThumbCard\" shot={() => card()} />;",
+          "template": [
+            "const Default = () => <Frame name=\"ThumbCard\" shot={() => card()} />;"
+          ]
+        },
+        "components-card-thumbcard--hover": {
+          "id": "components-card-thumbcard--hover",
+          "name": "State=hover",
+          "snippet": "const Hover = () => <Frame name=\"ThumbCard\" shot={() => <Force state=\"hover\" target=\"#storybook-root .rr-enter\">{card()}</Force>} />;",
+          "template": [
+            "const Hover = () => <Frame name=\"ThumbCard\" shot={() => <Force state=\"hover\" target=\"#storybook-root .rr-enter\">{card()}</Force>} />;"
+          ]
+        },
+        "components-card-thumbcard--selected": {
+          "id": "components-card-thumbcard--selected",
+          "name": "State=selected",
+          "snippet": "const Selected = () => <Frame name=\"ThumbCard\" shot={() => card(true)} />;",
+          "template": [
+            "const Selected = () => <Frame name=\"ThumbCard\" shot={() => card(true)} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

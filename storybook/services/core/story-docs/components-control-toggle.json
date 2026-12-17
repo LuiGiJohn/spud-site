@@ -1,0 +1,29 @@
+{
+  "components": {
+    "components-control-toggle": {
+      "id": "components-control-toggle",
+      "name": "Toggle",
+      "path": "./design-system/stories/components/control/Toggle.stories.tsx",
+      "import": "import { Frame } from '../../Frame';\nimport { Toggle } from '../../../../src/components/ui/Toggle';",
+      "stories": {
+        "components-control-toggle--off": {
+          "id": "components-control-toggle--off",
+          "name": "State=off",
+          "snippet": "const Off = () => <Frame name=\"Toggle\" shot={() => <Toggle checked={false} onChange={noop} />} />;",
+          "template": [
+            "const Off = () => <Frame name=\"Toggle\" shot={() => <Toggle checked={false} onChange={noop} />} />;"
+          ]
+        },
+        "components-control-toggle--on": {
+          "id": "components-control-toggle--on",
+          "name": "State=on",
+          "snippet": "const On = () => <Frame name=\"Toggle\" shot={() => <Toggle checked onChange={noop} />} />;",
+          "template": [
+            "const On = () => <Frame name=\"Toggle\" shot={() => <Toggle checked onChange={noop} />} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

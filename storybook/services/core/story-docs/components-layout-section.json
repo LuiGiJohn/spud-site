@@ -1,0 +1,45 @@
+{
+  "components": {
+    "components-layout-section": {
+      "id": "components-layout-section",
+      "name": "Section",
+      "path": "./design-system/stories/components/layout/Section.stories.tsx",
+      "import": "import { Frame } from '../../Frame';\nimport { Section } from '../../../../src/components/ui/Section';\nimport { Slider } from '../../../../src/components/ui/Slider';",
+      "stories": {
+        "components-layout-section--open": {
+          "id": "components-layout-section--open",
+          "name": "State=open",
+          "snippet": "const Open = () => <Frame name=\"Section\" shot={() => <Light open />} />;",
+          "template": [
+            "const Open = () => <Frame name=\"Section\" shot={() => <Light open />} />;"
+          ]
+        },
+        "components-layout-section--closed": {
+          "id": "components-layout-section--closed",
+          "name": "State=closed",
+          "snippet": "const Closed = () => <Frame name=\"Section\" shot={() => <Light open={false} />} />;",
+          "template": [
+            "const Closed = () => <Frame name=\"Section\" shot={() => <Light open={false} />} />;"
+          ]
+        },
+        "components-layout-section--edited": {
+          "id": "components-layout-section--edited",
+          "name": "State=edited",
+          "snippet": "const Edited = () => <Frame name=\"Section\" shot={() => <Light open edited />} />;",
+          "template": [
+            "const Edited = () => <Frame name=\"Section\" shot={() => <Light open edited />} />;"
+          ]
+        },
+        "components-layout-section--bypassed": {
+          "id": "components-layout-section--bypassed",
+          "name": "State=bypassed",
+          "snippet": "const Bypassed = () => <Frame name=\"Section\" shot={() => <Light open bypassed />} />;",
+          "template": [
+            "const Bypassed = () => <Frame name=\"Section\" shot={() => <Light open bypassed />} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

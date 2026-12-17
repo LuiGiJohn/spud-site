@@ -1,0 +1,62 @@
+{
+  "components": {
+    "components-control-tagbar": {
+      "id": "components-control-tagbar",
+      "path": "./design-system/stories/components/control/TagBar.stories.tsx",
+      "name": "TagBar",
+      "description": "The culling bar (RapidRAW / Lightroom): stars, a flag and a reject, and six\ncolour labels. In `tag` mode it shows and sets the tags of the clip on the\nColor page or the selection; in `filter` mode it sets what the view shows,\nwith ≥ switching the stars between \"exactly\" and \"at least\".",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TagBar",
+        "exportName": "TagBar",
+        "filePath": "src/components/ui/Tags.tsx",
+        "props": {
+          "mode": {
+            "name": "mode",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"tag\" | \"filter\"",
+              "value": [
+                {
+                  "value": "\"tag\""
+                },
+                {
+                  "value": "\"filter\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/Tags.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "mode": {
+          "name": "mode",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "\"tag\" | \"filter\"",
+            "name": "enum",
+            "value": [
+              "tag",
+              "filter"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"tag\" | \"filter\""
+            }
+          }
+        }
+      }
+    }
+  }
+}

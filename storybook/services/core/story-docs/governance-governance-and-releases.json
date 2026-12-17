@@ -1,0 +1,20 @@
+{
+  "components": {
+    "governance-governance-and-releases": {
+      "id": "governance-governance-and-releases",
+      "name": "Governanceandreleases",
+      "path": "./design-system/stories/Governance.stories.tsx",
+      "stories": {
+        "governance-governance-and-releases--governance": {
+          "id": "governance-governance-and-releases--governance",
+          "name": "Governance and releases",
+          "snippet": "const Governance = () => (\n  <section className=\"flex w-full max-w-[760px] flex-col gap-2\">\n    <h2 className=\"m-0 text-title font-semibold text-text\">Governance and releases</h2>\n    <p className=\"m-0 text-body text-muted\">\n      Code leads, Figma mirrors. design-system/tokens.json is the single source; the Figma file and this Storybook are mirrors and never the origin of a value.\n    </p>\n    <H>How a change flows</H>\n    <List ordered items={flow} />\n    <p className=\"m-0 text-body text-muted\">\n      A rename is breaking: keep the old name for one release and add a migration note. A missing token is added to tokens.json first, never invented in a screen or in a component.\n    </p>\n    <H>What the lint enforces</H>\n    <List items={lint} />\n    <H>Gaps: not drawn faithfully in Figma</H>\n    <List items={gaps} />\n    <H>Inline patterns: library candidates (listed, not drawn)</H>\n    <List items={candidates} />\n    <p className=\"m-0 text-body text-muted\">Each is repeated inline in screens. Promote one by adding a contract to components.json first, then draw it in Figma.</p>\n  </section>\n);",
+          "template": [
+            "const Governance = () => (\n  <section className=\"flex w-full max-w-[760px] flex-col gap-2\">\n    <h2 className=\"m-0 text-title font-semibold text-text\">Governance and releases</h2>\n    <p className=\"m-0 text-body text-muted\">\n      Code leads, Figma mirrors. design-system/tokens.json is the single source; the Figma file and this Storybook are mirrors and never the origin of a value.\n    </p>\n    <H>How a change flows</H>\n    <List ordered items={flow} />\n    <p className=\"m-0 text-body text-muted\">\n      A rename is breaking: keep the old name for one release and add a migration note. A missing token is added to tokens.json first, never invented in a screen or in a component.\n    </p>\n    <H>What the lint enforces</H>\n    <List items={lint} />\n    <H>Gaps: not drawn faithfully in Figma</H>\n    <List items={gaps} />\n    <H>Inline patterns: library candidates (listed, not drawn)</H>\n    <List items={candidates} />\n    <p className=\"m-0 text-body text-muted\">Each is repeated inline in screens. Promote one by adding a contract to components.json first, then draw it in Figma.</p>\n  </section>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

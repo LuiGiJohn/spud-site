@@ -1,0 +1,21 @@
+{
+  "components": {
+    "components-feedback-errorboundary": {
+      "id": "components-feedback-errorboundary",
+      "name": "ErrorBoundary",
+      "path": "./design-system/stories/components/feedback/ErrorBoundary.stories.tsx",
+      "import": "import { Frame } from '../../Frame';",
+      "stories": {
+        "components-feedback-errorboundary--failed": {
+          "id": "components-feedback-errorboundary--failed",
+          "name": "State=error",
+          "snippet": "const Failed = () => <Frame name=\"ErrorBoundary\" />;",
+          "template": [
+            "const Failed = () => <Frame name=\"ErrorBoundary\" />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

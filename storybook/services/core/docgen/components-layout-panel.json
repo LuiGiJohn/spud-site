@@ -1,0 +1,548 @@
+{
+  "components": {
+    "components-layout-panel": {
+      "id": "components-layout-panel",
+      "path": "./design-system/stories/components/layout/Panel.stories.tsx",
+      "name": "Panel",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Panel",
+        "exportName": "Panel",
+        "filePath": "src/components/ui/Panel.tsx",
+        "props": {
+          "id": {
+            "name": "id",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/Panel.tsx"
+              }
+            ]
+          },
+          "edge": {
+            "name": "edge",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"left\" | \"right\" | \"top\" | \"bottom\"",
+              "value": [
+                {
+                  "value": "\"left\""
+                },
+                {
+                  "value": "\"right\""
+                },
+                {
+                  "value": "\"top\""
+                },
+                {
+                  "value": "\"bottom\""
+                }
+              ]
+            },
+            "description": "The side its divider is on; none for a panel that only fills.",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/Panel.tsx"
+              }
+            ]
+          },
+          "axis": {
+            "name": "axis",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"x\" | \"y\"",
+              "value": [
+                {
+                  "value": "\"x\""
+                },
+                {
+                  "value": "\"y\""
+                }
+              ]
+            },
+            "description": "Which way it is sized, for a panel without a divider (a row is `y`; its collapsed bar runs across).",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/Panel.tsx"
+              }
+            ]
+          },
+          "flush": {
+            "name": "flush",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "The divider sits on the panel's edge rather than in an 8px gap beside it.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/Panel.tsx"
+              }
+            ]
+          },
+          "fill": {
+            "name": "fill",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Takes the room the other panels leave (can be maximised, not collapsed or dragged).",
+            "defaultValue": {
+              "value": "false"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/Panel.tsx"
+              }
+            ]
+          },
+          "collapsible": {
+            "name": "collapsible",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "!fill"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/Panel.tsx"
+              }
+            ]
+          },
+          "maximizable": {
+            "name": "maximizable",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "true"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/Panel.tsx"
+              }
+            ]
+          },
+          "fallback": {
+            "name": "fallback",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Size in px while it has neither a dragged size nor a default.",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/Panel.tsx"
+              }
+            ]
+          },
+          "sizeClass": {
+            "name": "sizeClass",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Classes that size it while it has no px size (its look before layouts were resizable).",
+            "defaultValue": {
+              "value": "''"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/Panel.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The panel's own box.",
+            "defaultValue": {
+              "value": "''"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/Panel.tsx"
+              }
+            ]
+          },
+          "outerClass": {
+            "name": "outerClass",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Extra classes for the sized wrapper around it (and its divider).",
+            "defaultValue": {
+              "value": "''"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/Panel.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/Panel.tsx"
+              }
+            ]
+          },
+          "room": {
+            "name": "room",
+            "required": false,
+            "type": {
+              "name": "() => number"
+            },
+            "description": "The most it may grow to now, px (leaves the panels beside it their minimum).",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/Panel.tsx"
+              }
+            ]
+          },
+          "controls": {
+            "name": "controls",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"top-right\" | \"top-left\" | \"bottom-right\" | \"bottom-before-rail\" | \"inline\" | \"none\"",
+              "value": [
+                {
+                  "value": "\"top-right\""
+                },
+                {
+                  "value": "\"top-left\""
+                },
+                {
+                  "value": "\"bottom-right\""
+                },
+                {
+                  "value": "\"bottom-before-rail\""
+                },
+                {
+                  "value": "\"inline\""
+                },
+                {
+                  "value": "\"none\""
+                }
+              ]
+            },
+            "description": "Where the collapse / maximise buttons float on hover; `inline`: the panel's header shows <PanelButtons />.",
+            "defaultValue": {
+              "value": "'top-right'"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/Panel.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ui/Panel.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "id": {
+          "name": "id",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "edge": {
+          "name": "edge",
+          "description": "The side its divider is on; none for a panel that only fills.",
+          "type": {
+            "required": false,
+            "raw": "\"left\" | \"right\" | \"top\" | \"bottom\"",
+            "name": "enum",
+            "value": [
+              "left",
+              "right",
+              "top",
+              "bottom"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"left\" | \"right\" | \"top\" | \"bottom\""
+            }
+          }
+        },
+        "axis": {
+          "name": "axis",
+          "description": "Which way it is sized, for a panel without a divider (a row is `y`; its collapsed bar runs across).",
+          "type": {
+            "required": false,
+            "raw": "\"x\" | \"y\"",
+            "name": "enum",
+            "value": [
+              "x",
+              "y"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"x\" | \"y\""
+            }
+          }
+        },
+        "flush": {
+          "name": "flush",
+          "description": "The divider sits on the panel's edge rather than in an 8px gap beside it.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "fill": {
+          "name": "fill",
+          "description": "Takes the room the other panels leave (can be maximised, not collapsed or dragged).",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "collapsible": {
+          "name": "collapsible",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "!fill"
+            }
+          }
+        },
+        "maximizable": {
+          "name": "maximizable",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "fallback": {
+          "name": "fallback",
+          "description": "Size in px while it has neither a dragged size nor a default.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "sizeClass": {
+          "name": "sizeClass",
+          "description": "Classes that size it while it has no px size (its look before layouts were resizable).",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "''"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "The panel's own box.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "''"
+            }
+          }
+        },
+        "outerClass": {
+          "name": "outerClass",
+          "description": "Extra classes for the sized wrapper around it (and its divider).",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "''"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "room": {
+          "name": "room",
+          "description": "The most it may grow to now, px (leaves the panels beside it their minimum).",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => number"
+          },
+          "table": {
+            "type": {
+              "summary": "() => number"
+            }
+          }
+        },
+        "controls": {
+          "name": "controls",
+          "description": "Where the collapse / maximise buttons float on hover; `inline`: the panel's header shows <PanelButtons />.",
+          "type": {
+            "required": false,
+            "raw": "\"top-right\" | \"top-left\" | \"bottom-right\" | \"bottom-before-rail\" | \"inline\" | \"none\"",
+            "name": "enum",
+            "value": [
+              "top-right",
+              "top-left",
+              "bottom-right",
+              "bottom-before-rail",
+              "inline",
+              "none"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"top-right\" | \"top-left\" | \"bottom-right\" | \"bottom-before-rail\" | \"inline\" | \"none\""
+            },
+            "defaultValue": {
+              "summary": "'top-right'"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

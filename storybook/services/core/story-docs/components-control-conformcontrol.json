@@ -1,0 +1,21 @@
+{
+  "components": {
+    "components-control-conformcontrol": {
+      "id": "components-control-conformcontrol",
+      "name": "ConformControl",
+      "path": "./design-system/stories/components/control/ConformControl.stories.tsx",
+      "import": "import { Frame } from '../../Frame';",
+      "stories": {
+        "components-control-conformcontrol--conform-control": {
+          "id": "components-control-conformcontrol--conform-control",
+          "name": "ConformControl",
+          "snippet": "const ConformControl = () => <Frame name=\"ConformControl\" />;",
+          "template": [
+            "const ConformControl = () => <Frame name=\"ConformControl\" />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
