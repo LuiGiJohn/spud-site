@@ -1,1 +1,0 @@
-import{j as a}from"./iframe-CHP7_OIV.js";import{j as s,u as o,N as e}from"./Frame-D5g8Vj0C.js";const m=()=>{},c=()=>a.jsx("div",{className:"h-full w-full bg-gradient-to-br from-data-clip-video to-data-clip-title"}),i=t=>()=>{o.setState(t)},n=t=>i({tagFilter:{...e,...t}}),u=t=>()=>{s.setState({collapsed:{},maximized:{},...t})};export{c as T,n as a,u as b,m as n,i as w};

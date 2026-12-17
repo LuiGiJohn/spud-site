@@ -9,25 +9,25 @@
         "components-card-thumbcard--default": {
           "id": "components-card-thumbcard--default",
           "name": "State=default",
-          "snippet": "const Default = () => <Frame name=\"ThumbCard\" shot={() => card()} />;",
+          "snippet": "const Default = () => <Frame name=\"ThumbCard\" shot={() => card(films.blueMountains)} />;",
           "template": [
-            "const Default = () => <Frame name=\"ThumbCard\" shot={() => card()} />;"
+            "const Default = () => <Frame name=\"ThumbCard\" shot={() => card(films.blueMountains)} />;"
           ]
         },
         "components-card-thumbcard--hover": {
           "id": "components-card-thumbcard--hover",
           "name": "State=hover",
-          "snippet": "const Hover = () => <Frame name=\"ThumbCard\" shot={() => <Force state=\"hover\" target=\"#storybook-root .rr-enter\">{card()}</Force>} />;",
+          "snippet": "const Hover = () => <Frame name=\"ThumbCard\" shot={() => <Force state=\"hover\" target=\"#storybook-root .rr-enter\">{card(films.stay)}</Force>} />;",
           "template": [
-            "const Hover = () => <Frame name=\"ThumbCard\" shot={() => <Force state=\"hover\" target=\"#storybook-root .rr-enter\">{card()}</Force>} />;"
+            "const Hover = () => <Frame name=\"ThumbCard\" shot={() => <Force state=\"hover\" target=\"#storybook-root .rr-enter\">{card(films.stay)}</Force>} />;"
           ]
         },
         "components-card-thumbcard--selected": {
           "id": "components-card-thumbcard--selected",
           "name": "State=selected",
-          "snippet": "const Selected = () => <Frame name=\"ThumbCard\" shot={() => card(true)} />;",
+          "snippet": "const Selected = () => <Frame name=\"ThumbCard\" shot={() => card(films.pocket, true)} />;",
           "template": [
-            "const Selected = () => <Frame name=\"ThumbCard\" shot={() => card(true)} />;"
+            "const Selected = () => <Frame name=\"ThumbCard\" shot={() => card(films.pocket, true)} />;"
           ]
         }
       }

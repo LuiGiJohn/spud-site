@@ -3992,7 +3992,7 @@ import { ThumbCard } from '../../../../src/components/ui/ThumbCard';</code></pre
               </div>
               
               
-              <pre><code>const Default = () =&gt; &lt;Frame name=&quot;ThumbCard&quot; shot={() =&gt; card()} /&gt;;</code></pre>
+              <pre><code>const Default = () =&gt; &lt;Frame name=&quot;ThumbCard&quot; shot={() =&gt; card(films.blueMountains)} /&gt;;</code></pre>
               
             </div>
             <div class="note ok">
@@ -4002,7 +4002,7 @@ import { ThumbCard } from '../../../../src/components/ui/ThumbCard';</code></pre
               </div>
               
               
-              <pre><code>const Hover = () =&gt; &lt;Frame name=&quot;ThumbCard&quot; shot={() =&gt; &lt;Force state=&quot;hover&quot; target=&quot;#storybook-root .rr-enter&quot;&gt;{card()}&lt;/Force&gt;} /&gt;;</code></pre>
+              <pre><code>const Hover = () =&gt; &lt;Frame name=&quot;ThumbCard&quot; shot={() =&gt; &lt;Force state=&quot;hover&quot; target=&quot;#storybook-root .rr-enter&quot;&gt;{card(films.stay)}&lt;/Force&gt;} /&gt;;</code></pre>
               
             </div>
             <div class="note ok">
@@ -4012,7 +4012,7 @@ import { ThumbCard } from '../../../../src/components/ui/ThumbCard';</code></pre
               </div>
               
               
-              <pre><code>const Selected = () =&gt; &lt;Frame name=&quot;ThumbCard&quot; shot={() =&gt; card(true)} /&gt;;</code></pre>
+              <pre><code>const Selected = () =&gt; &lt;Frame name=&quot;ThumbCard&quot; shot={() =&gt; card(films.pocket, true)} /&gt;;</code></pre>
               
             </div>
         </div>
