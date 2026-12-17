@@ -1,0 +1,53 @@
+{
+  "components": {
+    "components-navigation": {
+      "id": "components-navigation",
+      "name": "Navigation",
+      "path": "./design-system/stories/Navigation.stories.tsx",
+      "import": "import { Frame } from './Frame';\nimport { PresetPicker as PresetPickerView } from '../../src/components/ui/PresetPicker';",
+      "stories": {
+        "components-navigation--rail": {
+          "id": "components-navigation--rail",
+          "name": "Rail",
+          "snippet": "const Rail = () => <Frame name=\"Rail\" />;",
+          "template": [
+            "const Rail = () => <Frame name=\"Rail\" />;"
+          ]
+        },
+        "components-navigation--section": {
+          "id": "components-navigation--section",
+          "name": "Section",
+          "snippet": "const Section = () => <Frame name=\"Section\" />;",
+          "template": [
+            "const Section = () => <Frame name=\"Section\" />;"
+          ]
+        },
+        "components-navigation--panel": {
+          "id": "components-navigation--panel",
+          "name": "Panel",
+          "snippet": "const Panel = () => <Frame name=\"Panel\" />;",
+          "template": [
+            "const Panel = () => <Frame name=\"Panel\" />;"
+          ]
+        },
+        "components-navigation--context-menu": {
+          "id": "components-navigation--context-menu",
+          "name": "ContextMenu",
+          "snippet": "const ContextMenu = () => <Frame name=\"ContextMenu\" />;",
+          "template": [
+            "const ContextMenu = () => <Frame name=\"ContextMenu\" />;"
+          ]
+        },
+        "components-navigation--preset-picker": {
+          "id": "components-navigation--preset-picker",
+          "name": "PresetPicker",
+          "snippet": "const PresetPicker = () => <Frame name=\"PresetPicker\" shot={() => <PresetPickerView x={150} bottom={window.innerHeight - 264} paths={[]} onClose={() => {}} />} />;",
+          "template": [
+            "const PresetPicker = () => <Frame name=\"PresetPicker\" shot={() => <PresetPickerView x={150} bottom={window.innerHeight - 264} paths={[]} onClose={() => {}} />} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

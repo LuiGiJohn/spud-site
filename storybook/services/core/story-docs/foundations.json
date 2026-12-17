@@ -1,0 +1,52 @@
+{
+  "components": {
+    "foundations": {
+      "id": "foundations",
+      "name": "Foundations",
+      "path": "./design-system/stories/Foundations.stories.tsx",
+      "stories": {
+        "foundations--colour": {
+          "id": "foundations--colour",
+          "name": "Colour",
+          "snippet": "const Colour = () => (\n  <Sheet title=\"Colour\" note=\"Chrome colours style the interface. Overlays are black washes and white hairlines for use over imagery.\">\n    <div className=\"grid grid-cols-2 gap-x-6 gap-y-3\">\n      {rows(tokens.color).map(([k, v]) => <Swatch key={k} name={k} value={v.value} description={v.description} />)}\n    </div>\n    <div className=\"grid grid-cols-2 gap-x-6 gap-y-3 rounded-xl p-4\" style={{ background: 'linear-gradient(135deg, #b8a38a, #5f6f7d)' }}>\n      {rows(tokens.overlay).map(([k, v]) => <Swatch key={k} name={k} value={v.value} description={v.description} />)}\n    </div>\n  </Sheet>\n);",
+          "template": [
+            "const Colour = () => (\n  <Sheet title=\"Colour\" note=\"Chrome colours style the interface. Overlays are black washes and white hairlines for use over imagery.\">\n    <div className=\"grid grid-cols-2 gap-x-6 gap-y-3\">\n      {rows(tokens.color).map(([k, v]) => <Swatch key={k} name={k} value={v.value} description={v.description} />)}\n    </div>\n    <div className=\"grid grid-cols-2 gap-x-6 gap-y-3 rounded-xl p-4\" style={{ background: 'linear-gradient(135deg, #b8a38a, #5f6f7d)' }}>\n      {rows(tokens.overlay).map(([k, v]) => <Swatch key={k} name={k} value={v.value} description={v.description} />)}\n    </div>\n  </Sheet>\n);"
+          ]
+        },
+        "foundations--data": {
+          "id": "foundations--data",
+          "name": "Data",
+          "snippet": "const Data = () => (\n  <Sheet title=\"Data colours\" note=\"Colours that describe the user's media (clip kinds, scopes, labels). They keep exact values and are never merged into chrome.\">\n    {Object.entries(tokens.data).filter(([k]) => !k.startsWith('$')).map(([k, d]) => {\n      const g = d as { description: string; values: Record<string, string> };\n      const flat = Object.entries(g.values).filter(([, v]) => typeof v === 'string');\n      if (!flat.length) return null;\n      return (\n        <div key={k} className=\"flex flex-col gap-2\">\n          <span className=\"text-body text-text\">{k} <span className=\"text-caption text-muted\">{g.description}</span></span>\n          <div className=\"flex flex-wrap gap-2\">\n            {flat.map(([n, v]) => (\n              <div key={n} className=\"flex flex-col items-start gap-1\">\n                <div className=\"h-8 w-16 rounded-sm ring-1 ring-hairline-2\" style={{ background: v }} />\n                <span className=\"font-mono text-micro text-faint\">{n}</span>\n              </div>\n            ))}\n          </div>\n        </div>\n      );\n    })}\n  </Sheet>\n);",
+          "template": [
+            "const Data = () => (\n  <Sheet title=\"Data colours\" note=\"Colours that describe the user's media (clip kinds, scopes, labels). They keep exact values and are never merged into chrome.\">\n    {Object.entries(tokens.data).filter(([k]) => !k.startsWith('$')).map(([k, d]) => {\n      const g = d as { description: string; values: Record<string, string> };\n      const flat = Object.entries(g.values).filter(([, v]) => typeof v === 'string');\n      if (!flat.length) return null;\n      return (\n        <div key={k} className=\"flex flex-col gap-2\">\n          <span className=\"text-body text-text\">{k} <span className=\"text-caption text-muted\">{g.description}</span></span>\n          <div className=\"flex flex-wrap gap-2\">\n            {flat.map(([n, v]) => (\n              <div key={n} className=\"flex flex-col items-start gap-1\">\n                <div className=\"h-8 w-16 rounded-sm ring-1 ring-hairline-2\" style={{ background: v }} />\n                <span className=\"font-mono text-micro text-faint\">{n}</span>\n              </div>\n            ))}\n          </div>\n        </div>\n      );\n    })}\n  </Sheet>\n);"
+          ]
+        },
+        "foundations--type": {
+          "id": "foundations--type",
+          "name": "Type",
+          "snippet": "const Type = () => (\n  <Sheet title=\"Type\" note={`${tokens.fonts.sans.value.split(',')[0].replace(/'/g, '')} for the interface, ${tokens.fonts.mono.value.split(',')[0].replace(/'/g, '')} for numbers and code. A dense scale for a grading app.`}>\n    {Object.entries(tokens.type).filter(([k]) => !k.startsWith('$')).map(([k, t]) => {\n      const v = t as { size: string; description: string };\n      return (\n        <div key={k} className=\"flex items-baseline gap-4 border-b border-hairline-1 pb-2\">\n          <span className=\"w-24 shrink-0 font-mono text-caption text-faint\">{k} · {v.size}</span>\n          <span className=\"text-text\" style={{ fontSize: v.size }}>Grade the shot, then match the cut.</span>\n        </div>\n      );\n    })}\n  </Sheet>\n);",
+          "template": [
+            "const Type = () => (\n  <Sheet title=\"Type\" note={`${tokens.fonts.sans.value.split(',')[0].replace(/'/g, '')} for the interface, ${tokens.fonts.mono.value.split(',')[0].replace(/'/g, '')} for numbers and code. A dense scale for a grading app.`}>\n    {Object.entries(tokens.type).filter(([k]) => !k.startsWith('$')).map(([k, t]) => {\n      const v = t as { size: string; description: string };\n      return (\n        <div key={k} className=\"flex items-baseline gap-4 border-b border-hairline-1 pb-2\">\n          <span className=\"w-24 shrink-0 font-mono text-caption text-faint\">{k} · {v.size}</span>\n          <span className=\"text-text\" style={{ fontSize: v.size }}>Grade the shot, then match the cut.</span>\n        </div>\n      );\n    })}\n  </Sheet>\n);"
+          ]
+        },
+        "foundations--shape-and-depth": {
+          "id": "foundations--shape-and-depth",
+          "name": "Radius and elevation",
+          "snippet": "const ShapeAndDepth = () => (\n  <Sheet title=\"Radius and elevation\" note=\"Corner radii from chips to sheets, and the shadows and glows that lift a surface.\">\n    <div className=\"flex flex-wrap gap-4\">\n      {rows(tokens.radius).map(([k, v]) => (\n        <div key={k} className=\"flex flex-col items-center gap-1\">\n          <div className=\"h-14 w-20 bg-surface-3\" style={{ borderRadius: v.value }} />\n          <span className=\"font-mono text-caption text-faint\">{k} · {v.value}</span>\n        </div>\n      ))}\n    </div>\n    <div className=\"flex flex-wrap gap-6 rounded-xl bg-surface p-6\">\n      {rows(tokens.elevation).map(([k, v]) => (\n        <div key={k} className=\"flex flex-col items-center gap-2\">\n          <div className=\"h-14 w-20 rounded-lg bg-surface-2\" style={{ boxShadow: v.value }} />\n          <span className=\"font-mono text-caption text-faint\">{k}</span>\n        </div>\n      ))}\n    </div>\n  </Sheet>\n);",
+          "template": [
+            "const ShapeAndDepth = () => (\n  <Sheet title=\"Radius and elevation\" note=\"Corner radii from chips to sheets, and the shadows and glows that lift a surface.\">\n    <div className=\"flex flex-wrap gap-4\">\n      {rows(tokens.radius).map(([k, v]) => (\n        <div key={k} className=\"flex flex-col items-center gap-1\">\n          <div className=\"h-14 w-20 bg-surface-3\" style={{ borderRadius: v.value }} />\n          <span className=\"font-mono text-caption text-faint\">{k} · {v.value}</span>\n        </div>\n      ))}\n    </div>\n    <div className=\"flex flex-wrap gap-6 rounded-xl bg-surface p-6\">\n      {rows(tokens.elevation).map(([k, v]) => (\n        <div key={k} className=\"flex flex-col items-center gap-2\">\n          <div className=\"h-14 w-20 rounded-lg bg-surface-2\" style={{ boxShadow: v.value }} />\n          <span className=\"font-mono text-caption text-faint\">{k}</span>\n        </div>\n      ))}\n    </div>\n  </Sheet>\n);"
+          ]
+        },
+        "foundations--motion": {
+          "id": "foundations--motion",
+          "name": "Motion",
+          "snippet": "const Motion = () => (\n  <Sheet title=\"Motion\" note=\"Durations and easings. Hover a bar to play it.\">\n    {rows(tokens.motion.duration).map(([k, v]) => (\n      <div key={k} className=\"group flex items-center gap-4\">\n        <span className=\"w-40 shrink-0 font-mono text-caption text-faint\">{k} · {v.value}</span>\n        <div className=\"h-2 flex-1 overflow-hidden rounded-full bg-surface-3\">\n          <div className=\"h-full w-1/6 rounded-full bg-glow transition-[width] group-hover:w-full\" style={{ transitionDuration: v.value, transitionTimingFunction: tokens.motion.easing.standard.value }} />\n        </div>\n        <span className=\"w-64 text-caption text-muted\">{v.description}</span>\n      </div>\n    ))}\n    {rows(tokens.motion.easing).map(([k, v]) => (\n      <div key={k} className=\"flex items-center gap-4\">\n        <span className=\"w-40 shrink-0 font-mono text-caption text-faint\">{k}</span>\n        <code className=\"font-mono text-caption text-muted\">{v.value}</code>\n        <span className=\"text-caption text-muted\">{v.description}</span>\n      </div>\n    ))}\n  </Sheet>\n);",
+          "template": [
+            "const Motion = () => (\n  <Sheet title=\"Motion\" note=\"Durations and easings. Hover a bar to play it.\">\n    {rows(tokens.motion.duration).map(([k, v]) => (\n      <div key={k} className=\"group flex items-center gap-4\">\n        <span className=\"w-40 shrink-0 font-mono text-caption text-faint\">{k} · {v.value}</span>\n        <div className=\"h-2 flex-1 overflow-hidden rounded-full bg-surface-3\">\n          <div className=\"h-full w-1/6 rounded-full bg-glow transition-[width] group-hover:w-full\" style={{ transitionDuration: v.value, transitionTimingFunction: tokens.motion.easing.standard.value }} />\n        </div>\n        <span className=\"w-64 text-caption text-muted\">{v.description}</span>\n      </div>\n    ))}\n    {rows(tokens.motion.easing).map(([k, v]) => (\n      <div key={k} className=\"flex items-center gap-4\">\n        <span className=\"w-40 shrink-0 font-mono text-caption text-faint\">{k}</span>\n        <code className=\"font-mono text-caption text-muted\">{v.value}</code>\n        <span className=\"text-caption text-muted\">{v.description}</span>\n      </div>\n    ))}\n  </Sheet>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

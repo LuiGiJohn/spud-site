@@ -1,0 +1,69 @@
+{
+  "components": {
+    "components-controls": {
+      "id": "components-controls",
+      "name": "Controls",
+      "path": "./design-system/stories/Controls.stories.tsx",
+      "import": "import { Frame } from './Frame';",
+      "stories": {
+        "components-controls--icon-button": {
+          "id": "components-controls--icon-button",
+          "name": "IconButton",
+          "snippet": "const IconButton = () => <Frame name=\"IconButton\" />;",
+          "template": [
+            "const IconButton = () => <Frame name=\"IconButton\" />;"
+          ]
+        },
+        "components-controls--toggle": {
+          "id": "components-controls--toggle",
+          "name": "Toggle",
+          "snippet": "const Toggle = () => <Frame name=\"Toggle\" />;",
+          "template": [
+            "const Toggle = () => <Frame name=\"Toggle\" />;"
+          ]
+        },
+        "components-controls--segmented": {
+          "id": "components-controls--segmented",
+          "name": "Segmented",
+          "snippet": "const Segmented = () => <Frame name=\"Segmented\" />;",
+          "template": [
+            "const Segmented = () => <Frame name=\"Segmented\" />;"
+          ]
+        },
+        "components-controls--slider": {
+          "id": "components-controls--slider",
+          "name": "Slider",
+          "snippet": "const Slider = () => <Frame name=\"Slider\" />;",
+          "template": [
+            "const Slider = () => <Frame name=\"Slider\" />;"
+          ]
+        },
+        "components-controls--reset-button": {
+          "id": "components-controls--reset-button",
+          "name": "ResetButton",
+          "snippet": "const ResetButton = () => <Frame name=\"ResetButton\" />;",
+          "template": [
+            "const ResetButton = () => <Frame name=\"ResetButton\" />;"
+          ]
+        },
+        "components-controls--frame-picker": {
+          "id": "components-controls--frame-picker",
+          "name": "FramePicker",
+          "snippet": "const FramePicker = () => <Frame name=\"FramePicker\" />;",
+          "template": [
+            "const FramePicker = () => <Frame name=\"FramePicker\" />;"
+          ]
+        },
+        "components-controls--conform-control": {
+          "id": "components-controls--conform-control",
+          "name": "ConformControl",
+          "snippet": "const ConformControl = () => <Frame name=\"ConformControl\" />;",
+          "template": [
+            "const ConformControl = () => <Frame name=\"ConformControl\" />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
