@@ -1,0 +1,53 @@
+{
+  "components": {
+    "components-library": {
+      "id": "components-library",
+      "name": "Library",
+      "path": "./design-system/stories/Library.stories.tsx",
+      "import": "import { Frame } from './Frame';",
+      "stories": {
+        "components-library--thumb-card": {
+          "id": "components-library--thumb-card",
+          "name": "ThumbCard",
+          "snippet": "const ThumbCard = () => <Frame name=\"ThumbCard\" />;",
+          "template": [
+            "const ThumbCard = () => <Frame name=\"ThumbCard\" />;"
+          ]
+        },
+        "components-library--show-switch": {
+          "id": "components-library--show-switch",
+          "name": "ShowSwitch",
+          "snippet": "const ShowSwitch = () => <Frame name=\"ShowSwitch\" />;",
+          "template": [
+            "const ShowSwitch = () => <Frame name=\"ShowSwitch\" />;"
+          ]
+        },
+        "components-library--tag-bar": {
+          "id": "components-library--tag-bar",
+          "name": "TagBar",
+          "snippet": "const TagBar = () => <Frame name=\"TagBar\" />;",
+          "template": [
+            "const TagBar = () => <Frame name=\"TagBar\" />;"
+          ]
+        },
+        "components-library--tag-filter-button": {
+          "id": "components-library--tag-filter-button",
+          "name": "TagFilterButton",
+          "snippet": "const TagFilterButton = () => <Frame name=\"TagFilterButton\" />;",
+          "template": [
+            "const TagFilterButton = () => <Frame name=\"TagFilterButton\" />;"
+          ]
+        },
+        "components-library--tag-marks": {
+          "id": "components-library--tag-marks",
+          "name": "TagMarks",
+          "snippet": "const TagMarks = () => <Frame name=\"TagMarks\" />;",
+          "template": [
+            "const TagMarks = () => <Frame name=\"TagMarks\" />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

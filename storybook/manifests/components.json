@@ -1,0 +1,59 @@
+{
+  "v": 1,
+  "components": {
+    "foundations": {
+      "id": "foundations",
+      "name": "Foundations",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundations.json#/components/foundations"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundations.json#/components/foundations"
+      }
+    },
+    "components-controls": {
+      "id": "components-controls",
+      "name": "Controls",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-controls.json#/components/components-controls"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-controls.json#/components/components-controls"
+      }
+    },
+    "components-navigation": {
+      "id": "components-navigation",
+      "name": "Navigation",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-navigation.json#/components/components-navigation"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-navigation.json#/components/components-navigation"
+      }
+    },
+    "components-library": {
+      "id": "components-library",
+      "name": "Library",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-library.json#/components/components-library"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-library.json#/components/components-library"
+      }
+    },
+    "components-brand-and-system": {
+      "id": "components-brand-and-system",
+      "name": "Brandandsystem",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-brand-and-system.json#/components/components-brand-and-system"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-brand-and-system.json#/components/components-brand-and-system"
+      }
+    }
+  },
+  "meta": {
+    "docgen": "react-component-meta",
+    "durationMs": 0
+  }
+}
