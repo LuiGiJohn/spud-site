@@ -84,6 +84,7 @@ let items = [
   { group: 'Pages', label: 'Export', hint: '#export', run: go('#export') },
   { group: 'Pages', label: 'Looks: before and after', hint: '/presets', run: () => (location.href = 'presets.html') },
   { group: 'Pages', label: 'Design system: tokens and components', hint: '/design', run: () => (location.href = 'design.html') },
+  { group: 'Pages', label: 'Storybook: every component live', hint: 'Chromatic', run: () => (location.href = 'https://main--6b2374b2e1bec36d943dd365.chromatic.com/') },
   { group: 'Get SPUD', label: 'Download for Mac', hint: 'DMG', run: () => (location.href = ($('[data-dl]') || {}).href || RELEASES + '/latest') },
   { group: 'Get SPUD', label: 'All releases and source', hint: 'GitHub', run: () => (location.href = RELEASES) },
   { group: 'Tools', label: 'App keyboard shortcuts', hint: '?', run: () => openShortcuts() },
