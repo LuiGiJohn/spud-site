@@ -6,13 +6,55 @@
       "path": "./design-system/stories/components/control/ResetButton.stories.tsx",
       "import": "import { Frame } from '../../Frame';\nimport { ResetButton } from '../../../../src/components/ui/ResetButton';",
       "stories": {
+        "components-control-resetbutton--overview": {
+          "id": "components-control-resetbutton--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => <ResetButton\n  disabled={false}\n  title=\"Reset exposure\"\n  done=\"Exposure reset\"\n  onReset={noop}\n/>;",
+          "template": [
+            "const Overview = () => <ResetButton",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n  disabled={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "done",
+                "onReset",
+                "disabled"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n  title=\"Reset exposure\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "done",
+              "text": "\n  done=\"Exposure reset\"",
+              "space": "\n  "
+            },
+            "\n  onReset={noop}\n/>;"
+          ],
+          "warning": "Incomplete snippet: `...docs('ResetButton', ResetButton)`, `...overview('ResetButton', ['title', 'done', 'disabled'], { handlers: ['onReset={reset}'] })` could not be resolved statically."
+        },
         "components-control-resetbutton--default": {
           "id": "components-control-resetbutton--default",
           "name": "State=default",
           "snippet": "const Default = () => <Frame name=\"ResetButton\" shot={() => <ResetButton title=\"Reset exposure\" done=\"Exposure reset\" onReset={noop} />} />;",
           "template": [
             "const Default = () => <Frame name=\"ResetButton\" shot={() => <ResetButton title=\"Reset exposure\" done=\"Exposure reset\" onReset={noop} />} />;"
-          ]
+          ],
+          "warning": "Incomplete snippet: `...docs('ResetButton', ResetButton)` could not be resolved statically."
         },
         "components-control-resetbutton--disabled": {
           "id": "components-control-resetbutton--disabled",
@@ -20,7 +62,8 @@
           "snippet": "const Disabled = () => <Frame name=\"ResetButton\" shot={() => <ResetButton title=\"Reset exposure\" done=\"Exposure reset\" onReset={noop} disabled />} />;",
           "template": [
             "const Disabled = () => <Frame name=\"ResetButton\" shot={() => <ResetButton title=\"Reset exposure\" done=\"Exposure reset\" onReset={noop} disabled />} />;"
-          ]
+          ],
+          "warning": "Incomplete snippet: `...docs('ResetButton', ResetButton)` could not be resolved statically."
         }
       }
     }

@@ -6,13 +6,80 @@
       "path": "./design-system/stories/components/layout/Section.stories.tsx",
       "import": "import { Frame } from '../../Frame';\nimport { Section } from '../../../../src/components/ui/Section';\nimport { Slider } from '../../../../src/components/ui/Slider';",
       "stories": {
+        "components-layout-section--overview": {
+          "id": "components-layout-section--overview",
+          "name": "Overview",
+          "snippet": "const Overview = (args) => {\n  const [, update] = useArgs();\n  return (\n    <Section\n      open\n      active\n      bypassed={false}\n      summary=\"Exposure +0.4 · Highlights -12\"\n      ai={false}\n      title=\"Light\"\n      icon={SlidersHorizontal}\n      onOpenChange={(open) => update({ open })}\n      onReset={noop}\n      onBypass={() => update({ bypassed: !args.bypassed })}\n    >\n      <div className=\"px-3 pb-3\"><Slider label=\"Exposure\" value={0.4} min={-1} max={1} step={0.05} decimals={1} defaultValue={0} onChange={noop} /></div>\n    </Section>\n  );\n};",
+          "template": [
+            "const Overview = (args) => {\n  const [, update] = useArgs();\n  return (\n    <Section",
+            {
+              "kind": "attr",
+              "arg": "open",
+              "text": "\n      open",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "active",
+              "text": "\n      active",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "bypassed",
+              "text": "\n      bypassed={false}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "summary",
+              "text": "\n      summary=\"Exposure +0.4 · Highlights -12\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "ai",
+              "text": "\n      ai={false}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "icon",
+                "onOpenChange",
+                "onReset",
+                "onBypass",
+                "open",
+                "active",
+                "bypassed",
+                "summary",
+                "ai",
+                "children"
+              ],
+              "separator": "\n      ",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n      title=\"Light\"",
+              "space": "\n      "
+            },
+            "\n      icon={SlidersHorizontal}\n      onOpenChange={(open) => update({ open })}\n      onReset={noop}\n      onBypass={() => update({ bypassed: !args.bypassed })}\n    >\n      <div className=\"px-3 pb-3\"><Slider label=\"Exposure\" value={0.4} min={-1} max={1} step={0.05} decimals={1} defaultValue={0} onChange={noop} /></div>\n    </Section>\n  );\n};"
+          ],
+          "warning": "Incomplete snippet: `...docs('Section', Section)`, `...overview('Section', ['title', 'open', 'active', 'bypassed', 'summary', 'ai'], { handlers: ['icon={SlidersHorizontal}', 'onOpenChange={setOpen}', 'onReset={reset}', 'onBypass={toggleBypass}'], children: '{sliders}' })` could not be resolved statically."
+        },
         "components-layout-section--open": {
           "id": "components-layout-section--open",
           "name": "State=open",
           "snippet": "const Open = () => <Frame name=\"Section\" shot={() => <Light open />} />;",
           "template": [
             "const Open = () => <Frame name=\"Section\" shot={() => <Light open />} />;"
-          ]
+          ],
+          "warning": "Incomplete snippet: `...docs('Section', Section)` could not be resolved statically."
         },
         "components-layout-section--closed": {
           "id": "components-layout-section--closed",
@@ -20,7 +87,8 @@
           "snippet": "const Closed = () => <Frame name=\"Section\" shot={() => <Light open={false} />} />;",
           "template": [
             "const Closed = () => <Frame name=\"Section\" shot={() => <Light open={false} />} />;"
-          ]
+          ],
+          "warning": "Incomplete snippet: `...docs('Section', Section)` could not be resolved statically."
         },
         "components-layout-section--edited": {
           "id": "components-layout-section--edited",
@@ -28,7 +96,8 @@
           "snippet": "const Edited = () => <Frame name=\"Section\" shot={() => <Light open edited />} />;",
           "template": [
             "const Edited = () => <Frame name=\"Section\" shot={() => <Light open edited />} />;"
-          ]
+          ],
+          "warning": "Incomplete snippet: `...docs('Section', Section)` could not be resolved statically."
         },
         "components-layout-section--bypassed": {
           "id": "components-layout-section--bypassed",
@@ -36,7 +105,8 @@
           "snippet": "const Bypassed = () => <Frame name=\"Section\" shot={() => <Light open bypassed />} />;",
           "template": [
             "const Bypassed = () => <Frame name=\"Section\" shot={() => <Light open bypassed />} />;"
-          ]
+          ],
+          "warning": "Incomplete snippet: `...docs('Section', Section)` could not be resolved statically."
         }
       }
     }

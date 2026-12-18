@@ -6,13 +6,83 @@
       "path": "./design-system/stories/components/control/Slider.stories.tsx",
       "import": "import { Force } from '../../force';\nimport { Frame } from '../../Frame';\nimport { Slider } from '../../../../src/components/ui/Slider';",
       "stories": {
+        "components-control-slider--overview": {
+          "id": "components-control-slider--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => {\n  const [, update] = useArgs();\n  return <Slider\n    step={0.05}\n    decimals={1}\n    defaultValue={0}\n    label=\"Exposure\"\n    value={0.4}\n    min={-1}\n    max={1}\n    onChange={(value) => update({ value })}\n  />;\n};",
+          "template": [
+            "const Overview = () => {\n  const [, update] = useArgs();\n  return <Slider",
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n    step={0.05}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "decimals",
+              "text": "\n    decimals={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "value",
+                "min",
+                "max",
+                "onChange",
+                "step",
+                "decimals",
+                "defaultValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Exposure\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value={0.4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n    min={-1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max={1}",
+              "space": "\n    "
+            },
+            "\n    onChange={(value) => update({ value })}\n  />;\n};"
+          ],
+          "warning": "Incomplete snippet: `...docs('Slider', Slider)`, `...overview('Slider', ['label', 'value', 'min', 'max', 'step', 'decimals', 'defaultValue', 'suffix', 'hint'], { handlers: ['onChange={setValue}'] })` could not be resolved statically."
+        },
         "components-control-slider--default": {
           "id": "components-control-slider--default",
           "name": "State=default",
           "snippet": "const Default = () => <Frame name=\"Slider\" shot={() => <Exposure start={0} />} />;",
           "template": [
             "const Default = () => <Frame name=\"Slider\" shot={() => <Exposure start={0} />} />;"
-          ]
+          ],
+          "warning": "Incomplete snippet: `...docs('Slider', Slider)` could not be resolved statically."
         },
         "components-control-slider--hover": {
           "id": "components-control-slider--hover",
@@ -20,7 +90,8 @@
           "snippet": "const Hover = () => <Frame name=\"Slider\" shot={() => <Force state=\"hover\" target=\"#storybook-root input[type=range]\"><Exposure start={0} /></Force>} />;",
           "template": [
             "const Hover = () => <Frame name=\"Slider\" shot={() => <Force state=\"hover\" target=\"#storybook-root input[type=range]\"><Exposure start={0} /></Force>} />;"
-          ]
+          ],
+          "warning": "Incomplete snippet: `...docs('Slider', Slider)` could not be resolved statically."
         },
         "components-control-slider--active": {
           "id": "components-control-slider--active",
@@ -28,7 +99,8 @@
           "snippet": "const Active = () => <Frame name=\"Slider\" shot={() => <Force state=\"active\" target=\"#storybook-root input[type=range]\"><Exposure start={0.4} /></Force>} />;",
           "template": [
             "const Active = () => <Frame name=\"Slider\" shot={() => <Force state=\"active\" target=\"#storybook-root input[type=range]\"><Exposure start={0.4} /></Force>} />;"
-          ]
+          ],
+          "warning": "Incomplete snippet: `...docs('Slider', Slider)` could not be resolved statically."
         },
         "components-control-slider--keyframed": {
           "id": "components-control-slider--keyframed",
@@ -36,7 +108,8 @@
           "snippet": "const Keyframed = () => <Frame name=\"Slider\" shot={() => <Exposure start={0.4} kf={key} />} />;",
           "template": [
             "const Keyframed = () => <Frame name=\"Slider\" shot={() => <Exposure start={0.4} kf={key} />} />;"
-          ]
+          ],
+          "warning": "Incomplete snippet: `...docs('Slider', Slider)` could not be resolved statically."
         }
       }
     }

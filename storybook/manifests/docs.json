@@ -1,0 +1,40 @@
+{
+  "v": 1,
+  "docs": {
+    "welcome--docs": {
+      "id": "welcome--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/welcome--docs.json#/components/welcome--docs/docs/welcome--docs"
+      },
+      "title": "Welcome"
+    },
+    "getting-started--docs": {
+      "id": "getting-started--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/getting-started--docs.json#/components/getting-started--docs/docs/getting-started--docs"
+      },
+      "title": "Getting started",
+      "summary": "# Getting started SPUD's design system is the code itself. `design-system/tokens.json` hol..."
+    },
+    "catalog--docs": {
+      "id": "catalog--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/catalog--docs.json#/components/catalog--docs/docs/catalog--docs"
+      },
+      "title": "Catalog",
+      "summary": "# Catalog Every component in `src/components/ui`, previewed as it ships. Open one for its ..."
+    },
+    "changelog--docs": {
+      "id": "changelog--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/changelog--docs.json#/components/changelog--docs/docs/changelog--docs"
+      },
+      "title": "Changelog",
+      "summary": "# Changelog Changes to the tokens, the component contracts, the components and these stori..."
+    }
+  }
+}

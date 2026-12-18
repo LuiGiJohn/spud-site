@@ -1,0 +1,9 @@
+import{j as o,F as i,m as s,f as c,o as u,i as g,d as m}from"./iframe-ByQRFv_Y.js";import{a as n}from"./kit-bTnjY3c1.js";import"./preload-helper-Ct5FWWRu.js";const f={title:"Components/Control/TagFilterButton",tags:["autodocs"],...m("TagFilterButton",s),parameters:g()},e={tags:["!dev"],...u("TagFilterButton",["shown","total","align"]),args:{shown:120,total:1240,align:"right",up:!1},argTypes:{shown:{control:"number"},total:{control:"number"},align:{control:"inline-radio",options:["left","right"]}},beforeEach:n({rating:3,labels:["blue"]}),decorators:[c("TagFilterButton")],render:a=>o.jsx(s,{...a,shown:a.shown,total:a.total})},l=()=>o.jsx(i,{name:"TagFilterButton",shot:()=>o.jsx(s,{shown:120,total:1240,up:!1})}),t={name:"Active=false",beforeEach:n({}),render:l},r={name:"Active=true",beforeEach:n({rating:3,labels:["blue"]}),render:l},b=["Overview","Off","On"];e.parameters={...e.parameters,docs:{...e.parameters?.docs,source:{originalSource:`{
+  tags: ['!dev'],
+  ...overview('TagFilterButton', ['shown', 'total', 'align']),
+  args: { shown: 120, total: 1240, align: 'right', up: false },
+  argTypes: { shown: { control: 'number' }, total: { control: 'number' }, align: { control: 'inline-radio', options: ['left', 'right'] } },
+  beforeEach: withFilter({ rating: 3, labels: ['blue'] }),
+  decorators: [framed('TagFilterButton')],
+  render: (args) => <TagFilterButton {...args} shown={args.shown} total={args.total} />,
+}`,...e.parameters?.docs?.source}}};t.parameters={...t.parameters,docs:{...t.parameters?.docs,source:{originalSource:"{ name: 'Active=false', beforeEach: withFilter({}), render: button }",...t.parameters?.docs?.source}}};r.parameters={...r.parameters,docs:{...r.parameters?.docs,source:{originalSource:"{ name: 'Active=true', beforeEach: withFilter({ rating: 3, labels: ['blue'] }), render: button }",...r.parameters?.docs?.source}}};export{t as Off,r as On,e as Overview,b as __namedExportsOrder,f as default};

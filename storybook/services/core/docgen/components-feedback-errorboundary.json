@@ -7,7 +7,7 @@
       "jsDocTags": {},
       "error": {
         "name": "No component found",
-        "message": "We could not detect the component from your story file. Specify meta.component.\ndesign-system/stories/components/feedback/ErrorBoundary.stories.tsx: (5:0)\n> 5 | const meta = { title: 'Components/Feedback/ErrorBoundary' } satisfies Meta;\n    | ^\n\n./design-system/stories/components/feedback/ErrorBoundary.stories.tsx:\n// Figma: 04 · Components › Feedback · ErrorBoundary.\nimport type { Meta, StoryObj } from '@storybook/react-vite';\nimport { Frame } from '../../Frame';\n\nconst meta = { title: 'Components/Feedback/ErrorBoundary' } satisfies Meta;\nexport default meta;\ntype Story = StoryObj<typeof meta>;\n\nexport const Failed: Story = { name: 'State=error', render: () => <Frame name=\"ErrorBoundary\" /> };\n"
+        "message": "We could not detect the component from your story file. Specify meta.component.\ndesign-system/stories/components/feedback/ErrorBoundary.stories.tsx: (6:0)\n> 6 | const meta = { title: 'Components/Feedback/ErrorBoundary', tags: ['autodocs'], ...docs('ErrorBoundary') } satisfies Meta;\n    | ^\n\n./design-system/stories/components/feedback/ErrorBoundary.stories.tsx:\n// Figma: 04 · Components › Feedback · ErrorBoundary.\nimport type { Meta, StoryObj } from '@storybook/react-vite';\nimport { docs } from '../../docs';\nimport { Frame } from '../../Frame';\n\nconst meta = { title: 'Components/Feedback/ErrorBoundary', tags: ['autodocs'], ...docs('ErrorBoundary') } satisfies Meta;\nexport default meta;\ntype Story = StoryObj<typeof meta>;\n\nexport const Failed: Story = { name: 'State=error', render: () => <Frame name=\"ErrorBoundary\" /> };\n"
       }
     }
   }

@@ -6,12 +6,53 @@
       "path": "./design-system/stories/components/control/Segmented.stories.tsx",
       "import": "import { Frame } from '../../Frame';\nimport { Segmented } from '../../../../src/components/ui/Segmented';",
       "stories": {
+        "components-control-segmented--overview": {
+          "id": "components-control-segmented--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => {\n  const [, update] = useArgs();\n  return <Segmented\n    disabled={false}\n    value=\"Fill\"\n    options={labels.slice(0, 3).map((l) => ({ value: l, label: l }))}\n    onChange={(value) => update({ value })}\n  />;\n};",
+          "template": [
+            "const Overview = () => {\n  const [, update] = useArgs();\n  return <Segmented",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "options",
+                "onChange",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"Fill\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={labels.slice(0, 3).map((l) => ({ value: l, label: l }))}",
+              "space": "\n    "
+            },
+            "\n    onChange={(value) => update({ value })}\n  />;\n};"
+          ],
+          "warning": "Incomplete snippet: `...docs('Segmented', Segmented)`, `...overview('Segmented', ['value', 'options', 'disabled'], { handlers: ['onChange={setValue}'] })`, `labels` could not be resolved statically."
+        },
         "components-control-segmented--o-2-a-1-on": {
           "id": "components-control-segmented--o-2-a-1-on",
           "name": "Options=2, Active=1, Disabled=false",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/Segmented.stories.tsx: (19:84)\n> 19 | export const O2A1On: Story = { name: 'Options=2, Active=1, Disabled=false', render: seg(2, 1, false) };\n     |                                                                                     ^"
+            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/Segmented.stories.tsx: (33:84)\n> 33 | export const O2A1On: Story = { name: 'Options=2, Active=1, Disabled=false', render: seg(2, 1, false) };\n     |                                                                                     ^"
           }
         },
         "components-control-segmented--o-2-a-1-off": {
@@ -19,7 +60,7 @@
           "name": "Options=2, Active=1, Disabled=true",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/Segmented.stories.tsx: (20:84)\n> 20 | export const O2A1Off: Story = { name: 'Options=2, Active=1, Disabled=true', render: seg(2, 1, true) };\n     |                                                                                     ^"
+            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/Segmented.stories.tsx: (34:84)\n> 34 | export const O2A1Off: Story = { name: 'Options=2, Active=1, Disabled=true', render: seg(2, 1, true) };\n     |                                                                                     ^"
           }
         },
         "components-control-segmented--o-2-a-2-on": {
@@ -27,7 +68,7 @@
           "name": "Options=2, Active=2, Disabled=false",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/Segmented.stories.tsx: (21:84)\n> 21 | export const O2A2On: Story = { name: 'Options=2, Active=2, Disabled=false', render: seg(2, 2, false) };\n     |                                                                                     ^"
+            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/Segmented.stories.tsx: (35:84)\n> 35 | export const O2A2On: Story = { name: 'Options=2, Active=2, Disabled=false', render: seg(2, 2, false) };\n     |                                                                                     ^"
           }
         },
         "components-control-segmented--o-2-a-2-off": {
@@ -35,7 +76,7 @@
           "name": "Options=2, Active=2, Disabled=true",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/Segmented.stories.tsx: (22:84)\n> 22 | export const O2A2Off: Story = { name: 'Options=2, Active=2, Disabled=true', render: seg(2, 2, true) };\n     |                                                                                     ^"
+            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/Segmented.stories.tsx: (36:84)\n> 36 | export const O2A2Off: Story = { name: 'Options=2, Active=2, Disabled=true', render: seg(2, 2, true) };\n     |                                                                                     ^"
           }
         },
         "components-control-segmented--o-3-a-1-on": {
@@ -43,7 +84,7 @@
           "name": "Options=3, Active=1, Disabled=false",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/Segmented.stories.tsx: (23:84)\n> 23 | export const O3A1On: Story = { name: 'Options=3, Active=1, Disabled=false', render: seg(3, 1, false) };\n     |                                                                                     ^"
+            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/Segmented.stories.tsx: (37:84)\n> 37 | export const O3A1On: Story = { name: 'Options=3, Active=1, Disabled=false', render: seg(3, 1, false) };\n     |                                                                                     ^"
           }
         },
         "components-control-segmented--o-3-a-1-off": {
@@ -51,7 +92,7 @@
           "name": "Options=3, Active=1, Disabled=true",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/Segmented.stories.tsx: (24:84)\n> 24 | export const O3A1Off: Story = { name: 'Options=3, Active=1, Disabled=true', render: seg(3, 1, true) };\n     |                                                                                     ^"
+            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/Segmented.stories.tsx: (38:84)\n> 38 | export const O3A1Off: Story = { name: 'Options=3, Active=1, Disabled=true', render: seg(3, 1, true) };\n     |                                                                                     ^"
           }
         },
         "components-control-segmented--o-3-a-2-on": {
@@ -59,7 +100,7 @@
           "name": "Options=3, Active=2, Disabled=false",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/Segmented.stories.tsx: (25:84)\n> 25 | export const O3A2On: Story = { name: 'Options=3, Active=2, Disabled=false', render: seg(3, 2, false) };\n     |                                                                                     ^"
+            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/Segmented.stories.tsx: (39:84)\n> 39 | export const O3A2On: Story = { name: 'Options=3, Active=2, Disabled=false', render: seg(3, 2, false) };\n     |                                                                                     ^"
           }
         },
         "components-control-segmented--o-3-a-2-off": {
@@ -67,7 +108,7 @@
           "name": "Options=3, Active=2, Disabled=true",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/Segmented.stories.tsx: (26:84)\n> 26 | export const O3A2Off: Story = { name: 'Options=3, Active=2, Disabled=true', render: seg(3, 2, true) };\n     |                                                                                     ^"
+            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/Segmented.stories.tsx: (40:84)\n> 40 | export const O3A2Off: Story = { name: 'Options=3, Active=2, Disabled=true', render: seg(3, 2, true) };\n     |                                                                                     ^"
           }
         },
         "components-control-segmented--o-3-a-3-on": {
@@ -75,7 +116,7 @@
           "name": "Options=3, Active=3, Disabled=false",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/Segmented.stories.tsx: (27:84)\n> 27 | export const O3A3On: Story = { name: 'Options=3, Active=3, Disabled=false', render: seg(3, 3, false) };\n     |                                                                                     ^"
+            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/Segmented.stories.tsx: (41:84)\n> 41 | export const O3A3On: Story = { name: 'Options=3, Active=3, Disabled=false', render: seg(3, 3, false) };\n     |                                                                                     ^"
           }
         },
         "components-control-segmented--o-3-a-3-off": {
@@ -83,7 +124,7 @@
           "name": "Options=3, Active=3, Disabled=true",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/Segmented.stories.tsx: (28:84)\n> 28 | export const O3A3Off: Story = { name: 'Options=3, Active=3, Disabled=true', render: seg(3, 3, true) };\n     |                                                                                     ^"
+            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/Segmented.stories.tsx: (42:84)\n> 42 | export const O3A3Off: Story = { name: 'Options=3, Active=3, Disabled=true', render: seg(3, 3, true) };\n     |                                                                                     ^"
           }
         },
         "components-control-segmented--o-4-a-1-on": {
@@ -91,7 +132,7 @@
           "name": "Options=4, Active=1, Disabled=false",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/Segmented.stories.tsx: (29:84)\n> 29 | export const O4A1On: Story = { name: 'Options=4, Active=1, Disabled=false', render: seg(4, 1, false) };\n     |                                                                                     ^"
+            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/Segmented.stories.tsx: (43:84)\n> 43 | export const O4A1On: Story = { name: 'Options=4, Active=1, Disabled=false', render: seg(4, 1, false) };\n     |                                                                                     ^"
           }
         },
         "components-control-segmented--o-4-a-1-off": {
@@ -99,7 +140,7 @@
           "name": "Options=4, Active=1, Disabled=true",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/Segmented.stories.tsx: (30:84)\n> 30 | export const O4A1Off: Story = { name: 'Options=4, Active=1, Disabled=true', render: seg(4, 1, true) };\n     |                                                                                     ^"
+            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/Segmented.stories.tsx: (44:84)\n> 44 | export const O4A1Off: Story = { name: 'Options=4, Active=1, Disabled=true', render: seg(4, 1, true) };\n     |                                                                                     ^"
           }
         },
         "components-control-segmented--o-4-a-2-on": {
@@ -107,7 +148,7 @@
           "name": "Options=4, Active=2, Disabled=false",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/Segmented.stories.tsx: (31:84)\n> 31 | export const O4A2On: Story = { name: 'Options=4, Active=2, Disabled=false', render: seg(4, 2, false) };\n     |                                                                                     ^"
+            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/Segmented.stories.tsx: (45:84)\n> 45 | export const O4A2On: Story = { name: 'Options=4, Active=2, Disabled=false', render: seg(4, 2, false) };\n     |                                                                                     ^"
           }
         },
         "components-control-segmented--o-4-a-2-off": {
@@ -115,7 +156,7 @@
           "name": "Options=4, Active=2, Disabled=true",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/Segmented.stories.tsx: (32:84)\n> 32 | export const O4A2Off: Story = { name: 'Options=4, Active=2, Disabled=true', render: seg(4, 2, true) };\n     |                                                                                     ^"
+            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/Segmented.stories.tsx: (46:84)\n> 46 | export const O4A2Off: Story = { name: 'Options=4, Active=2, Disabled=true', render: seg(4, 2, true) };\n     |                                                                                     ^"
           }
         },
         "components-control-segmented--o-4-a-3-on": {
@@ -123,7 +164,7 @@
           "name": "Options=4, Active=3, Disabled=false",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/Segmented.stories.tsx: (33:84)\n> 33 | export const O4A3On: Story = { name: 'Options=4, Active=3, Disabled=false', render: seg(4, 3, false) };\n     |                                                                                     ^"
+            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/Segmented.stories.tsx: (47:84)\n> 47 | export const O4A3On: Story = { name: 'Options=4, Active=3, Disabled=false', render: seg(4, 3, false) };\n     |                                                                                     ^"
           }
         },
         "components-control-segmented--o-4-a-3-off": {
@@ -131,7 +172,7 @@
           "name": "Options=4, Active=3, Disabled=true",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/Segmented.stories.tsx: (34:84)\n> 34 | export const O4A3Off: Story = { name: 'Options=4, Active=3, Disabled=true', render: seg(4, 3, true) };\n     |                                                                                     ^"
+            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/Segmented.stories.tsx: (48:84)\n> 48 | export const O4A3Off: Story = { name: 'Options=4, Active=3, Disabled=true', render: seg(4, 3, true) };\n     |                                                                                     ^"
           }
         },
         "components-control-segmented--o-4-a-4-on": {
@@ -139,7 +180,7 @@
           "name": "Options=4, Active=4, Disabled=false",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/Segmented.stories.tsx: (35:84)\n> 35 | export const O4A4On: Story = { name: 'Options=4, Active=4, Disabled=false', render: seg(4, 4, false) };\n     |                                                                                     ^"
+            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/Segmented.stories.tsx: (49:84)\n> 49 | export const O4A4On: Story = { name: 'Options=4, Active=4, Disabled=false', render: seg(4, 4, false) };\n     |                                                                                     ^"
           }
         },
         "components-control-segmented--o-4-a-4-off": {
@@ -147,7 +188,7 @@
           "name": "Options=4, Active=4, Disabled=true",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/Segmented.stories.tsx: (36:84)\n> 36 | export const O4A4Off: Story = { name: 'Options=4, Active=4, Disabled=true', render: seg(4, 4, true) };\n     |                                                                                     ^"
+            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/Segmented.stories.tsx: (50:84)\n> 50 | export const O4A4Off: Story = { name: 'Options=4, Active=4, Disabled=true', render: seg(4, 4, true) };\n     |                                                                                     ^"
           }
         }
       }

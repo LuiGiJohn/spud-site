@@ -6,13 +6,47 @@
       "path": "./design-system/stories/components/brand/SpudMark.stories.tsx",
       "import": "import { Frame } from '../../Frame';\nimport { SpudMark } from '../../../../src/components/ui/SpudMark';",
       "stories": {
+        "components-brand-spudmark--overview": {
+          "id": "components-brand-spudmark--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => <SpudMark size={48} glow />;",
+          "template": [
+            "const Overview = () => <SpudMark",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={48}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "glow",
+              "text": " glow",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "glow"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "warning": "Incomplete snippet: `...docs('SpudMark', SpudMark)`, `...overview('SpudMark', ['size', 'glow'])` could not be resolved statically."
+        },
         "components-brand-spudmark--plain": {
           "id": "components-brand-spudmark--plain",
           "name": "Glow=false",
           "snippet": "const Plain = () => <Frame name=\"SpudMark\" shot={() => <SpudMark size={24} />} />;",
           "template": [
             "const Plain = () => <Frame name=\"SpudMark\" shot={() => <SpudMark size={24} />} />;"
-          ]
+          ],
+          "warning": "Incomplete snippet: `...docs('SpudMark', SpudMark)` could not be resolved statically."
         },
         "components-brand-spudmark--glow": {
           "id": "components-brand-spudmark--glow",
@@ -20,7 +54,8 @@
           "snippet": "const Glow = () => <Frame name=\"SpudMark\" shot={() => <SpudMark size={24} glow />} />;",
           "template": [
             "const Glow = () => <Frame name=\"SpudMark\" shot={() => <SpudMark size={24} glow />} />;"
-          ]
+          ],
+          "warning": "Incomplete snippet: `...docs('SpudMark', SpudMark)` could not be resolved statically."
         }
       }
     }

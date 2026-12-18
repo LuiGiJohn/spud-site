@@ -12,7 +12,8 @@
           "snippet": "const ConformControl = () => <Frame name=\"ConformControl\" />;",
           "template": [
             "const ConformControl = () => <Frame name=\"ConformControl\" />;"
-          ]
+          ],
+          "warning": "Incomplete snippet: `...docs('ConformControl')` could not be resolved statically."
         }
       }
     }

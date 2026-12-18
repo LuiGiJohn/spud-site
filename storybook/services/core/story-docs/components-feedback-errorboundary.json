@@ -12,7 +12,8 @@
           "snippet": "const Failed = () => <Frame name=\"ErrorBoundary\" />;",
           "template": [
             "const Failed = () => <Frame name=\"ErrorBoundary\" />;"
-          ]
+          ],
+          "warning": "Incomplete snippet: `...docs('ErrorBoundary')` could not be resolved statically."
         }
       }
     }

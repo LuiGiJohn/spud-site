@@ -1,16 +1,6 @@
 {
   "v": 1,
   "components": {
-    "start-here": {
-      "id": "start-here",
-      "name": "Starthere",
-      "docgen": {
-        "$ref": "../services/core/docgen/start-here.json#/components/start-here"
-      },
-      "stories": {
-        "$ref": "../services/core/story-docs/start-here.json#/components/start-here"
-      }
-    },
     "foundations": {
       "id": "foundations",
       "name": "Foundations",
