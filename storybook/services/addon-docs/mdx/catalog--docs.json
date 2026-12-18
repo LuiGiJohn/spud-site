@@ -1,0 +1,18 @@
+{
+  "components": {
+    "catalog--docs": {
+      "id": "catalog--docs",
+      "name": "catalog--docs",
+      "docs": {
+        "catalog--docs": {
+          "id": "catalog--docs",
+          "name": "Docs",
+          "path": "./design-system/stories/Catalog.mdx",
+          "title": "Catalog",
+          "content": "import { Meta, Unstyled } from '@storybook/addon-docs/blocks';\nimport { Catalog } from './pages';\n\n<Meta title=\"Catalog\" />\n\n# Catalog\n\nEvery component in `src/components/ui`, previewed as it ships. Open one for its docs: props with live controls, the import line and every Figma variant.\n\n<Unstyled>\n  <Catalog />\n</Unstyled>\n",
+          "summary": "# Catalog Every component in `src/components/ui`, previewed as it ships. Open one for its ..."
+        }
+      }
+    }
+  }
+}

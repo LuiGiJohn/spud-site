@@ -6,12 +6,53 @@
       "path": "./design-system/stories/components/control/ShowSwitch.stories.tsx",
       "import": "import { Frame } from '../../Frame';\nimport { ShowSwitch } from '../../../../src/components/ui/Tags';",
       "stories": {
+        "components-control-showswitch--overview": {
+          "id": "components-control-showswitch--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => {\n  const [, update] = useArgs();\n  return <ShowSwitch\n    compact={false}\n    value=\"all\"\n    counts={{ all: 1240, videos: 312, photos: 928 }}\n    onChange={(value) => update({ value })}\n  />;\n};",
+          "template": [
+            "const Overview = () => {\n  const [, update] = useArgs();\n  return <ShowSwitch",
+            {
+              "kind": "attr",
+              "arg": "compact",
+              "text": "\n    compact={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "counts",
+                "onChange",
+                "compact"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value=\"all\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "counts",
+              "text": "\n    counts={{ all: 1240, videos: 312, photos: 928 }}",
+              "space": "\n    "
+            },
+            "\n    onChange={(value) => update({ value })}\n  />;\n};"
+          ],
+          "warning": "Incomplete snippet: `...docs('ShowSwitch', ShowSwitch)`, `...overview('ShowSwitch', ['value', 'counts', 'compact'], { handlers: ['onChange={setShow}'] })` could not be resolved statically."
+        },
         "components-control-showswitch--all": {
           "id": "components-control-showswitch--all",
           "name": "Value=All, Compact=false",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/ShowSwitch.stories.tsx: (14:70)\n> 14 | export const All: Story = { name: 'Value=All, Compact=false', render: sw('all', false) };\n     |                                                                       ^"
+            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/ShowSwitch.stories.tsx: (28:70)\n> 28 | export const All: Story = { name: 'Value=All, Compact=false', render: sw('all', false) };\n     |                                                                       ^"
           }
         },
         "components-control-showswitch--videos": {
@@ -19,7 +60,7 @@
           "name": "Value=Videos, Compact=false",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/ShowSwitch.stories.tsx: (15:76)\n> 15 | export const Videos: Story = { name: 'Value=Videos, Compact=false', render: sw('videos', false) };\n     |                                                                             ^"
+            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/ShowSwitch.stories.tsx: (29:76)\n> 29 | export const Videos: Story = { name: 'Value=Videos, Compact=false', render: sw('videos', false) };\n     |                                                                             ^"
           }
         },
         "components-control-showswitch--photos": {
@@ -27,7 +68,7 @@
           "name": "Value=Photos, Compact=false",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/ShowSwitch.stories.tsx: (16:76)\n> 16 | export const Photos: Story = { name: 'Value=Photos, Compact=false', render: sw('photos', false) };\n     |                                                                             ^"
+            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/ShowSwitch.stories.tsx: (30:76)\n> 30 | export const Photos: Story = { name: 'Value=Photos, Compact=false', render: sw('photos', false) };\n     |                                                                             ^"
           }
         },
         "components-control-showswitch--all-compact": {
@@ -35,7 +76,7 @@
           "name": "Value=All, Compact=true",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/ShowSwitch.stories.tsx: (17:76)\n> 17 | export const AllCompact: Story = { name: 'Value=All, Compact=true', render: sw('all', true) };\n     |                                                                             ^"
+            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/ShowSwitch.stories.tsx: (31:76)\n> 31 | export const AllCompact: Story = { name: 'Value=All, Compact=true', render: sw('all', true) };\n     |                                                                             ^"
           }
         },
         "components-control-showswitch--videos-compact": {
@@ -43,7 +84,7 @@
           "name": "Value=Videos, Compact=true",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/ShowSwitch.stories.tsx: (18:82)\n> 18 | export const VideosCompact: Story = { name: 'Value=Videos, Compact=true', render: sw('videos', true) };\n     |                                                                                   ^"
+            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/ShowSwitch.stories.tsx: (32:82)\n> 32 | export const VideosCompact: Story = { name: 'Value=Videos, Compact=true', render: sw('videos', true) };\n     |                                                                                   ^"
           }
         },
         "components-control-showswitch--photos-compact": {
@@ -51,7 +92,7 @@
           "name": "Value=Photos, Compact=true",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/ShowSwitch.stories.tsx: (19:82)\n> 19 | export const PhotosCompact: Story = { name: 'Value=Photos, Compact=true', render: sw('photos', true) };\n     |                                                                                   ^"
+            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/ShowSwitch.stories.tsx: (33:82)\n> 33 | export const PhotosCompact: Story = { name: 'Value=Photos, Compact=true', render: sw('photos', true) };\n     |                                                                                   ^"
           }
         }
       }

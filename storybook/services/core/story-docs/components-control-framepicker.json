@@ -12,7 +12,8 @@
           "snippet": "const FramePicker = () => <Frame name=\"FramePicker\" />;",
           "template": [
             "const FramePicker = () => <Frame name=\"FramePicker\" />;"
-          ]
+          ],
+          "warning": "Incomplete snippet: `...docs('FramePicker')` could not be resolved statically."
         }
       }
     }

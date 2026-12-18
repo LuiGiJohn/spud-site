@@ -1,0 +1,17 @@
+{
+  "components": {
+    "welcome--docs": {
+      "id": "welcome--docs",
+      "name": "welcome--docs",
+      "docs": {
+        "welcome--docs": {
+          "id": "welcome--docs",
+          "name": "Docs",
+          "path": "./design-system/stories/Welcome.mdx",
+          "title": "Welcome",
+          "content": "import { Meta, Unstyled } from '@storybook/addon-docs/blocks';\nimport { Welcome } from './pages';\n\n<Meta title=\"Welcome\" />\n\n<Unstyled>\n  <Welcome />\n</Unstyled>\n"
+        }
+      }
+    }
+  }
+}

@@ -4,15 +4,57 @@
       "id": "components-card-thumbcard",
       "name": "ThumbCard",
       "path": "./design-system/stories/components/card/ThumbCard.stories.tsx",
-      "import": "import { Force } from '../../force';\nimport { Frame } from '../../Frame';\nimport { Thumb } from '../../kit';\nimport { ThumbCard } from '../../../../src/components/ui/ThumbCard';",
+      "import": "import { Force } from '../../force';\nimport { Frame } from '../../Frame';\nimport { Thumb, films } from '../../kit';\nimport { ThumbCard } from '../../../../src/components/ui/ThumbCard';",
       "stories": {
+        "components-card-thumbcard--overview": {
+          "id": "components-card-thumbcard--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => <ThumbCard\n  detail={films.blueMountains.detail}\n  selected={false}\n  name={films.blueMountains.name}\n  thumb={<Thumb src={films.blueMountains.cover} />}\n/>;",
+          "template": [
+            "const Overview = () => <ThumbCard",
+            {
+              "kind": "attr",
+              "arg": "detail",
+              "text": "\n  detail={films.blueMountains.detail}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "selected",
+              "text": "\n  selected={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "thumb",
+                "detail",
+                "selected"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n  name={films.blueMountains.name}",
+              "space": "\n  "
+            },
+            "\n  thumb={<Thumb src={films.blueMountains.cover} />}\n/>;"
+          ],
+          "warning": "Incomplete snippet: `...docs('ThumbCard', ThumbCard)`, `...overview('ThumbCard', ['name', 'detail', 'selected'], { handlers: ['thumb={<img src={cover} alt=\"\" />}'] })` could not be resolved statically."
+        },
         "components-card-thumbcard--default": {
           "id": "components-card-thumbcard--default",
           "name": "State=default",
           "snippet": "const Default = () => <Frame name=\"ThumbCard\" shot={() => card(films.blueMountains)} />;",
           "template": [
             "const Default = () => <Frame name=\"ThumbCard\" shot={() => card(films.blueMountains)} />;"
-          ]
+          ],
+          "warning": "Incomplete snippet: `...docs('ThumbCard', ThumbCard)` could not be resolved statically."
         },
         "components-card-thumbcard--hover": {
           "id": "components-card-thumbcard--hover",
@@ -20,7 +62,8 @@
           "snippet": "const Hover = () => <Frame name=\"ThumbCard\" shot={() => <Force state=\"hover\" target=\"#storybook-root .rr-enter\">{card(films.stay)}</Force>} />;",
           "template": [
             "const Hover = () => <Frame name=\"ThumbCard\" shot={() => <Force state=\"hover\" target=\"#storybook-root .rr-enter\">{card(films.stay)}</Force>} />;"
-          ]
+          ],
+          "warning": "Incomplete snippet: `...docs('ThumbCard', ThumbCard)` could not be resolved statically."
         },
         "components-card-thumbcard--selected": {
           "id": "components-card-thumbcard--selected",
@@ -28,7 +71,8 @@
           "snippet": "const Selected = () => <Frame name=\"ThumbCard\" shot={() => card(films.pocket, true)} />;",
           "template": [
             "const Selected = () => <Frame name=\"ThumbCard\" shot={() => card(films.pocket, true)} />;"
-          ]
+          ],
+          "warning": "Incomplete snippet: `...docs('ThumbCard', ThumbCard)` could not be resolved statically."
         }
       }
     }

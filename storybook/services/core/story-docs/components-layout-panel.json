@@ -12,7 +12,8 @@
           "snippet": "const Default = () => (\n  <Frame name=\"Panel\" shot={() => (\n    <div className=\"flex h-[180px] w-[260px] justify-end\">\n      <Panel id={id} fallback={260} className=\"h-full rounded-xl bg-surface ring-1 ring-hairline-1\"><div /></Panel>\n    </div>\n  )} />\n);",
           "template": [
             "const Default = () => (\n  <Frame name=\"Panel\" shot={() => (\n    <div className=\"flex h-[180px] w-[260px] justify-end\">\n      <Panel id={id} fallback={260} className=\"h-full rounded-xl bg-surface ring-1 ring-hairline-1\"><div /></Panel>\n    </div>\n  )} />\n);"
-          ]
+          ],
+          "warning": "Incomplete snippet: `...docs('Panel', Panel)` could not be resolved statically."
         },
         "components-layout-panel--maximized": {
           "id": "components-layout-panel--maximized",
@@ -20,7 +21,8 @@
           "snippet": "const Maximized = () => (\n  <Frame name=\"Panel\" shot={() => (\n    <div className=\"flex h-[180px] w-[260px] justify-end\">\n      <Panel id={id} fallback={260} className=\"h-full rounded-xl bg-surface ring-1 ring-hairline-1\"><div /></Panel>\n    </div>\n  )} />\n);",
           "template": [
             "const Maximized = () => (\n  <Frame name=\"Panel\" shot={() => (\n    <div className=\"flex h-[180px] w-[260px] justify-end\">\n      <Panel id={id} fallback={260} className=\"h-full rounded-xl bg-surface ring-1 ring-hairline-1\"><div /></Panel>\n    </div>\n  )} />\n);"
-          ]
+          ],
+          "warning": "Incomplete snippet: `...docs('Panel', Panel)` could not be resolved statically."
         },
         "components-layout-panel--collapsed": {
           "id": "components-layout-panel--collapsed",
@@ -28,7 +30,8 @@
           "snippet": "const Collapsed = () => (\n  <Frame name=\"Panel\" shot={() => (\n    <div className=\"flex h-[180px] w-[260px] justify-end\">\n      <Panel id={id} fallback={260} className=\"h-full rounded-xl bg-surface ring-1 ring-hairline-1\"><div /></Panel>\n    </div>\n  )} />\n);",
           "template": [
             "const Collapsed = () => (\n  <Frame name=\"Panel\" shot={() => (\n    <div className=\"flex h-[180px] w-[260px] justify-end\">\n      <Panel id={id} fallback={260} className=\"h-full rounded-xl bg-surface ring-1 ring-hairline-1\"><div /></Panel>\n    </div>\n  )} />\n);"
-          ]
+          ],
+          "warning": "Incomplete snippet: `...docs('Panel', Panel)` could not be resolved statically."
         }
       }
     }

@@ -6,13 +6,48 @@
       "path": "./design-system/stories/components/control/Toggle.stories.tsx",
       "import": "import { Frame } from '../../Frame';\nimport { Toggle } from '../../../../src/components/ui/Toggle';",
       "stories": {
+        "components-control-toggle--overview": {
+          "id": "components-control-toggle--overview",
+          "name": "Overview",
+          "snippet": "const Overview = () => {\n  const [, update] = useArgs();\n  return <Toggle\n    disabled={false}\n    checked\n    onChange={(checked) => update({ checked })}\n  />;\n};",
+          "template": [
+            "const Overview = () => {\n  const [, update] = useArgs();\n  return <Toggle",
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "checked",
+                "onChange",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "checked",
+              "text": "\n    checked",
+              "space": "\n    "
+            },
+            "\n    onChange={(checked) => update({ checked })}\n  />;\n};"
+          ],
+          "warning": "Incomplete snippet: `...docs('Toggle', Toggle)`, `...overview('Toggle', ['checked', 'disabled'], { handlers: ['onChange={setChecked}'] })` could not be resolved statically."
+        },
         "components-control-toggle--off": {
           "id": "components-control-toggle--off",
           "name": "State=off",
           "snippet": "const Off = () => <Frame name=\"Toggle\" shot={() => <Toggle checked={false} onChange={noop} />} />;",
           "template": [
             "const Off = () => <Frame name=\"Toggle\" shot={() => <Toggle checked={false} onChange={noop} />} />;"
-          ]
+          ],
+          "warning": "Incomplete snippet: `...docs('Toggle', Toggle)` could not be resolved statically."
         },
         "components-control-toggle--on": {
           "id": "components-control-toggle--on",
@@ -20,7 +55,8 @@
           "snippet": "const On = () => <Frame name=\"Toggle\" shot={() => <Toggle checked onChange={noop} />} />;",
           "template": [
             "const On = () => <Frame name=\"Toggle\" shot={() => <Toggle checked onChange={noop} />} />;"
-          ]
+          ],
+          "warning": "Incomplete snippet: `...docs('Toggle', Toggle)` could not be resolved statically."
         }
       }
     }

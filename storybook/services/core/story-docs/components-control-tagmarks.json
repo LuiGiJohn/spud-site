@@ -22,7 +22,7 @@
             },
             " />;"
           ],
-          "warning": "Incomplete snippet: `...marks('picked', false)` could not be resolved statically."
+          "warning": "Incomplete snippet: `...docs('TagMarks', TagMarks)`, `...marks('picked', false)` could not be resolved statically."
         },
         "components-control-tagmarks--rejected-off": {
           "id": "components-control-tagmarks--rejected-off",
@@ -40,7 +40,7 @@
             },
             " />;"
           ],
-          "warning": "Incomplete snippet: `...marks('rejected', false)` could not be resolved statically."
+          "warning": "Incomplete snippet: `...docs('TagMarks', TagMarks)`, `...marks('rejected', false)` could not be resolved statically."
         },
         "components-control-tagmarks--none-on": {
           "id": "components-control-tagmarks--none-on",
@@ -58,7 +58,7 @@
             },
             " />;"
           ],
-          "warning": "Incomplete snippet: `...marks(null, true)` could not be resolved statically."
+          "warning": "Incomplete snippet: `...docs('TagMarks', TagMarks)`, `...marks(null, true)` could not be resolved statically."
         },
         "components-control-tagmarks--picked-on": {
           "id": "components-control-tagmarks--picked-on",
@@ -76,7 +76,7 @@
             },
             " />;"
           ],
-          "warning": "Incomplete snippet: `...marks('picked', true)` could not be resolved statically."
+          "warning": "Incomplete snippet: `...docs('TagMarks', TagMarks)`, `...marks('picked', true)` could not be resolved statically."
         },
         "components-control-tagmarks--rejected-on": {
           "id": "components-control-tagmarks--rejected-on",
@@ -94,7 +94,7 @@
             },
             " />;"
           ],
-          "warning": "Incomplete snippet: `...marks('rejected', true)` could not be resolved statically."
+          "warning": "Incomplete snippet: `...docs('TagMarks', TagMarks)`, `...marks('rejected', true)` could not be resolved statically."
         }
       }
     }

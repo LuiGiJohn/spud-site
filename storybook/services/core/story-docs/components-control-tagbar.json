@@ -11,7 +11,7 @@
           "name": "Mode=tag, Flag=none",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/TagBar.stories.tsx: (19:92)\n> 19 | export const TagNone: Story = { name: 'Mode=tag, Flag=none', beforeEach: tag(null), render: bar('tag') };\n     |                                                                                             ^"
+            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/TagBar.stories.tsx: (20:92)\n> 20 | export const TagNone: Story = { name: 'Mode=tag, Flag=none', beforeEach: tag(null), render: bar('tag') };\n     |                                                                                             ^"
           }
         },
         "components-control-tagbar--tag-picked": {
@@ -19,7 +19,7 @@
           "name": "Mode=tag, Flag=picked",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/TagBar.stories.tsx: (20:100)\n> 20 | export const TagPicked: Story = { name: 'Mode=tag, Flag=picked', beforeEach: tag('picked'), render: bar('tag') };\n     |                                                                                                     ^"
+            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/TagBar.stories.tsx: (21:100)\n> 21 | export const TagPicked: Story = { name: 'Mode=tag, Flag=picked', beforeEach: tag('picked'), render: bar('tag') };\n     |                                                                                                     ^"
           }
         },
         "components-control-tagbar--tag-rejected": {
@@ -27,7 +27,7 @@
           "name": "Mode=tag, Flag=rejected",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/TagBar.stories.tsx: (21:106)\n> 21 | export const TagRejected: Story = { name: 'Mode=tag, Flag=rejected', beforeEach: tag('rejected'), render: bar('tag') };\n     |                                                                                                           ^"
+            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/TagBar.stories.tsx: (22:106)\n> 22 | export const TagRejected: Story = { name: 'Mode=tag, Flag=rejected', beforeEach: tag('rejected'), render: bar('tag') };\n     |                                                                                                           ^"
           }
         },
         "components-control-tagbar--filter-none": {
@@ -35,7 +35,7 @@
           "name": "Mode=filter, Flag=none",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/TagBar.stories.tsx: (22:101)\n> 22 | export const FilterNone: Story = { name: 'Mode=filter, Flag=none', beforeEach: filter(null), render: bar('filter') };\n     |                                                                                                      ^"
+            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/TagBar.stories.tsx: (23:101)\n> 23 | export const FilterNone: Story = { name: 'Mode=filter, Flag=none', beforeEach: filter(null), render: bar('filter') };\n     |                                                                                                      ^"
           }
         },
         "components-control-tagbar--filter-picked": {
@@ -43,7 +43,7 @@
           "name": "Mode=filter, Flag=picked",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/TagBar.stories.tsx: (23:109)\n> 23 | export const FilterPicked: Story = { name: 'Mode=filter, Flag=picked', beforeEach: filter('picked'), render: bar('filter') };\n     |                                                                                                              ^"
+            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/TagBar.stories.tsx: (24:109)\n> 24 | export const FilterPicked: Story = { name: 'Mode=filter, Flag=picked', beforeEach: filter('picked'), render: bar('filter') };\n     |                                                                                                              ^"
           }
         },
         "components-control-tagbar--filter-rejected": {
@@ -51,7 +51,7 @@
           "name": "Mode=filter, Flag=rejected",
           "error": {
             "name": "SyntaxError",
-            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/TagBar.stories.tsx: (24:115)\n> 24 | export const FilterRejected: Story = { name: 'Mode=filter, Flag=rejected', beforeEach: filter('rejected'), render: bar('filter') };\n     |                                                                                                                    ^"
+            "message": "Expected render to be an arrow function or function expression\ndesign-system/stories/components/control/TagBar.stories.tsx: (25:115)\n> 25 | export const FilterRejected: Story = { name: 'Mode=filter, Flag=rejected', beforeEach: filter('rejected'), render: bar('filter') };\n     |                                                                                                                    ^"
           }
         }
       }

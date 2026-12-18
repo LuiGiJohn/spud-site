@@ -12,7 +12,8 @@
           "snippet": "const PresetPicker = () => <Frame name=\"PresetPicker\" shot={() => <PresetPickerView x={150} bottom={window.innerHeight - 264} paths={[]} onClose={noop} />} />;",
           "template": [
             "const PresetPicker = () => <Frame name=\"PresetPicker\" shot={() => <PresetPickerView x={150} bottom={window.innerHeight - 264} paths={[]} onClose={noop} />} />;"
-          ]
+          ],
+          "warning": "Incomplete snippet: `...docs('PresetPicker', PresetPickerView)` could not be resolved statically."
         }
       }
     }

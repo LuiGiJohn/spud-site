@@ -1,0 +1,18 @@
+{
+  "components": {
+    "getting-started--docs": {
+      "id": "getting-started--docs",
+      "name": "getting-started--docs",
+      "docs": {
+        "getting-started--docs": {
+          "id": "getting-started--docs",
+          "name": "Docs",
+          "path": "./design-system/stories/GettingStarted.mdx",
+          "title": "Getting started",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\n\n<Meta title=\"Getting started\" />\n\n# Getting started\n\nSPUD's design system is the code itself. `design-system/tokens.json` holds every colour, type size, radius, shadow and motion value; `src/components/ui` holds the components the app ships; `design-system/components.json` is each component's prop contract. The Figma file \"SPUD · design system\" mirrors them, and this Storybook renders the real components.\n\n## Run it\n\n```bash\nnpm run storybook        # http://localhost:6006\nnpm run ds:storybook     # build into spud-site/storybook (spud-site checked out beside SPUD)\n```\n\nEvery push to `main` also publishes it to Chromatic.\n\n## Use a token\n\nTokens become Tailwind classes, so styling never uses a raw value:\n\n```tsx\n<div className=\"rounded-md bg-surface text-caption text-muted shadow-e2\" />\n```\n\nIn CSS and SVG attributes use `var(--color-glow)` or `cv('glow')`. On canvas and in JS strings, where `var()` doesn't work, use `chrome`, `overlay` and `palette` from `src/lib/palette.ts`. `npm run ds:check` fails on hex or `rgb()` literals, arbitrary colour classes and Tailwind's default palette in `src/`.\n\n## Use a component\n\nImport it from `src/components/ui`; each docs page shows the line. Its props are the contract in `design-system/components.json`, and `npm run ds:check` fails if the code and the contract disagree.\n\n```tsx\nimport { Slider } from 'src/components/ui/Slider';\n\n<Slider label=\"Exposure\" value={v} min={-1} max={1} step={0.05} onChange={setV} />\n```\n\n## Add or change a component\n\n1. Write or change it in `src/components/ui`, using tokens only.\n2. Add or update its contract in `design-system/components.json`.\n3. Add a sample to `design-system/shots/samples.tsx` (the /design screenshots and the Catalog use it).\n4. Add `design-system/stories/components/<group>/<Name>.stories.tsx`: `...docs('<Name>', Component)` on the meta, an Overview story with live controls if it can run on its own, then one story per Figma variant. List the file in `.storybook/main.ts`.\n5. Run `npm run gate`, which starts with `npm run ds:check`.\n\nA new token goes in `tokens.json` first, then `npm run ds:tokens` and `npm run ds:check`. See [Governance](./?path=/story/governance-governance-and-releases--governance-and-releases) for how a change flows and what Figma doesn't draw faithfully.\n",
+          "summary": "# Getting started SPUD's design system is the code itself. `design-system/tokens.json` hol..."
+        }
+      }
+    }
+  }
+}
